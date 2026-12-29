@@ -1,5 +1,22 @@
 # Part 2: Identity and SAML Security
 
+## In plain language: Identity and SAML
+
+> **Picture it like this:** A passport office stamps you once and other desks trust the stamp.
+
+- **What:** SAML lets one login service vouch for you to other applications.
+- **Why it matters:** A forged or badly checked stamp lets someone pose as you.
+- **When to care:** Whenever staff use single sign-on, especially administrators.
+- **How to defend:** Verify signatures and recipients, use phishing-resistant MFA, and limit who can reach admin pages.
+
+```flow
+1. You sign in
+2. Login service issues a signed assertion
+3. App checks it
+4. App starts a session
+```
+
+
 > **What you'll learn** — How federation turns a SAML assertion into a session, which validation checks make that conversion trustworthy, and why phishing-resistant MFA changes the economics of credential theft. You will review a synthetic SAML configuration, learn how admin interface exposure and weak session revocation amplify identity failures, and meet the two detections (DETECT-001/002) that watch this boundary.
 
 ## Prerequisites

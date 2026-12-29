@@ -1,5 +1,22 @@
 # Lab 13: Cross-Database Trust Review
 
+## In plain language: Databases and warehouses
+
+> **Picture it like this:** A records room holding everything, with links to other records rooms.
+
+- **What:** Databases store live data. Warehouses gather large amounts for analysis.
+- **Why it matters:** One broad account or cross-database link can expose far more than intended.
+- **When to care:** Wherever services or agents query data.
+- **How to defend:** Give each caller its own least-privilege account and review links between databases.
+
+```flow
+1. Caller authenticates
+2. Role limits the tables
+3. Query runs
+4. Access is audited
+```
+
+
 **Maps to:** STAGE-10 · **Registry IDs:** LAB-013, CTRL-DATA-003, CTRL-DATA-004, CTRL-DATA-005 · **Difficulty:** Advanced
 
 > Every server, login, table, and row in this lab is synthetic (`.example` hosts, fabricated data). Linked-server configurations and OPENQUERY statements appear as inert text for review only — run nothing against any real database, ever.

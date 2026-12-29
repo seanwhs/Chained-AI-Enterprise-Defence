@@ -1,5 +1,22 @@
 # Chapter 6: Sandbox Architecture and Network Isolation
 
+## In plain language: Sandboxes and egress
+
+> **Picture it like this:** A sealed lab room with one guarded door.
+
+- **What:** A sandbox runs untrusted code in isolation. Egress is traffic leaving it.
+- **Why it matters:** Code that can call anywhere can steal data or reach internal systems.
+- **When to care:** Whenever users or AI agents run code.
+- **How to defend:** Block outbound traffic by default, allow named destinations, and drop extra privileges.
+
+```flow
+1. Untrusted code runs
+2. It asks to connect out
+3. Allowlist is checked
+4. Unlisted destinations are blocked
+```
+
+
 > **In this chapter** — A sandbox exists to run code you do not trust, safely. That promise only holds if the sandbox is genuinely one-shot, cannot spawn processes across its boundary, cannot talk to networks you did not allow, and is verifiably isolated — not just labeled "isolated." In the case study, the label was there and the reality was not. This chapter shows how to make the promise true and how to prove it with tests.
 
 ## Learning objectives

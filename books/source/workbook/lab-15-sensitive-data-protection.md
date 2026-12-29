@@ -1,5 +1,22 @@
 # Lab 15: Sensitive Data Protection
 
+## In plain language: Middleware and sensitive data
+
+> **Picture it like this:** The mail room that sees every letter passing through.
+
+- **What:** Middleware sits between applications and passes messages along.
+- **Why it matters:** It may log or expose personal data in transit.
+- **When to care:** Whenever customer data crosses services.
+- **How to defend:** Check authorisation at the data, mask logs and collect only what you need.
+
+```flow
+1. App sends a request
+2. Middleware forwards it
+3. Data service authorises it
+4. Only needed fields return
+```
+
+
 **Maps to:** STAGE-12 · **Registry IDs:** LAB-015, CTRL-SP-001, CTRL-SP-002, CTRL-SP-003, CTRL-SP-004, CTRL-SP-005 · **Difficulty:** Advanced
 
 > Every customer record, partner name, token, and threshold in this lab is synthetic. The header-spoofing test is a design exercise on paper and against the project's synthetic telemetry only — never send spoofed headers to any real service.

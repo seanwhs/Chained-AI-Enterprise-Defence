@@ -1,5 +1,22 @@
 # Part 0: Introduction — How to Use This Series
 
+## In plain language: Chained failures
+
+> **Picture it like this:** A burglar uses an open gate, then a key under the mat, then an unlocked safe.
+
+- **What:** Several small weaknesses that connect into one serious breach.
+- **Why it matters:** Each team may see only its own "minor" issue.
+- **When to care:** Any time one system trusts another.
+- **How to defend:** Draw who trusts whom, then break at least one link, ideally several.
+
+```flow
+1. Small weakness
+2. It gives access to a second system
+3. Access grows
+4. Data is exposed
+```
+
+
 > **What you'll learn** — What the *Chained AI & Enterprise Defense* series teaches, who it is for, and how the tutorials, book chapters, workbook labs, and local tools fit together. You will also preview the twelve-stage case study and learn the safety rules that keep every exercise defensive and fully synthetic.
 
 ## Prerequisites

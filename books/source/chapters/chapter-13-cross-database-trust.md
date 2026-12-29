@@ -1,5 +1,22 @@
 # Chapter 13: Cross-Database Trust and Data Governance
 
+## In plain language: Databases and warehouses
+
+> **Picture it like this:** A records room holding everything, with links to other records rooms.
+
+- **What:** Databases store live data. Warehouses gather large amounts for analysis.
+- **Why it matters:** One broad account or cross-database link can expose far more than intended.
+- **When to care:** Wherever services or agents query data.
+- **How to defend:** Give each caller its own least-privilege account and review links between databases.
+
+```flow
+1. Caller authenticates
+2. Role limits the tables
+3. Query runs
+4. Access is audited
+```
+
+
 > **In this chapter** — Databases can trust each other: linked servers, distributed queries, and shared parameter tables let one system execute with the authority of another. In the case study's tenth stage, catalog views, distributed queries, and a family of parameter tables reveal a web of standing trust that expands an attacker's reach across the warehouse zone without a single new login (STAGE-10). This chapter covers governing that trust: linked-server inventory, distributed-query disablement, parameter-table change control, lineage, and blast-radius reduction (DETECT-010).
 
 ## Learning objectives

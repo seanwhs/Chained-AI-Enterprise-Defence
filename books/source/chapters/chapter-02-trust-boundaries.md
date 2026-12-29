@@ -1,5 +1,22 @@
 # Chapter 2: Enterprise Trust Boundaries and Identity Architecture
 
+## In plain language: Chained failures
+
+> **Picture it like this:** A burglar uses an open gate, then a key under the mat, then an unlocked safe.
+
+- **What:** Several small weaknesses that connect into one serious breach.
+- **Why it matters:** Each team may see only its own "minor" issue.
+- **When to care:** Any time one system trusts another.
+- **How to defend:** Draw who trusts whom, then break at least one link, ideally several.
+
+```flow
+1. Small weakness
+2. It gives access to a second system
+3. Access grows
+4. Data is exposed
+```
+
+
 > **In this chapter** — Every enterprise is a map of zones and the borders between them. Drawn well, that map tells you exactly where defenses must live. Drawn badly — or never drawn at all — trust quietly leaks from zone to zone until one weak border exposes everything downstream. This chapter teaches you to see, name, and defend trust boundaries.
 
 ## Learning objectives

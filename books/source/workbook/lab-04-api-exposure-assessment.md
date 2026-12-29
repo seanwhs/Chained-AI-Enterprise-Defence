@@ -1,5 +1,22 @@
 # Lab 4: API Exposure Assessment
 
+## In plain language: Workflows and APIs
+
+> **Picture it like this:** A factory line plus the service windows that feed it.
+
+- **What:** Workflows automate tasks. APIs are how programs ask each other to do things.
+- **Why it matters:** A changed workflow or forgotten API can act with broad power.
+- **When to care:** Whenever automation runs with saved credentials.
+- **How to defend:** Keep an API list, require authentication, and review workflow changes.
+
+```flow
+1. Request arrives at the API
+2. Identity is checked
+3. Permission is checked
+4. Workflow runs and is logged
+```
+
+
 **Maps to:** STAGE-03 · **Registry IDs:** LAB-004, CTRL-API-001, CTRL-API-002, CTRL-API-003 · **Difficulty:** Beginner
 
 > The route table below is a synthetic fixture for a fictional gateway (`api.northbank.example`). No request was sent anywhere to produce it; it is inert data for a paper audit.

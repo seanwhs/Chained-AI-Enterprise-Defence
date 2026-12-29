@@ -1,5 +1,22 @@
 # Part 12: Resilience Simulation and Capstone
 
+## In plain language: Resilience and design
+
+> **Picture it like this:** A ship with watertight compartments.
+
+- **What:** Designing so that one failure does not sink everything.
+- **Why it matters:** No single control is perfect.
+- **When to care:** At design time and after every major change.
+- **How to defend:** Layer prevention, detection and recovery, then test by assuming one control has failed.
+
+```flow
+1. Assume a control fails
+2. Another limits the damage
+3. Monitoring notices
+4. Service recovers
+```
+
+
 > **What you'll learn** — To think in blast radii instead of checklists: how the resilience simulator works, what its documented assumptions do and do not claim, and how one misconfiguration (SIM-004, the misconfigured MCP integration) shrinks as you climb the preset ladder from PRESET-003 to PRESET-004. Then the capstone: design a complete defense path for a stage, mapped to control IDs with the registry's own verification criteria — and a closing reflection on the chain pattern that started the series.
 
 ## Prerequisites

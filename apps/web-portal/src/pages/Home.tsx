@@ -31,7 +31,7 @@ function Hero() {
         with {registry.labs.length} labs and a fully synthetic SOC dataset.
       </p>
       <div className="mt-7 flex flex-wrap gap-3">
-        <Link to="/roadmap" className="rounded-lg bg-teal-500 px-5 py-3 font-semibold text-slate-950 hover:bg-teal-400">Start learning</Link>
+        <Link to="/start" className="rounded-lg bg-teal-500 px-5 py-3 font-semibold text-slate-950 hover:bg-teal-400">Start learning</Link>
         <Link to="/game" className="rounded-lg border border-[var(--line)] px-5 py-3 font-semibold hover:bg-[var(--hover)]">Play Break the Chain</Link>
       </div>
 

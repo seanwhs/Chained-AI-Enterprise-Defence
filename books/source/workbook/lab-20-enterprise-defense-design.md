@@ -1,5 +1,22 @@
 # Lab 20: Enterprise Defense Design (Capstone)
 
+## In plain language: Resilience and design
+
+> **Picture it like this:** A ship with watertight compartments.
+
+- **What:** Designing so that one failure does not sink everything.
+- **Why it matters:** No single control is perfect.
+- **When to care:** At design time and after every major change.
+- **How to defend:** Layer prevention, detection and recovery, then test by assuming one control has failed.
+
+```flow
+1. Assume a control fails
+2. Another limits the damage
+3. Monitoring notices
+4. Service recovers
+```
+
+
 **Maps to:** All twelve stages, STAGE-01..STAGE-12 (Chapters 18 and 21) · **Registry IDs:** LAB-020, CTRL-ZT-001, CTRL-ZT-002, CTRL-MON-001, CTRL-MON-002, CTRL-IR-002, CTRL-IR-004 · **Difficulty:** Advanced
 
 > The design target is the project's synthetic case-study enterprise. Every ID you cite comes from the registry; every hostname is `.example`. This is architecture work on paper — no systems, scans, or deployments.

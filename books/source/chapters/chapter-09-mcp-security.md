@@ -1,5 +1,22 @@
 # Chapter 9: MCP Architecture and Security
 
+## In plain language: MCP servers and tools
+
+> **Picture it like this:** A power strip that lets an AI assistant plug into tools.
+
+- **What:** The Model Context Protocol (MCP) connects AI applications to tools and data.
+- **Why it matters:** An unprotected or over-powered tool lets a mistake or attacker act through the AI.
+- **When to care:** Before connecting any agent to real systems.
+- **How to defend:** Require authentication, grant narrow scopes, issue short-lived credentials and log every call.
+
+```flow
+1. Agent picks a tool
+2. Server checks identity
+3. Policy checks scope
+4. Tool runs and is logged
+```
+
+
 > **In this chapter** — The Model Context Protocol (MCP) is how AI agents reach tools and data, making it the defining trust boundary of AI-native architecture. In the case study, one configuration value — authentication set to `None` — removed that boundary entirely (STAGE-08), turning the AI platform into an unauthenticated gateway into the warehouse zone. Here we walk through MCP architecture and the six controls that make the boundary real.
 
 ## Learning objectives

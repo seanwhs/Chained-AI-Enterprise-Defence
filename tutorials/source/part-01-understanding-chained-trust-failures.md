@@ -1,5 +1,22 @@
 # Part 1: Understanding Chained Trust Failures
 
+## In plain language: Chained failures
+
+> **Picture it like this:** A burglar uses an open gate, then a key under the mat, then an unlocked safe.
+
+- **What:** Several small weaknesses that connect into one serious breach.
+- **Why it matters:** Each team may see only its own "minor" issue.
+- **When to care:** Any time one system trusts another.
+- **How to defend:** Draw who trusts whom, then break at least one link, ideally several.
+
+```flow
+1. Small weakness
+2. It gives access to a second system
+3. Access grows
+4. Data is exposed
+```
+
+
 > **What you'll learn** — What "chaining" means in enterprise security, why blast radius matters more than any single vulnerability, and why layered controls beat a shelf of security products. You will trace the full twelve-stage case-study chain, learn the compounding pattern that makes weak links dangerous together, and pick up the first defensive principles the rest of the series builds on.
 
 ## Prerequisites

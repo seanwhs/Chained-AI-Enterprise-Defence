@@ -1,5 +1,22 @@
 # Part 5: Secrets, Cache, and Session Security
 
+## In plain language: Secrets, caches and sessions
+
+> **Picture it like this:** House keys, and the wristband that shows you already paid.
+
+- **What:** Secrets are passwords and keys. A session remembers that you logged in, often in a cache.
+- **Why it matters:** Whoever copies either one can act without logging in.
+- **When to care:** Whenever software connects to software, or users stay signed in.
+- **How to defend:** Use a secrets manager, short lifetimes, a protected cache and a way to revoke everywhere.
+
+```flow
+1. Credential is issued
+2. It is stored securely
+3. It expires quickly
+4. It can be revoked at once
+```
+
+
 > **What you'll learn** — How caches and search clusters become identity breaches when left unauthenticated, why the scenario's 746 cached session tokens across 163 employees is a design flaw rather than a number, and how a secrets manager plus workload identity removes plaintext credentials from configuration. Covers STAGE-05, STAGE-06, and STAGE-07 with detections DETECT-006, DETECT-007, and DETECT-013.
 
 ## Prerequisites

@@ -1,5 +1,22 @@
 # Chapter 15: Sensitive Data Protection
 
+## In plain language: Middleware and sensitive data
+
+> **Picture it like this:** The mail room that sees every letter passing through.
+
+- **What:** Middleware sits between applications and passes messages along.
+- **Why it matters:** It may log or expose personal data in transit.
+- **When to care:** Whenever customer data crosses services.
+- **How to defend:** Check authorisation at the data, mask logs and collect only what you need.
+
+```flow
+1. App sends a request
+2. Middleware forwards it
+3. Data service authorises it
+4. Only needed fields return
+```
+
+
 > **In this chapter** — The case study's chain ends where every chain should end: at real customer data and product-code records. The final trust boundary fails not with a bang, but with a header — authorization accepted a spoofable `ApplicationName: MMAB2B` value in place of actual identity (STAGE-12). This chapter covers protecting sensitive data end to end: cryptographic application identity, context-based authorization, DLP and volume analytics, append-only audit integrity, field-level tokenization, and containment readiness.
 
 ## Learning objectives

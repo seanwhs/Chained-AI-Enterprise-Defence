@@ -4,7 +4,20 @@ import remarkGfm from "remark-gfm";
 export default function MarkdownDoc({ md }: { md: string }) {
   return (
     <div className="md-content">
-      <ReactMarkdown remarkPlugins={[remarkGfm]}>{md}</ReactMarkdown>
+      <ReactMarkdown remarkPlugins={[remarkGfm]} components={{
+        pre({ children, node, ...rest }) {
+          const code = node?.children[0];
+          if (code?.type === "element" && String(code.properties.className).includes("language-flow")) {
+            const text = code.children[0]?.type === "text" ? code.children[0].value : "";
+            return (
+              <figure className="flow" aria-label="Flow diagram">
+                {text.trim().split("\n").map(s => <div key={s}>{s}</div>)}
+              </figure>
+            );
+          }
+          return <pre {...rest}>{children}</pre>;
+        },
+      }}>{md}</ReactMarkdown>
     </div>
   );
 }

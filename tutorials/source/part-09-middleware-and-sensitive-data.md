@@ -1,5 +1,22 @@
 # Part 9: Middleware and Sensitive Data
 
+## In plain language: Middleware and sensitive data
+
+> **Picture it like this:** The mail room that sees every letter passing through.
+
+- **What:** Middleware sits between applications and passes messages along.
+- **Why it matters:** It may log or expose personal data in transit.
+- **When to care:** Whenever customer data crosses services.
+- **How to defend:** Check authorisation at the data, mask logs and collect only what you need.
+
+```flow
+1. App sends a request
+2. Middleware forwards it
+3. Data service authorises it
+4. Only needed fields return
+```
+
+
 > **What you'll learn** — How the chain ends not with a bang but with a header: the STAGE-11 exposure of a ~190 KB Swagger 2.0 specification and the STAGE-12 failure where a spoofable `ApplicationName: MMAB2B` header substitutes for real partner identity on customer-data access. You will design the fixes — service identity, specification governance, credential vaulting, cryptographic application identity, object-level authorization, DLP, and append-only audit.
 
 ## Prerequisites

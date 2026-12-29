@@ -1,5 +1,22 @@
 # Lab 19: Architecture Resilience Simulation
 
+## In plain language: Resilience and design
+
+> **Picture it like this:** A ship with watertight compartments.
+
+- **What:** Designing so that one failure does not sink everything.
+- **Why it matters:** No single control is perfect.
+- **When to care:** At design time and after every major change.
+- **How to defend:** Layer prevention, detection and recovery, then test by assuming one control has failed.
+
+```flow
+1. Assume a control fails
+2. Another limits the damage
+3. Monitoring notices
+4. Service recovers
+```
+
+
 **Maps to:** STAGE-01 · STAGE-04 · STAGE-08 · STAGE-10 (Chapter 19) · **Registry IDs:** LAB-019, CTRL-MCP-003, CTRL-MCP-001, CTRL-DATA-001, CTRL-MON-001 · **Difficulty:** Intermediate
 
 > The simulator models the project's *synthetic* enterprise — eighteen fabricated components and the registry's documented dependency graph. Its scores are educational indicators, not measurements of any real environment. Run only the project's own local tools; nothing here touches an external system.

@@ -1,5 +1,22 @@
 # Lab 12: Database Access Governance
 
+## In plain language: Databases and warehouses
+
+> **Picture it like this:** A records room holding everything, with links to other records rooms.
+
+- **What:** Databases store live data. Warehouses gather large amounts for analysis.
+- **Why it matters:** One broad account or cross-database link can expose far more than intended.
+- **When to care:** Wherever services or agents query data.
+- **How to defend:** Give each caller its own least-privilege account and review links between databases.
+
+```flow
+1. Caller authenticates
+2. Role limits the tables
+3. Query runs
+4. Access is audited
+```
+
+
 **Maps to:** STAGE-09 · **Registry IDs:** LAB-012, CTRL-DATA-001, CTRL-DATA-002, CTRL-SEC-001 · **Difficulty:** Intermediate
 
 > All hostnames, logins, and passwords in this lab are synthetic (`.example` hosts, fabricated credentials that authenticate nowhere). Every exercise is design work on paper plus queries against synthetic audit data. Never attempt any login, rotation, or scan against a real database.

@@ -1,5 +1,22 @@
 # Lab 18: Incident Response
 
+## In plain language: Incident response and zero trust
+
+> **Picture it like this:** A fire drill, plus doors that check your badge every time.
+
+- **What:** Incident response is the plan for a breach. Zero trust means verifying each request.
+- **Why it matters:** Improvising under pressure loses time and evidence.
+- **When to care:** Prepare before an incident; verify continuously.
+- **How to defend:** Name owners, contain, preserve evidence, recover, and check access per request.
+
+```flow
+1. Detect
+2. Contain
+3. Recover
+4. Learn and improve
+```
+
+
 **Maps to:** STAGE-01 · STAGE-06 · STAGE-12 (Chapter 17) · **Registry IDs:** LAB-018, CTRL-IR-001, CTRL-IR-002, CTRL-IR-003, CTRL-IR-004, CTRL-IAM-004 · **Difficulty:** Advanced
 
 > This is a tabletop exercise on the project's committed synthetic dataset — fabricated events only. Every action (revocation, containment, rotation) is performed on paper. Never execute containment actions, credential rotation, or revocation APIs against any real system during this lab.

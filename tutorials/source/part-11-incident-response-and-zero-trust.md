@@ -1,5 +1,22 @@
 # Part 11: Incident Response and Zero Trust
 
+## In plain language: Incident response and zero trust
+
+> **Picture it like this:** A fire drill, plus doors that check your badge every time.
+
+- **What:** Incident response is the plan for a breach. Zero trust means verifying each request.
+- **Why it matters:** Improvising under pressure loses time and evidence.
+- **When to care:** Prepare before an incident; verify continuously.
+- **How to defend:** Name owners, contain, preserve evidence, recover, and check access per request.
+
+```flow
+1. Detect
+2. Contain
+3. Recover
+4. Learn and improve
+```
+
+
 > **What you'll learn** — How to respond when detection succeeds: incident-response phases, why evidence is preserved *before* containment, how a mass session-revocation drill works, and how to communicate under a regulatory clock. Then the architecture that bounds every future incident: zero trust per NIST SP 800-207 — policy decision and enforcement points, per-request verification, the registry's eight trust boundaries (TB-01..TB-08), and a maturity path through PRESET-001..004.
 
 ## Prerequisites

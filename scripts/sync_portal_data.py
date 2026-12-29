@@ -20,7 +20,7 @@ ROUTES = [
     ("/tutorials", "Tutorials"), ("/case-study", "Case study"), ("/visualizer", "Attack/Defense visualizer"),
     ("/threat-model", "AI threat model"), ("/tools", "Defensive tools"), ("/soc", "SOC lab"),
     ("/simulator", "Resilience simulator"), ("/ttx", "Tabletop exercise"), ("/exercises", "Exercises"),
-    ("/game", "Break the Chain game"), ("/library", "Local library"), ("/mastery", "Mastery tracker"),
+    ("/start", "Start here"), ("/game", "Break the Chain game"), ("/library", "Local library"), ("/mastery", "Mastery tracker"),
     ("/references", "References & glossary"), ("/downloads", "Download centre"), ("/about", "About"),
 ]
 

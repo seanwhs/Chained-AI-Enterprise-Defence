@@ -1,5 +1,22 @@
 # Lab 8: Secrets Management
 
+## In plain language: Secrets, caches and sessions
+
+> **Picture it like this:** House keys, and the wristband that shows you already paid.
+
+- **What:** Secrets are passwords and keys. A session remembers that you logged in, often in a cache.
+- **Why it matters:** Whoever copies either one can act without logging in.
+- **When to care:** Whenever software connects to software, or users stay signed in.
+- **How to defend:** Use a secrets manager, short lifetimes, a protected cache and a way to revoke everywhere.
+
+```flow
+1. Credential is issued
+2. It is stored securely
+3. It expires quickly
+4. It can be revoked at once
+```
+
+
 **Maps to:** STAGE-07 · **Registry IDs:** LAB-008, CTRL-SEC-001, CTRL-SEC-002, CTRL-SEC-003, CTRL-SEC-004 · **Difficulty:** Beginner
 
 > The configuration below is synthetic. The username, hostname, and password are fictional and deliberately weak for classroom review; `"Hunter2ButSynthetic!"` is not a real credential and must never be used anywhere. No credential testing is involved — only design work on paper.

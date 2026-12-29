@@ -1,5 +1,22 @@
 # Part 7: Agentic AI and RAG Security
 
+## In plain language: Agentic AI and RAG
+
+> **Picture it like this:** An open-book exam where someone may have slipped notes into the book.
+
+- **What:** RAG looks up documents to help a model answer. An agent can also take actions.
+- **Why it matters:** Text hidden in a document can try to give the model instructions (prompt injection).
+- **When to care:** Whenever a model reads content you do not fully control.
+- **How to defend:** Vet documents, treat retrieved text as data, limit tools and require approval for risky actions.
+
+```flow
+1. Document is scanned
+2. It enters the knowledge base
+3. Model retrieves it
+4. Risky actions need approval
+```
+
+
 > **What you'll learn** — How AI agents and retrieval-augmented generation (RAG) create new ways to lose data, in plain language: excessive agency, confused-deputy misuse, indirect prompt injection, and sensitive disclosure. You will learn the RAG pipeline defenses the registry defines — ingestion validation, classification before embedding, tenant isolation, retrieval authorization, provenance, and index lifecycle — and practice assessing two synthetic documents before they enter an index.
 
 ## Prerequisites

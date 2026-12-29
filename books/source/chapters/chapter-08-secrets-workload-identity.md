@@ -1,5 +1,22 @@
 # Chapter 8: Secrets, Configuration, and Workload Identity
 
+## In plain language: Secrets, caches and sessions
+
+> **Picture it like this:** House keys, and the wristband that shows you already paid.
+
+- **What:** Secrets are passwords and keys. A session remembers that you logged in, often in a cache.
+- **Why it matters:** Whoever copies either one can act without logging in.
+- **When to care:** Whenever software connects to software, or users stay signed in.
+- **How to defend:** Use a secrets manager, short lifetimes, a protected cache and a way to revoke everywhere.
+
+```flow
+1. Credential is issued
+2. It is stored securely
+3. It expires quickly
+4. It can be revoked at once
+```
+
+
 > **In this chapter** — Configuration files are where credentials go to leak. In the case study, one plaintext password sitting in an administrative configuration block unlocked four core data warehouses — because it was weak, shared, and reused. This chapter covers the full secret lifecycle: managed storage and rotation, pipeline scanning, just-in-time privileged access, and replacing static keys with federated workload identities.
 
 ## Learning objectives

@@ -1,5 +1,22 @@
 # Chapter 19: Resilience Engineering and Blast-Radius Reduction
 
+## In plain language: Resilience and design
+
+> **Picture it like this:** A ship with watertight compartments.
+
+- **What:** Designing so that one failure does not sink everything.
+- **Why it matters:** No single control is perfect.
+- **When to care:** At design time and after every major change.
+- **How to defend:** Layer prevention, detection and recovery, then test by assuming one control has failed.
+
+```flow
+1. Assume a control fails
+2. Another limits the damage
+3. Monitoring notices
+4. Service recovers
+```
+
+
 > **In this chapter** — Controls fail. Resilience is what happens next. This chapter teaches failure-domain thinking, cell-based architecture, and recovery objectives, then puts you in the registry's resilience simulator: nine control-failure scenarios (SIM-001..009) and four configuration presets (PRESET-001..004). We close with an honest reading of the simulator's own assumptions — its scores are educational indicators, not calibrated risk measurements.
 
 ## Learning objectives

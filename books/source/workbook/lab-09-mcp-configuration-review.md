@@ -1,5 +1,22 @@
 # Lab 9: MCP Configuration Review
 
+## In plain language: MCP servers and tools
+
+> **Picture it like this:** A power strip that lets an AI assistant plug into tools.
+
+- **What:** The Model Context Protocol (MCP) connects AI applications to tools and data.
+- **Why it matters:** An unprotected or over-powered tool lets a mistake or attacker act through the AI.
+- **When to care:** Before connecting any agent to real systems.
+- **How to defend:** Require authentication, grant narrow scopes, issue short-lived credentials and log every call.
+
+```flow
+1. Agent picks a tool
+2. Server checks identity
+3. Policy checks scope
+4. Tool runs and is logged
+```
+
+
 **Maps to:** STAGE-08 · **Registry IDs:** LAB-009, CTRL-MCP-001, CTRL-MCP-002, CTRL-MCP-003, CTRL-MCP-004, CTRL-MCP-005, CTRL-MCP-006 · **Difficulty:** Beginner
 
 > The MCP configuration below is a synthetic teaching fixture. Hostnames, server names, and values are fictional. This is a configuration *review* — you will lint JSON on paper, never connect to any endpoint.

@@ -1,5 +1,22 @@
 # Part 10: SOC Detection and Investigation
 
+## In plain language: Detection and the SOC
+
+> **Picture it like this:** Security cameras and the guard who watches them.
+
+- **What:** A security operations centre (SOC) watches logs and investigates alerts.
+- **Why it matters:** Prevention can fail, so you need to notice.
+- **When to care:** All the time, not only after an incident.
+- **How to defend:** Collect logs, write rules for suspicious patterns, and follow the trail across systems.
+
+```flow
+1. Events are logged
+2. A rule raises an alert
+3. An analyst investigates
+4. The team responds
+```
+
+
 > **What you'll learn** — How a security operations center (SOC) turns raw events into a defensible incident narrative. You will learn what the registry monitors (TELEM-001 through TELEM-014), why every event carries a `correlation_id`, how detection hypotheses become SQL-like analytics on the repo's synthetic lab dataset, and how to walk SOCINV-004 — the abnormal MCP investigation — end to end, then write it up as a Sigma-style rule and a known/assumed/unknown incident report.
 
 ## Prerequisites

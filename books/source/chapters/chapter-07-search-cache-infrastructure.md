@@ -1,5 +1,22 @@
 # Chapter 7: Search, Cache, and Infrastructure Information Security
 
+## In plain language: Secrets, caches and sessions
+
+> **Picture it like this:** House keys, and the wristband that shows you already paid.
+
+- **What:** Secrets are passwords and keys. A session remembers that you logged in, often in a cache.
+- **Why it matters:** Whoever copies either one can act without logging in.
+- **When to care:** Whenever software connects to software, or users stay signed in.
+- **How to defend:** Use a secrets manager, short lifetimes, a protected cache and a way to revoke everywhere.
+
+```flow
+1. Credential is issued
+2. It is stored securely
+3. It expires quickly
+4. It can be revoked at once
+```
+
+
 > **In this chapter** — Search clusters and caches are the unglamorous plumbing of enterprise systems, which is exactly why they end up unauthenticated and forgotten. In the case study, one open search cluster handed over the enterprise's map, and one open cache handed over hundreds of live session tokens at scale. This chapter covers hardening both, minimizing what sessions leave behind, and governing the operational documents that describe it all.
 
 ## Learning objectives

@@ -1,5 +1,22 @@
 # Lab 6: Network Egress Policy Design
 
+## In plain language: Sandboxes and egress
+
+> **Picture it like this:** A sealed lab room with one guarded door.
+
+- **What:** A sandbox runs untrusted code in isolation. Egress is traffic leaving it.
+- **Why it matters:** Code that can call anywhere can steal data or reach internal systems.
+- **When to care:** Whenever users or AI agents run code.
+- **How to defend:** Block outbound traffic by default, allow named destinations, and drop extra privileges.
+
+```flow
+1. Untrusted code runs
+2. It asks to connect out
+3. Allowlist is checked
+4. Unlisted destinations are blocked
+```
+
+
 **Maps to:** STAGE-04 · **Registry IDs:** LAB-006, CTRL-SBX-002, CTRL-SBX-003 · **Difficulty:** Intermediate
 
 > All destinations and identities below are synthetic `.example` names. This is a design exercise on paper — you will not configure, probe, or scan any network.

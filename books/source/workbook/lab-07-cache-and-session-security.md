@@ -1,5 +1,22 @@
 # Lab 7: Cache and Session Security
 
+## In plain language: Secrets, caches and sessions
+
+> **Picture it like this:** House keys, and the wristband that shows you already paid.
+
+- **What:** Secrets are passwords and keys. A session remembers that you logged in, often in a cache.
+- **Why it matters:** Whoever copies either one can act without logging in.
+- **When to care:** Whenever software connects to software, or users stay signed in.
+- **How to defend:** Use a secrets manager, short lifetimes, a protected cache and a way to revoke everywhere.
+
+```flow
+1. Credential is issued
+2. It is stored securely
+3. It expires quickly
+4. It can be revoked at once
+```
+
+
 **Maps to:** STAGE-06 · **Registry IDs:** LAB-007, CTRL-CACHE-001, CTRL-CACHE-002, CTRL-IAM-004 · **Difficulty:** Intermediate
 
 > The Redis configuration and session schema below are synthetic. Counts (746 tokens, 163 employees) come from the project's case-study registry. Nothing here may be executed against any real cache.

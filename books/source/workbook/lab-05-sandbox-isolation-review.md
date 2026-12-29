@@ -1,5 +1,22 @@
 # Lab 5: Sandbox Isolation Review
 
+## In plain language: Sandboxes and egress
+
+> **Picture it like this:** A sealed lab room with one guarded door.
+
+- **What:** A sandbox runs untrusted code in isolation. Egress is traffic leaving it.
+- **Why it matters:** Code that can call anywhere can steal data or reach internal systems.
+- **When to care:** Whenever users or AI agents run code.
+- **How to defend:** Block outbound traffic by default, allow named destinations, and drop extra privileges.
+
+```flow
+1. Untrusted code runs
+2. It asks to connect out
+3. Allowlist is checked
+4. Unlisted destinations are blocked
+```
+
+
 **Maps to:** STAGE-04 · **Registry IDs:** LAB-005, CTRL-SBX-001, CTRL-SBX-004, CTRL-SBX-005 · **Difficulty:** Intermediate
 
 > The policy file below is synthetic. Class names, image tags, and values are fictional. You will review and rewrite configuration text only — no containers are run, and no isolation controls are tested against any real system.

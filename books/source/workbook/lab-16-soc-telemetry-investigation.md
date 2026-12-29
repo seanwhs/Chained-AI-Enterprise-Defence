@@ -1,5 +1,22 @@
 # Lab 16: SOC Telemetry Investigation
 
+## In plain language: Detection and the SOC
+
+> **Picture it like this:** Security cameras and the guard who watches them.
+
+- **What:** A security operations centre (SOC) watches logs and investigates alerts.
+- **Why it matters:** Prevention can fail, so you need to notice.
+- **When to care:** All the time, not only after an incident.
+- **How to defend:** Collect logs, write rules for suspicious patterns, and follow the trail across systems.
+
+```flow
+1. Events are logged
+2. A rule raises an alert
+3. An analyst investigates
+4. The team responds
+```
+
+
 **Maps to:** STAGE-05 · STAGE-06 · STAGE-09 · STAGE-10 (Chapter 16) · **Registry IDs:** LAB-016, CTRL-MON-001, CTRL-DATA-005, CTRL-CACHE-001, CTRL-IAM-006 · **Difficulty:** Intermediate
 
 > The dataset is the project's committed synthetic telemetry — every user, host, IP address, and credential in it is fabricated for education (`203.0.113.x` is a documentation-only range). Investigate it with ordinary text tools; never point any query, scan, or login at a real system.

@@ -1,5 +1,22 @@
 # Chapter 14: Middleware and Integration Security
 
+## In plain language: Middleware and sensitive data
+
+> **Picture it like this:** The mail room that sees every letter passing through.
+
+- **What:** Middleware sits between applications and passes messages along.
+- **Why it matters:** It may log or expose personal data in transit.
+- **When to care:** Whenever customer data crosses services.
+- **How to defend:** Check authorisation at the data, mask logs and collect only what you need.
+
+```flow
+1. App sends a request
+2. Middleware forwards it
+3. Data service authorises it
+4. Only needed fields return
+```
+
+
 > **In this chapter** — Middleware is the connective tissue between an enterprise and its partners, and its documentation describes exactly how customer data moves. In the case study's eleventh stage, a middleware endpoint and an exposed ~190 KB Swagger 2.0 specification reveal operations, integration partners, and parameter structures to anyone who can reach them (STAGE-11). This chapter covers service-to-service identity, specification governance, credential vaulting, and API lifecycle discipline.
 
 ## Learning objectives

@@ -1,5 +1,22 @@
 # Chapter 18: Zero Trust Enterprise Architecture
 
+## In plain language: Incident response and zero trust
+
+> **Picture it like this:** A fire drill, plus doors that check your badge every time.
+
+- **What:** Incident response is the plan for a breach. Zero trust means verifying each request.
+- **Why it matters:** Improvising under pressure loses time and evidence.
+- **When to care:** Prepare before an incident; verify continuously.
+- **How to defend:** Name owners, contain, preserve evidence, recover, and check access per request.
+
+```flow
+1. Detect
+2. Contain
+3. Recover
+4. Learn and improve
+```
+
+
 > **In this chapter** — The twelve-stage chain worked because of one shared flaw: things trusted each other because of *where they were*, not *who they were*. Zero trust, as framed by NIST SP 800-207 [REF-001], replaces location-based implicit trust with per-request, policy-driven verification. This chapter maps those ideas onto the registry's eight trust boundaries (TB-01..TB-08) and shows a maturity path from "as-found" to a zero-trust target — plus how to spot zero-trust theater.
 
 ## Learning objectives

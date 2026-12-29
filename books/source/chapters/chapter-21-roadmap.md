@@ -1,5 +1,22 @@
 # Chapter 21: Enterprise Implementation Roadmap
 
+## In plain language: Chained failures
+
+> **Picture it like this:** A burglar uses an open gate, then a key under the mat, then an unlocked safe.
+
+- **What:** Several small weaknesses that connect into one serious breach.
+- **Why it matters:** Each team may see only its own "minor" issue.
+- **When to care:** Any time one system trusts another.
+- **How to defend:** Draw who trusts whom, then break at least one link, ideally several.
+
+```flow
+1. Small weakness
+2. It gives access to a second system
+3. Access grows
+4. Data is exposed
+```
+
+
 > **In this chapter** — Knowing the controls is not deploying them. This chapter turns the registry's control catalog into a phased implementation plan — 30 days, 90 days, 6 months, 12–18 months — separating quick wins from structural work, defining the metrics that prove progress, and showing how the repository's traceability validator keeps your documentation, detections, and reality from drifting apart.
 
 ## Learning objectives

@@ -1,5 +1,22 @@
 # Chapter 3: SAML, Authentication, Federation, and Session Security
 
+## In plain language: Identity and SAML
+
+> **Picture it like this:** A passport office stamps you once and other desks trust the stamp.
+
+- **What:** SAML lets one login service vouch for you to other applications.
+- **Why it matters:** A forged or badly checked stamp lets someone pose as you.
+- **When to care:** Whenever staff use single sign-on, especially administrators.
+- **How to defend:** Verify signatures and recipients, use phishing-resistant MFA, and limit who can reach admin pages.
+
+```flow
+1. You sign in
+2. Login service issues a signed assertion
+3. App checks it
+4. App starts a session
+```
+
+
 > **In this chapter** — Federation is where your enterprise decides who to believe. If that decision is made carelessly — a loosely validated SAML response here, a phishable MFA prompt there, an admin console reachable from anywhere — an attacker can walk in as anyone. And once they hold a session, everything downstream believes them. This chapter covers the controls that keep identity the root of trust rather than the root of failure.
 
 ## Learning objectives

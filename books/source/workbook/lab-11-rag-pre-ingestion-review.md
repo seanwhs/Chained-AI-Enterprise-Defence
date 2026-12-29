@@ -1,5 +1,22 @@
 # Lab 11: RAG Pre-Ingestion Review
 
+## In plain language: Agentic AI and RAG
+
+> **Picture it like this:** An open-book exam where someone may have slipped notes into the book.
+
+- **What:** RAG looks up documents to help a model answer. An agent can also take actions.
+- **Why it matters:** Text hidden in a document can try to give the model instructions (prompt injection).
+- **When to care:** Whenever a model reads content you do not fully control.
+- **How to defend:** Vet documents, treat retrieved text as data, limit tools and require approval for risky actions.
+
+```flow
+1. Document is scanned
+2. It enters the knowledge base
+3. Model retrieves it
+4. Risky actions need approval
+```
+
+
 **Maps to:** AI/RAG cross-cutting · **Registry IDs:** LAB-011, CTRL-RAG-001, CTRL-RAG-002, CTRL-RAG-003, CTRL-RAG-004 · **Difficulty:** Beginner
 
 > All documents, URLs, senders, and "secrets" in this lab are synthetic (`.example` domains, fabricated credentials that match nothing real). Every step is a review of inert text. Never paste real documents, keys, or tokens into any exercise.

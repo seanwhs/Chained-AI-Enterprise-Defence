@@ -21,6 +21,7 @@ const Visualizer = lazyPage(() => import("./pages/Visualizer"));
 const Tools = lazyPage(() => import("./pages/Tools"));
 const SocLab = lazyPage(() => import("./pages/SocLab"));
 const Simulator = lazyPage(() => import("./pages/Simulator"));
+const Start = lazyPage(() => import("./pages/Start"));
 const Game = lazyPage(() => import("./pages/Game"));
 
 function lazyPage(load: () => Promise<{ default: () => React.JSX.Element }>) {
@@ -49,6 +50,7 @@ export default function App() {
         <Route path="/simulator" element={Simulator} />
         <Route path="/ttx" element={<Ttx />} />
         <Route path="/exercises" element={<Exercises />} />
+        <Route path="/start" element={Start} />
         <Route path="/game" element={Game} />
         <Route path="/library" element={<Library />} />
         <Route path="/mastery" element={<Mastery />} />

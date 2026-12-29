@@ -1,5 +1,22 @@
 # Chapter 16: SOC Monitoring and Detection Engineering
 
+## In plain language: Detection and the SOC
+
+> **Picture it like this:** Security cameras and the guard who watches them.
+
+- **What:** A security operations centre (SOC) watches logs and investigates alerts.
+- **Why it matters:** Prevention can fail, so you need to notice.
+- **When to care:** All the time, not only after an incident.
+- **How to defend:** Collect logs, write rules for suspicious patterns, and follow the trail across systems.
+
+```flow
+1. Events are logged
+2. A rule raises an alert
+3. An analyst investigates
+4. The team responds
+```
+
+
 > **In this chapter** — Every one of the twelve stages in our case study left fingerprints that a security operations center (SOC) could have caught in minutes instead of weeks. This chapter shows you what to collect (the TELEM-001..014 event catalog), how to stitch scattered events into one story with `correlation_id`, how to turn a suspicion into a tested, versioned detection — and how to escape the noisy-rule trap that quietly blinds real SOC teams.
 
 ## Learning objectives

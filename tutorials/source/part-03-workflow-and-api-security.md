@@ -1,5 +1,22 @@
 # Part 3: Workflow and API Security
 
+## In plain language: Workflows and APIs
+
+> **Picture it like this:** A factory line plus the service windows that feed it.
+
+- **What:** Workflows automate tasks. APIs are how programs ask each other to do things.
+- **Why it matters:** A changed workflow or forgotten API can act with broad power.
+- **When to care:** Whenever automation runs with saved credentials.
+- **How to defend:** Keep an API list, require authentication, and review workflow changes.
+
+```flow
+1. Request arrives at the API
+2. Identity is checked
+3. Permission is checked
+4. Workflow runs and is logged
+```
+
+
 > **What you'll learn** — Why a workflow's *name* is not its identity, how clone-and-rename attacks bend business logic, and what immutable versioning and execution provenance do about it. Then the API side: why an exposed documentation endpoint is a map handed to strangers, and how inventory plus gateway policy turns "unknown routes" into "denied routes." Covers STAGE-02 and STAGE-03, controls CTRL-ORCH-001..003 and CTRL-API-001..004, detections DETECT-003/004.
 
 ## Prerequisites

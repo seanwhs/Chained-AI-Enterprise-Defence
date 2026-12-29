@@ -1,5 +1,22 @@
 # Chapter 10: Agentic AI Threat Modeling
 
+## In plain language: Agentic AI and RAG
+
+> **Picture it like this:** An open-book exam where someone may have slipped notes into the book.
+
+- **What:** RAG looks up documents to help a model answer. An agent can also take actions.
+- **Why it matters:** Text hidden in a document can try to give the model instructions (prompt injection).
+- **When to care:** Whenever a model reads content you do not fully control.
+- **How to defend:** Vet documents, treat retrieved text as data, limit tools and require approval for risky actions.
+
+```flow
+1. Document is scanned
+2. It enters the knowledge base
+3. Model retrieves it
+4. Risky actions need approval
+```
+
+
 > **In this chapter** — Agentic systems fail differently from ordinary applications: authority flows through a non-deterministic principal that reads untrusted content and calls powerful tools. This chapter gives you a repeatable threat-modeling method built on the registry's six AI threat domains and thirty cataloged threats (THREATAI-001 through THREATAI-030), mapped to the OWASP Top 10 for LLM Applications (2025), the NIST AI Risk Management Framework, and MITRE ATLAS at family level.
 
 ## Learning objectives

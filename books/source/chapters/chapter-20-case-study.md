@@ -1,5 +1,22 @@
 # Chapter 20: The Twelve-Stage Case Study
 
+## In plain language: Chained failures
+
+> **Picture it like this:** A burglar uses an open gate, then a key under the mat, then an unlocked safe.
+
+- **What:** Several small weaknesses that connect into one serious breach.
+- **Why it matters:** Each team may see only its own "minor" issue.
+- **When to care:** Any time one system trusts another.
+- **How to defend:** Draw who trusts whom, then break at least one link, ideally several.
+
+```flow
+1. Small weakness
+2. It gives access to a second system
+3. Access grows
+4. Data is exposed
+```
+
+
 > **In this chapter** — This is the book's centerpiece: a single synthetic enterprise where twelve individually small weaknesses chain into an enterprise-wide compromise reaching customer data. For each stage (STAGE-01..STAGE-12) you get what happened, the root cause, the controls that interrupt the chain, and the detection that would have caught it — then the pattern underneath, so you can recognize the chain in any enterprise, not just this one.
 
 ## Learning objectives

@@ -1,5 +1,22 @@
 # Chapter 12: Database Identity and Warehouse Security
 
+## In plain language: Databases and warehouses
+
+> **Picture it like this:** A records room holding everything, with links to other records rooms.
+
+- **What:** Databases store live data. Warehouses gather large amounts for analysis.
+- **Why it matters:** One broad account or cross-database link can expose far more than intended.
+- **When to care:** Wherever services or agents query data.
+- **How to defend:** Give each caller its own least-privilege account and review links between databases.
+
+```flow
+1. Caller authenticates
+2. Role limits the tables
+3. Query runs
+4. Access is audited
+```
+
+
 > **In this chapter** — A data warehouse is only as secure as the identities that connect to it. In the case study's ninth stage, one weak shared password opened all four bank MSSQL warehouses at once — destroying attribution, expanding blast radius, and making rotation a coordinated-downtime event (STAGE-09). This chapter shows how per-workload identities, least-privilege planes, segmentation, rotation, and login monitoring (DETECT-009) fix that class of failure.
 
 ## Learning objectives

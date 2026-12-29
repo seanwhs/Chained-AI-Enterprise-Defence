@@ -1,5 +1,22 @@
 # Part 6: MCP Server and Tool Security
 
+## In plain language: MCP servers and tools
+
+> **Picture it like this:** A power strip that lets an AI assistant plug into tools.
+
+- **What:** The Model Context Protocol (MCP) connects AI applications to tools and data.
+- **Why it matters:** An unprotected or over-powered tool lets a mistake or attacker act through the AI.
+- **When to care:** Before connecting any agent to real systems.
+- **How to defend:** Require authentication, grant narrow scopes, issue short-lived credentials and log every call.
+
+```flow
+1. Agent picks a tool
+2. Server checks identity
+3. Policy checks scope
+4. Tool runs and is logged
+```
+
+
 > **What you'll learn** — What the Model Context Protocol (MCP) is, why the agent-to-tool boundary is *the* defining trust boundary of AI-native architecture, and how a single configuration field — `authType: None` — deletes it. You will lint a synthetic MCP server configuration with the repo's `mcp-config-linter` rules, remediate it step by step to a hardened design, and wire up DETECT-008 so the boundary stays observed.
 
 ## Prerequisites

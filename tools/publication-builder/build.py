@@ -212,6 +212,8 @@ def main() -> int:
             f'lang: en', "---", "",
         ])
 
+    primers = "\n".join(json.loads((repo / "content/primers.json").read_text(encoding="utf-8")).values())
+
     license_note = "\n\n---\n\n**License:** Code MIT; documentation CC BY-SA 4.0. All exercise data is synthetic.\n"
 
     # ---------- Main book ----------
@@ -296,6 +298,7 @@ def main() -> int:
                 "- Force named owners on every decision (same discipline as the TTX).",
                 "- Keep demonstrations on the synthetic dataset only.",
                 "- Close each day with a known/assumed/unknown review.", ""]
+    trainer += ["", "# Foundations for beginners", "", primers]
     (repo / "build/trainer-guide.md").write_text("\n".join(trainer), encoding="utf-8")
     pandoc_to(repo / "build/trainer-guide.md", training / "trainer-guide.docx", training / "trainer-guide.pdf", "Trainer Guide", author)
 
@@ -308,6 +311,7 @@ def main() -> int:
     student += [f"- LAB-{l['number']:02d}: {l['title']} ({l['difficulty']})" for l in registry["labs"]]
     student += ["", "# Bring", "", "- Laptop with Node 22+ and Python 3.12+, or follow along in the portal.",
                 "- The portal runs locally: `npm run dev` in `apps/web-portal`.", ""]
+    student += ["", "# Foundations for beginners", "", primers]
     (repo / "build/student-guide.md").write_text("\n".join(student), encoding="utf-8")
     pandoc_to(repo / "build/student-guide.md", training / "student-guide.docx", training / "student-guide.pdf", "Student Guide", author)
 
@@ -320,6 +324,7 @@ def main() -> int:
     labinstr += [f"| Lab | Title | Stages | Difficulty |", "|---|---|---|---|"]
     labinstr += [f"| LAB-{l['number']:02d} | {l['title']} | {', '.join(l['stageIds']) or 'AI/RAG'} | {l['difficulty']} |" for l in registry["labs"]]
     labinstr += ["", "# Cohort checkpoints", ""] + [f"- {w}" for w in weeks]
+    labinstr += ["", "# Foundations for beginners", "", primers]
     (repo / "build/lab-instructions.md").write_text("\n".join(labinstr), encoding="utf-8")
     pandoc_to(repo / "build/lab-instructions.md", training / "lab-instructions.docx", training / "lab-instructions.pdf", "Lab Instructions", author)
 

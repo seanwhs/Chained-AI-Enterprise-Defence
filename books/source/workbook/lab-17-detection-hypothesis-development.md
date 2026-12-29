@@ -1,5 +1,22 @@
 # Lab 17: Detection Hypothesis Development
 
+## In plain language: Detection and the SOC
+
+> **Picture it like this:** Security cameras and the guard who watches them.
+
+- **What:** A security operations centre (SOC) watches logs and investigates alerts.
+- **Why it matters:** Prevention can fail, so you need to notice.
+- **When to care:** All the time, not only after an incident.
+- **How to defend:** Collect logs, write rules for suspicious patterns, and follow the trail across systems.
+
+```flow
+1. Events are logged
+2. A rule raises an alert
+3. An analyst investigates
+4. The team responds
+```
+
+
 **Maps to:** STAGE-01 · STAGE-04 · STAGE-08 (Chapter 16) · **Registry IDs:** LAB-017, CTRL-MON-002, CTRL-MCP-005, CTRL-SBX-002, CTRL-MCP-001 · **Difficulty:** Advanced
 
 > Everything in this lab operates on the project's committed synthetic dataset (`content/telemetry/soc-lab.ndjson`) and its generator — fabricated events only. Rules are written and tested against files; they are never pointed at any real log source, and no exploitation is performed to "validate" them.

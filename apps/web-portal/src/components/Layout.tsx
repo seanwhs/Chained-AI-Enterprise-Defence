@@ -5,6 +5,7 @@ import { registry } from "../lib/registry";
 
 const NAV = [
   { to: "/", label: "Home" },
+  { to: "/start", label: "Start here" },
   { to: "/roadmap", label: "Roadmap" },
   { to: "/book", label: "Book" },
   { to: "/workbook", label: "Workbook" },
@@ -26,7 +27,7 @@ const NAV = [
 ];
 
 const GROUPS = [
-  { label: "Learn", paths: ["/roadmap", "/book", "/tutorials", "/case-study", "/library"] },
+  { label: "Learn", paths: ["/start", "/roadmap", "/book", "/tutorials", "/case-study", "/library"] },
   { label: "Practice", paths: ["/exercises", "/workbook", "/soc", "/ttx", "/simulator", "/game"] },
   { label: "Explore", paths: ["/visualizer", "/threat-model", "/tools"] },
   { label: "More", paths: ["/mastery", "/references", "/downloads", "/about"] },

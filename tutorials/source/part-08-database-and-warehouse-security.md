@@ -1,5 +1,22 @@
 # Part 8: Database and Warehouse Security
 
+## In plain language: Databases and warehouses
+
+> **Picture it like this:** A records room holding everything, with links to other records rooms.
+
+- **What:** Databases store live data. Warehouses gather large amounts for analysis.
+- **Why it matters:** One broad account or cross-database link can expose far more than intended.
+- **When to care:** Wherever services or agents query data.
+- **How to defend:** Give each caller its own least-privilege account and review links between databases.
+
+```flow
+1. Caller authenticates
+2. Role limits the tables
+3. Query runs
+4. Access is audited
+```
+
+
 > **What you'll learn** — Why one weak shared password across four MSSQL warehouses destroys both security and accountability, and how per-workload identities, least privilege, linked-server governance, and monitoring restore it. You will read the registry's STAGE-09 and STAGE-10 facts, hand-run the DETECT-009 correlation on synthetic login events, and sequence a credential rotation that does not break the business.
 
 ## Prerequisites

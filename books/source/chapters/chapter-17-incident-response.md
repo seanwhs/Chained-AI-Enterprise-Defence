@@ -1,5 +1,22 @@
 # Chapter 17: Incident Response and Containment
 
+## In plain language: Incident response and zero trust
+
+> **Picture it like this:** A fire drill, plus doors that check your badge every time.
+
+- **What:** Incident response is the plan for a breach. Zero trust means verifying each request.
+- **Why it matters:** Improvising under pressure loses time and evidence.
+- **When to care:** Prepare before an incident; verify continuously.
+- **How to defend:** Name owners, contain, preserve evidence, recover, and check access per request.
+
+```flow
+1. Detect
+2. Contain
+3. Recover
+4. Learn and improve
+```
+
+
 > **In this chapter** — Detections tell you something is wrong; incident response (IR) is what you do about it — in the right order. This chapter walks the IR lifecycle using the registry's four responsive and recovery controls (CTRL-IR-001..004), with special attention to the step everyone skips: preserving evidence *before* taking destructive containment actions. The five TTX waves (TTXW-1..5) are your practice arena.
 
 ## Learning objectives

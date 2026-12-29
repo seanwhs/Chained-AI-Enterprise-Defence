@@ -1,5 +1,22 @@
 # Chapter 22: Conclusion and Practical Reference Material
 
+## In plain language: Chained failures
+
+> **Picture it like this:** A burglar uses an open gate, then a key under the mat, then an unlocked safe.
+
+- **What:** Several small weaknesses that connect into one serious breach.
+- **Why it matters:** Each team may see only its own "minor" issue.
+- **When to care:** Any time one system trusts another.
+- **How to defend:** Draw who trusts whom, then break at least one link, ideally several.
+
+```flow
+1. Small weakness
+2. It gives access to a second system
+3. Access grows
+4. Data is exposed
+```
+
+
 > **In this chapter** — We close the loop: what the whole book was really about (one canonical model, many consistent experiences), a condensed master checklist you can pin to the wall, and quick-reference tables of every control family, telemetry event, and detection ID used across Chapters 1–22. Finish here, then keep the registry as your working companion.
 
 ## Learning objectives

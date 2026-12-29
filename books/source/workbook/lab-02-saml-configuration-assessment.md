@@ -1,5 +1,22 @@
 # Lab 2: SAML Configuration Assessment
 
+## In plain language: Identity and SAML
+
+> **Picture it like this:** A passport office stamps you once and other desks trust the stamp.
+
+- **What:** SAML lets one login service vouch for you to other applications.
+- **Why it matters:** A forged or badly checked stamp lets someone pose as you.
+- **When to care:** Whenever staff use single sign-on, especially administrators.
+- **How to defend:** Verify signatures and recipients, use phishing-resistant MFA, and limit who can reach admin pages.
+
+```flow
+1. You sign in
+2. Login service issues a signed assertion
+3. App checks it
+4. App starts a session
+```
+
+
 **Maps to:** STAGE-01 · **Registry IDs:** LAB-002, CTRL-IAM-002 · **Difficulty:** Intermediate
 
 > The configuration block below is a synthetic teaching fixture. The endpoints, entity IDs, and values are all `.example` fictions. You will only read and rewrite JSON — never send anything anywhere.
