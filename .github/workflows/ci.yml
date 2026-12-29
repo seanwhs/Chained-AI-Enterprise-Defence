@@ -22,7 +22,7 @@ jobs:
       - name: Install Python tooling
         run: |
           python3 -m pip install --upgrade pip
-          pip install pytest fastapi "uvicorn[standard]" httpx python-pptx pypdf
+          pip install pytest fastapi "uvicorn[standard]" httpx python-pptx pypdf jsonschema
           sudo apt-get update && sudo apt-get install -y pandoc
 
       - name: Install JS dependencies

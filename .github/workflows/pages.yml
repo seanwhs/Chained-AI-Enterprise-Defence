@@ -30,7 +30,7 @@ jobs:
 
       - name: Install Python tooling
         run: |
-          pip install pytest fastapi "uvicorn[standard]" httpx pypdf python-docx
+          pip install pytest fastapi "uvicorn[standard]" httpx pypdf python-docx jsonschema
           sudo apt-get update && sudo apt-get install -y pandoc
 
       - name: Install JS dependencies
@@ -51,7 +51,6 @@ jobs:
           VITE_BASE: /${{ github.event.repository.name }}/
         run: |
           npm run build
-          cp dist/index.html dist/404.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
