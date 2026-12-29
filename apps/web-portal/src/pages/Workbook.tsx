@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { registry } from "../lib/registry";
 import { useMastery } from "../lib/store";
 import { Card, Chip, SectionTitle, Toggle } from "../components/ui";
@@ -6,7 +7,8 @@ import MarkdownDoc from "../components/MarkdownDoc";
 import type { DocJson } from "../lib/types";
 
 export default function Workbook() {
-  const [current, setCurrent] = useState<string>("LAB-001");
+  const [params] = useSearchParams();
+  const [current, setCurrent] = useState<string>(() => registry.labs.find(l => l.id === params.get("lab"))?.id ?? "LAB-001");
   const [doc, setDoc] = useState<DocJson | null>(null);
   const [loading, setLoading] = useState(false);
   const { mastery, mark } = useMastery();

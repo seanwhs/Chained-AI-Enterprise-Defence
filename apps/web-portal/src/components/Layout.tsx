@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { useLocal, type LearningMode } from "../lib/store";
 import { registry } from "../lib/registry";
 
@@ -24,6 +24,13 @@ const NAV = [
   { to: "/about", label: "About" },
 ];
 
+const GROUPS = [
+  { label: "Learn", paths: ["/roadmap", "/book", "/tutorials", "/case-study", "/library"] },
+  { label: "Practice", paths: ["/exercises", "/workbook", "/soc", "/ttx", "/simulator", "/game"] },
+  { label: "Explore", paths: ["/visualizer", "/threat-model", "/tools"] },
+  { label: "More", paths: ["/mastery", "/references", "/downloads", "/about"] },
+];
+
 const MODES: Array<{ id: LearningMode; label: string; hint: string }> = [
   { id: "applied", label: "Applied / Simulation", hint: "Hands-on summaries, minimal theory." },
   { id: "analytical", label: "Analytical / Standard", hint: "Balanced explanation with architecture detail." },
@@ -32,6 +39,7 @@ const MODES: Array<{ id: LearningMode; label: string; hint: string }> = [
 
 export default function Layout() {
   const [mode, setMode] = useLocal<LearningMode>("mode", "analytical");
+  const { pathname } = useLocation();
   return (
     <div className="min-h-screen">
       <header className="no-print sticky top-0 z-40 border-b border-[var(--line)] bg-[#0b1220]/95 backdrop-blur">
@@ -39,12 +47,19 @@ export default function Layout() {
           <NavLink to="/" className="mr-2 text-sm font-bold tracking-wide text-[var(--accent)]">
             ⛓ Chained AI Defense Academy
           </NavLink>
-          <nav aria-label="Primary" className="flex flex-1 flex-wrap gap-x-3 gap-y-1 text-sm">
-            {NAV.map(n => (
-              <NavLink key={n.to} to={n.to} end={n.to === "/"}
-                className={({ isActive }) => isActive ? "font-semibold text-[var(--accent)]" : "text-[var(--muted)] hover:text-[var(--ink)]"}>
-                {n.label}
-              </NavLink>
+          <nav aria-label="Primary" className="flex flex-1 flex-wrap gap-1 text-sm">
+            {GROUPS.map(g => (
+              <details key={g.label + pathname} name="nav" className="relative">
+                <summary className={`cursor-pointer rounded-md px-3 py-1.5 ${g.paths.includes(pathname) ? "font-semibold text-[var(--accent)]" : "text-[var(--muted)] hover:text-[var(--ink)]"}`}>{g.label}</summary>
+                <div className="absolute left-0 z-50 mt-1 w-44 rounded-lg border border-[var(--line)] bg-[var(--panel)] p-1 shadow-lg">
+                  {NAV.filter(n => g.paths.includes(n.to)).map(n => (
+                    <NavLink key={n.to} to={n.to}
+                      className={({ isActive }) => `block rounded px-3 py-1.5 ${isActive ? "text-[var(--accent)]" : "hover:bg-[var(--line)]"}`}>
+                      {n.label}
+                    </NavLink>
+                  ))}
+                </div>
+              </details>
             ))}
           </nav>
           <label className="flex items-center gap-2 text-xs text-[var(--muted)]">
