@@ -1,0 +1,305 @@
+{
+  "ok": true,
+  "summary": {
+    "stagesValidated": 12,
+    "criticalErrors": 0,
+    "warnings": 5,
+    "contentFilesScanned": 55,
+    "placeholderFindings": 0
+  },
+  "errors": [],
+  "warnings": [
+    "Lab 'LAB-011' (RAG pre-ingestion review) is cross-cutting and mapped to no single stage (intentional for AI/RAG coverage)",
+    "Lab 'LAB-017' (Detection hypothesis development) is not mapped from any stage though it targets stages ['STAGE-01', 'STAGE-04', 'STAGE-08']",
+    "Lab 'LAB-018' (Incident response) is not mapped from any stage though it targets stages ['STAGE-01', 'STAGE-06', 'STAGE-12']",
+    "Lab 'LAB-019' (Architecture resilience simulation) is not mapped from any stage though it targets stages ['STAGE-01', 'STAGE-04', 'STAGE-08', 'STAGE-10']",
+    "Lab 'LAB-020' (Enterprise defense design) is not mapped from any stage though it targets stages ['STAGE-01', 'STAGE-02', 'STAGE-03', 'STAGE-04', 'STAGE-05', 'STAGE-06', 'STAGE-07', 'STAGE-08', 'STAGE-09', 'STAGE-10', 'STAGE-11', 'STAGE-12']"
+  ],
+  "stages": [
+    {
+      "id": "STAGE-01",
+      "title": "Identity trust failure",
+      "chapter": "CHAPTER-003",
+      "labs": [
+        "LAB-001",
+        "LAB-002"
+      ],
+      "tutorial": "TUTORIAL-002",
+      "detections": [
+        "DETECT-001",
+        "DETECT-002"
+      ],
+      "telemetry": [
+        "TSCEN-001"
+      ],
+      "ttx": [
+        "TTXW-1"
+      ],
+      "simulator": [
+        "SIM-001",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-02",
+      "title": "Workflow manipulation",
+      "chapter": "CHAPTER-004",
+      "labs": [
+        "LAB-003"
+      ],
+      "tutorial": "TUTORIAL-003",
+      "detections": [
+        "DETECT-003"
+      ],
+      "telemetry": [
+        "TSCEN-002"
+      ],
+      "ttx": [
+        "TTXW-2"
+      ],
+      "simulator": [
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-03",
+      "title": "API documentation exposure",
+      "chapter": "CHAPTER-005",
+      "labs": [
+        "LAB-004"
+      ],
+      "tutorial": "TUTORIAL-003",
+      "detections": [
+        "DETECT-004"
+      ],
+      "telemetry": [
+        "TSCEN-007"
+      ],
+      "ttx": [
+        "omitted (documented)"
+      ],
+      "simulator": [
+        "SIM-002",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-04",
+      "title": "Sandbox isolation failure",
+      "chapter": "CHAPTER-006",
+      "labs": [
+        "LAB-005",
+        "LAB-006"
+      ],
+      "tutorial": "TUTORIAL-004",
+      "detections": [
+        "DETECT-005"
+      ],
+      "telemetry": [
+        "TSCEN-003"
+      ],
+      "ttx": [
+        "TTXW-2"
+      ],
+      "simulator": [
+        "SIM-003",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-05",
+      "title": "Search and infrastructure information exposure",
+      "chapter": "CHAPTER-007",
+      "labs": [
+        "LAB-016"
+      ],
+      "tutorial": "TUTORIAL-005",
+      "detections": [
+        "DETECT-013"
+      ],
+      "telemetry": [
+        "TSCEN-007"
+      ],
+      "ttx": [
+        "TTXW-3"
+      ],
+      "simulator": [
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-06",
+      "title": "Cache and session exposure",
+      "chapter": "CHAPTER-007",
+      "labs": [
+        "LAB-007"
+      ],
+      "tutorial": "TUTORIAL-005",
+      "detections": [
+        "DETECT-006"
+      ],
+      "telemetry": [
+        "TSCEN-005"
+      ],
+      "ttx": [
+        "TTXW-3"
+      ],
+      "simulator": [
+        "SIM-006",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-07",
+      "title": "Administrative configuration exposure",
+      "chapter": "CHAPTER-008",
+      "labs": [
+        "LAB-008"
+      ],
+      "tutorial": "TUTORIAL-005",
+      "detections": [
+        "DETECT-007"
+      ],
+      "telemetry": [
+        "TSCEN-005"
+      ],
+      "ttx": [
+        "omitted (documented)"
+      ],
+      "simulator": [
+        "SIM-004",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-08",
+      "title": "MCP authentication weakness",
+      "chapter": "CHAPTER-009",
+      "labs": [
+        "LAB-009",
+        "LAB-010"
+      ],
+      "tutorial": "TUTORIAL-006",
+      "detections": [
+        "DETECT-008"
+      ],
+      "telemetry": [
+        "TSCEN-004"
+      ],
+      "ttx": [
+        "TTXW-4"
+      ],
+      "simulator": [
+        "SIM-004",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-09",
+      "title": "Shared warehouse credentials",
+      "chapter": "CHAPTER-012",
+      "labs": [
+        "LAB-012"
+      ],
+      "tutorial": "TUTORIAL-008",
+      "detections": [
+        "DETECT-009"
+      ],
+      "telemetry": [
+        "TSCEN-006"
+      ],
+      "ttx": [
+        "TTXW-4"
+      ],
+      "simulator": [
+        "SIM-005",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-10",
+      "title": "Cross-database trust expansion",
+      "chapter": "CHAPTER-013",
+      "labs": [
+        "LAB-013"
+      ],
+      "tutorial": "TUTORIAL-008",
+      "detections": [
+        "DETECT-010"
+      ],
+      "telemetry": [
+        "TSCEN-007"
+      ],
+      "ttx": [
+        "TTXW-4"
+      ],
+      "simulator": [
+        "SIM-005",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-11",
+      "title": "Middleware and API specification exposure",
+      "chapter": "CHAPTER-014",
+      "labs": [
+        "LAB-014"
+      ],
+      "tutorial": "TUTORIAL-009",
+      "detections": [
+        "DETECT-011"
+      ],
+      "telemetry": [
+        "TSCEN-007"
+      ],
+      "ttx": [
+        "TTXW-5"
+      ],
+      "simulator": [
+        "SIM-002",
+        "SIM-009"
+      ],
+      "errors": []
+    },
+    {
+      "id": "STAGE-12",
+      "title": "Sensitive customer data exposure",
+      "chapter": "CHAPTER-015",
+      "labs": [
+        "LAB-015"
+      ],
+      "tutorial": "TUTORIAL-009",
+      "detections": [
+        "DETECT-012"
+      ],
+      "telemetry": [
+        "TSCEN-008"
+      ],
+      "ttx": [
+        "TTXW-5"
+      ],
+      "simulator": [
+        "SIM-007",
+        "SIM-008",
+        "SIM-009"
+      ],
+      "errors": []
+    }
+  ],
+  "contentQuality": {
+    "filesScanned": 55,
+    "findings": [],
+    "placeholderCounts": {},
+    "totalWords": 114297
+  }
+}

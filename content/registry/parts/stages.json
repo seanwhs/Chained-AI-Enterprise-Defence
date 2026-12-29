@@ -1,0 +1,625 @@
+{
+  "stages": [
+    {
+      "id": "STAGE-01",
+      "anchor": "step-01",
+      "title": "Identity trust failure",
+      "summary": "A SAML signature-verification weakness combined with a publicly reachable administrative interface undermines the identity trust boundary: an attacker can obtain an authenticated session without valid federation proof, and that session is then trusted by every downstream system.",
+      "failureCategory": "identity-trust",
+      "assetIds": ["ASSET-001", "ASSET-006"],
+      "trustBoundaryIds": ["TB-01", "TB-02", "TB-03"],
+      "impact": {
+        "business": "Full impersonation of workforce identities, access to administrative functions, and loss of the root of trust on which every later control depends.",
+        "technical": "Forged or replayed assertions are accepted; administrative functionality is reachable without network or authentication restrictions; sessions inherit excessive scope."
+      },
+      "threatIds": ["THREAT-001"],
+      "rootCauses": [
+        "Incomplete SAML validation (signature wrapping / missing assertion and recipient checks).",
+        "Administrative interface exposed to untrusted networks without compensating authentication.",
+        "No centralized revocation when identity anomalies appear.",
+        "Monitoring treats IdP events as noise instead of high-signal security data."
+      ],
+      "defensiveArchitecture": "Enforce complete XML signature validation with strict audience, recipient, and timestamp checks; publish administrative interfaces only through authenticated, restricted network paths; deploy phishing-resistant MFA for privileged roles; stream IdP events to the SOC with anomaly baselines; maintain a central session-revocation service so identity incidents end at the identity layer.",
+      "controls": {
+        "preventive": ["CTRL-IAM-001", "CTRL-IAM-002", "CTRL-IAM-003", "CTRL-IAM-005", "CTRL-ZT-002"],
+        "detective": ["CTRL-IAM-006", "CTRL-MON-001"],
+        "responsive": ["CTRL-IAM-004", "CTRL-IR-001"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-004", "THREATAI-026"],
+      "frameworkMappings": [
+        { "framework": "NIST-SP-800-63B", "item": "Authenticator assurance levels (AAL) and federation requirements", "note": "Federation to privileged applications requires higher AAL with phishing-resistant authenticators." },
+        { "framework": "OWASP-Top10-2021", "item": "A07:2021 Identification and Authentication Failures", "note": "Weak validation and exposed admin interface are canonical A07 failures." },
+        { "framework": "MITRE-ATTACK", "item": "T1606.001 — Forge Web Credentials: SAML Tokens", "note": "Defensive framing: detection of abnormal assertion signing patterns." },
+        { "framework": "CIS-Controls-v8", "item": "Control 6 — Access Control Management", "note": "Access granting and revocation processes for privileged interfaces." }
+      ],
+      "verification": [
+        { "criterion": "SAML responses failing signature, audience, or recipient validation are rejected in production", "method": "Negative test with modified assertions against the staging IdP flow" },
+        { "criterion": "Administrative interface is unreachable from untrusted networks", "method": "External attack-surface scan and network ACL review" },
+        { "criterion": "Privileged logins require phishing-resistant MFA and raise anomalies to the SOC", "method": "Control test with a test account and telemetry inspection" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-003",
+        "workbookLabIds": ["LAB-001", "LAB-002"],
+        "tutorialId": "TUTORIAL-002",
+        "portalRoute": "/case-study#step-01",
+        "graphAttackNodeId": "GAN-001",
+        "graphDefenseNodeId": "GDN-001",
+        "telemetryScenarioIds": ["TSCEN-001"],
+        "detectionIds": ["DETECT-001", "DETECT-002"],
+        "ttxWaveIds": ["TTXW-1"],
+        "simulatorScenarioIds": ["SIM-001", "SIM-009"],
+        "exerciseIds": ["EXERCISE-001"],
+        "socInvestigationIds": ["SOCINV-001"]
+      }
+    },
+    {
+      "id": "STAGE-02",
+      "anchor": "step-02",
+      "title": "Workflow manipulation",
+      "summary": "With an insider-grade session, workflows are cloned and renamed. The platform executes the modified copies as if they were the trusted originals because workflow identity is mutable and change control is advisory, not enforced.",
+      "failureCategory": "orchestration-governance",
+      "assetIds": ["ASSET-002"],
+      "trustBoundaryIds": ["TB-03"],
+      "impact": {
+        "business": "Business logic can be altered silently; data flows stop matching approved designs; audit evidence for change management collapses.",
+        "technical": "Cloned workflows execute with inherited permissions; rename breaks provenance; no signing or immutable versioning of workflow definitions."
+      },
+      "threatIds": ["THREAT-002"],
+      "rootCauses": [
+        "Workflow identity is not immutable (rename and clone preserve authorization).",
+        "Change control is process documentation only, not a technical gate.",
+        "Execution does not record provenance (who changed what, who approved, which version ran).",
+        "No drift detection between approved and deployed definitions."
+      ],
+      "defensiveArchitecture": "Treat workflow definitions as signed, versioned artifacts; require dual approval for changes to production workflows; bind execution authorization to the specific immutable version; alert on clone/rename/delete of production workflows; reconcile running definitions nightly against the approved registry.",
+      "controls": {
+        "preventive": ["CTRL-ORCH-001", "CTRL-ORCH-002", "CTRL-API-004"],
+        "detective": ["CTRL-ORCH-003", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-005"],
+      "frameworkMappings": [
+        { "framework": "OWASP-Top10-2021", "item": "A01:2021 Broken Access Control", "note": "Mutable identity lets unauthorized copies inherit trust." },
+        { "framework": "NIST-CSF-2.0", "item": "PR.AA — Identity Management, Authentication, and Access Control", "note": "Authorization tied to immutable artifact identity." },
+        { "framework": "CIS-Controls-v8", "item": "Control 16 — Application Software Security", "note": "Change management and integrity for application logic." }
+      ],
+      "verification": [
+        { "criterion": "Production workflow changes require recorded approval and produce signed versions", "method": "Attempt an unapproved change in staging; expect rejection" },
+        { "criterion": "Clone/rename of production workflows alerts the SOC within minutes", "method": "Tabletop test with synthetic change events" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-004",
+        "workbookLabIds": ["LAB-003"],
+        "tutorialId": "TUTORIAL-003",
+        "portalRoute": "/case-study#step-02",
+        "graphAttackNodeId": "GAN-002",
+        "graphDefenseNodeId": "GDN-002",
+        "telemetryScenarioIds": ["TSCEN-002"],
+        "detectionIds": ["DETECT-003"],
+        "ttxWaveIds": ["TTXW-2"],
+        "simulatorScenarioIds": ["SIM-009"],
+        "exerciseIds": ["EXERCISE-002"],
+        "socInvestigationIds": ["SOCINV-002"]
+      }
+    },
+    {
+      "id": "STAGE-03",
+      "anchor": "step-03",
+      "title": "API documentation exposure",
+      "summary": "An unauthenticated openapi.json endpoint hands the attacker a complete map of the internal API: routes, parameters, role names, and operational hints. Reconnaissance that would take weeks of probing becomes a single HTTP GET.",
+      "failureCategory": "information-disclosure",
+      "assetIds": ["ASSET-003"],
+      "trustBoundaryIds": ["TB-01"],
+      "impact": {
+        "business": "Accelerated attacker planning and higher-quality targeting of later stages; compliance exposure for unmanaged API inventory.",
+        "technical": "Documentation auto-generation enabled in production; no gateway policy for docs paths; API inventory incomplete."
+      },
+      "threatIds": ["THREAT-003"],
+      "rootCauses": [
+        "Framework defaults ship documentation endpoints without authentication.",
+        "No API inventory or ownership registry, so exposure goes unnoticed.",
+        "Gateway policies focus on data routes, not metadata routes.",
+        "Release checks never test for information disclosure."
+      ],
+      "defensiveArchitecture": "Disable or authenticate documentation endpoints in production; maintain a central API inventory with owners and environments; enforce gateway policies for metadata paths; add information-disclosure scanning to release pipelines; classify operational metadata and treat it as sensitive.",
+      "controls": {
+        "preventive": ["CTRL-API-001", "CTRL-API-002", "CTRL-ZT-001"],
+        "detective": ["CTRL-API-003", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-026"],
+      "frameworkMappings": [
+        { "framework": "OWASP-API-Top10-2023", "item": "API9:2023 Improper Inventory Management", "note": "Undocumented, unowned API metadata routes." },
+        { "framework": "OWASP-Top10-2021", "item": "A05:2021 Security Misconfiguration", "note": "Debug/docs defaults enabled in production." },
+        { "framework": "MITRE-ATTACK", "item": "T1592 — Gather Victim Host Information", "note": "Defensive framing: what the attacker gains and how to deny it." }
+      ],
+      "verification": [
+        { "criterion": "Documentation endpoints return 401/404 in production or are gateway-restricted", "method": "Automated release check and external scan" },
+        { "criterion": "Every API route has an inventory record with owner and environment", "method": "Inventory reconciliation report" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-005",
+        "workbookLabIds": ["LAB-004"],
+        "tutorialId": "TUTORIAL-003",
+        "portalRoute": "/case-study#step-03",
+        "graphAttackNodeId": "GAN-003",
+        "graphDefenseNodeId": "GDN-003",
+        "telemetryScenarioIds": ["TSCEN-007"],
+        "detectionIds": ["DETECT-004"],
+        "ttxWaveIds": [],
+        "simulatorScenarioIds": ["SIM-002", "SIM-009"],
+        "exerciseIds": ["EXERCISE-003"],
+        "socInvestigationIds": ["SOCINV-007"]
+      }
+    },
+    {
+      "id": "STAGE-04",
+      "anchor": "step-04",
+      "title": "Sandbox isolation failure",
+      "summary": "Code executed in the sandbox is able to run nested Python processes across the sandbox boundary and reach internal network services, demonstrating that the isolation zone has neither process containment nor egress control.",
+      "failureCategory": "isolation-failure",
+      "assetIds": ["ASSET-004"],
+      "trustBoundaryIds": ["TB-07"],
+      "impact": {
+        "business": "User-supplied code becomes a foothold inside the internal network; contamination of shared infrastructure and loss of the isolation guarantee customers believe they have.",
+        "technical": "Nested process execution allowed; no workload identity; outbound traffic unfiltered; containers run with excessive capabilities and writable runtimes."
+      },
+      "threatIds": ["THREAT-004"],
+      "rootCauses": [
+        "Sandbox runtime permits nested execution and shared kernel primitives.",
+        "Default-allow egress; no allowlist proxy.",
+        "No workload identity for sandbox tasks, so network ACLs cannot distinguish them.",
+        "Isolation claims are never verified by tests."
+      ],
+      "defensiveArchitecture": "Run each execution in a one-shot microVM or hardened container (no nested interpreters, read-only root filesystem, dropped capabilities, seccomp profiles); assign each sandbox a workload identity; route all egress through an allowlist proxy with identity-aware rules; enforce CPU/memory/time limits; continuously verify isolation with adversarial test payloads in CI.",
+      "controls": {
+        "preventive": ["CTRL-SBX-001", "CTRL-SBX-002", "CTRL-SBX-003", "CTRL-SBX-004", "CTRL-SBX-005"],
+        "detective": ["CTRL-MON-001", "CTRL-MON-002"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-027", "THREATAI-030"],
+      "frameworkMappings": [
+        { "framework": "NIST-SP-800-190", "item": "Application Container Security Guide (isolation and least functionality)", "note": "Container isolation, capabilities, and resource controls." },
+        { "framework": "OWASP-Top10-2021", "item": "A05:2021 Security Misconfiguration", "note": "Over-permissive runtime defaults." },
+        { "framework": "MITRE-ATTACK", "item": "T1611 — Escape to Host", "note": "Defensive framing: verify containers cannot escalate." }
+      ],
+      "verification": [
+        { "criterion": "Nested process execution is blocked by runtime policy", "method": "Automated isolation test suite with attempted nested execution" },
+        { "criterion": "All egress not on the allowlist is denied and logged", "method": "Egress negative tests from a canary sandbox" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-006",
+        "workbookLabIds": ["LAB-005", "LAB-006"],
+        "tutorialId": "TUTORIAL-004",
+        "portalRoute": "/case-study#step-04",
+        "graphAttackNodeId": "GAN-004",
+        "graphDefenseNodeId": "GDN-004",
+        "telemetryScenarioIds": ["TSCEN-003"],
+        "detectionIds": ["DETECT-005"],
+        "ttxWaveIds": ["TTXW-2"],
+        "simulatorScenarioIds": ["SIM-003", "SIM-009"],
+        "exerciseIds": ["EXERCISE-003"],
+        "socInvestigationIds": ["SOCINV-003"]
+      }
+    },
+    {
+      "id": "STAGE-05",
+      "anchor": "step-05",
+      "title": "Search and infrastructure information exposure",
+      "summary": "Unauthenticated access to an Elasticsearch cluster and exposed troubleshooting documentation reveal internal hostnames, ports, credentials in runbooks, and topology — a cartographer's map of the enterprise handed to the attacker.",
+      "failureCategory": "information-disclosure",
+      "assetIds": ["ASSET-003", "ASSET-005"],
+      "trustBoundaryIds": ["TB-04"],
+      "impact": {
+        "business": "Internal architecture and operational knowledge leak; every subsequent attack step becomes cheaper and quieter.",
+        "technical": "Search cluster reachable without authentication; runbooks contain live endpoints and secrets; infrastructure metadata unclassified."
+      },
+      "threatIds": ["THREAT-005"],
+      "rootCauses": [
+        "Internal services assumed unreachable from outside, but boundary drift exposed them.",
+        "Operational documentation stored in reachable locations with live credentials.",
+        "No classification of infrastructure metadata.",
+        "No monitoring for unauthenticated internal-service access."
+      ],
+      "defensiveArchitecture": "Require authentication and role-based authorization on all search clusters; keep internal services off shared networks with explicit zoning; purge secrets from operational documentation and store runbooks in an access-controlled wiki; classify infrastructure metadata; alert on any access to internal service endpoints lacking a valid service identity.",
+      "controls": {
+        "preventive": ["CTRL-CACHE-003", "CTRL-CACHE-004", "CTRL-ZT-001"],
+        "detective": ["CTRL-MON-001", "CTRL-MON-002"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-028"],
+      "frameworkMappings": [
+        { "framework": "OWASP-Top10-2021", "item": "A05:2021 Security Misconfiguration", "note": "Unauthenticated internal services and leaked documentation." },
+        { "framework": "NIST-CSF-2.0", "item": "ID.AM — Asset Management", "note": "Classify and govern infrastructure metadata." },
+        { "framework": "CIS-Controls-v8", "item": "Control 12 — Network Infrastructure Management", "note": "Zoning and access rules for internal services." }
+      ],
+      "verification": [
+        { "criterion": "Search cluster denies unauthenticated requests", "method": "Negative authentication test from the edge zone" },
+        { "criterion": "No live secrets in operational documentation", "method": "Documentation scanner in CI and periodic review" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-007",
+        "workbookLabIds": ["LAB-016"],
+        "tutorialId": "TUTORIAL-005",
+        "portalRoute": "/case-study#step-05",
+        "graphAttackNodeId": "GAN-005",
+        "graphDefenseNodeId": "GDN-005",
+        "telemetryScenarioIds": ["TSCEN-007"],
+        "detectionIds": ["DETECT-013"],
+        "ttxWaveIds": ["TTXW-3"],
+        "simulatorScenarioIds": ["SIM-009"],
+        "exerciseIds": ["EXERCISE-001"],
+        "socInvestigationIds": ["SOCINV-007"]
+      }
+    },
+    {
+      "id": "STAGE-06",
+      "anchor": "step-06",
+      "title": "Cache and session exposure",
+      "summary": "The Redis cache is reachable and holds session-related state — in the scenario, 746 active JWTs associated with 163 employees. Sessions are the currency of the enterprise, and the attacker now holds a large denomination of it.",
+      "failureCategory": "isolation-failure",
+      "assetIds": ["ASSET-006", "ASSET-001"],
+      "trustBoundaryIds": ["TB-04"],
+      "impact": {
+        "business": "Mass session compromise; forced emergency rotation; regulatory notification considerations; user-facing disruption from mass revocation.",
+        "technical": "Cache lacks authentication and network ACLs; long-lived JWTs stored in plaintext; no binding between token and holder; revocation not centralized."
+      },
+      "threatIds": ["THREAT-006"],
+      "rootCauses": [
+        "Redis deployed without auth/TLS/network restrictions.",
+        "Sessions cached without minimization, encryption, or short TTLs.",
+        "JWT lifecycle ignores revocation needs.",
+        "No playbook for mass session invalidation."
+      ],
+      "defensiveArchitecture": "Place caches in a dedicated zone with authentication, TLS, and network ACLs keyed to workload identity; store minimal, encrypted session material with short TTLs; implement server-side session state so tokens can be revoked centrally; rehearse mass-revocation runbooks; monitor bulk reads of session keys as a critical alert.",
+      "controls": {
+        "preventive": ["CTRL-CACHE-001", "CTRL-CACHE-002", "CTRL-IAM-004"],
+        "detective": ["CTRL-IAM-006", "CTRL-MON-001"],
+        "responsive": ["CTRL-IAM-004", "CTRL-IR-001"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-004", "THREATAI-022"],
+      "frameworkMappings": [
+        { "framework": "OWASP-Top10-2021", "item": "A07:2021 Identification and Authentication Failures", "note": "Session theft and weak token lifecycle." },
+        { "framework": "MITRE-ATTACK", "item": "T1528 — Steal Application Access Token", "note": "Defensive framing: bulk token access detection." },
+        { "framework": "NIST-SP-800-63B", "item": "Session management requirements", "note": "Session secrecy, lifecycle, and revocation." }
+      ],
+      "verification": [
+        { "criterion": "Cache rejects connections without workload identity and TLS", "method": "Negative connection tests from each zone" },
+        { "criterion": "Mass revocation of synthetic sessions completes within defined SLA", "method": "Quarterly revocation drill with synthetic tokens" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-007",
+        "workbookLabIds": ["LAB-007"],
+        "tutorialId": "TUTORIAL-005",
+        "portalRoute": "/case-study#step-06",
+        "graphAttackNodeId": "GAN-006",
+        "graphDefenseNodeId": "GDN-006",
+        "telemetryScenarioIds": ["TSCEN-005"],
+        "detectionIds": ["DETECT-006"],
+        "ttxWaveIds": ["TTXW-3"],
+        "simulatorScenarioIds": ["SIM-006", "SIM-009"],
+        "exerciseIds": ["EXERCISE-001"],
+        "socInvestigationIds": ["SOCINV-005"]
+      }
+    },
+    {
+      "id": "STAGE-07",
+      "anchor": "step-07",
+      "title": "Administrative configuration exposure",
+      "summary": "Through a live administrative session, the attacker reads an MCP_ADW_daily configuration block containing plaintext credentials — including a weak password reused elsewhere. Configuration has become a credential store.",
+      "failureCategory": "secrets-management",
+      "assetIds": ["ASSET-007"],
+      "trustBoundaryIds": ["TB-03", "TB-04"],
+      "impact": {
+        "business": "Credential sprawl multiplies the blast radius of one read; rotation is slow because owners are unknown; audit trails cannot say what the credential accessed.",
+        "technical": "Secrets in plaintext configuration; weak password policy for service accounts; admin sessions unmonitored; no secrets scanning in pipelines."
+      },
+      "threatIds": ["THREAT-007"],
+      "rootCauses": [
+        "Configuration files treated as convenient secret storage.",
+        "No central secrets manager, no rotation schedule, no ownership metadata.",
+        "Administrative sessions not recorded or constrained.",
+        "CI/CD never scans for embedded secrets."
+      ],
+      "defensiveArchitecture": "Move all service credentials to a secrets manager with rotation and per-consumer access grants; ban plaintext secrets with pipeline scanning and admission checks; grant admin sessions just-in-time elevation with recording; give service accounts unique strong credentials generated by the vault, never typed by humans.",
+      "controls": {
+        "preventive": ["CTRL-SEC-001", "CTRL-SEC-003", "CTRL-SEC-004", "CTRL-IAM-005"],
+        "detective": ["CTRL-SEC-002", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-001", "CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-021", "THREATAI-026"],
+      "frameworkMappings": [
+        { "framework": "MITRE-ATTACK", "item": "T1552.001 — Unsecured Credentials: Credentials In Files", "note": "Defensive framing: detect and eliminate credentials at rest in configs." },
+        { "framework": "OWASP-Top10-2021", "item": "A05:2021 Security Misconfiguration", "note": "Secrets embedded in application configuration." },
+        { "framework": "CIS-Controls-v8", "item": "Control 3 — Data Protection", "note": "Protect and manage secrets lifecycle." }
+      ],
+      "verification": [
+        { "criterion": "Secrets scanning blocks merges introducing plaintext credentials", "method": "CI test with a canary secret pattern" },
+        { "criterion": "All service credentials resolve from the secrets manager with 90-day rotation", "method": "Vault inventory reconciliation" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-008",
+        "workbookLabIds": ["LAB-008"],
+        "tutorialId": "TUTORIAL-005",
+        "portalRoute": "/case-study#step-07",
+        "graphAttackNodeId": "GAN-007",
+        "graphDefenseNodeId": "GDN-007",
+        "telemetryScenarioIds": ["TSCEN-005"],
+        "detectionIds": ["DETECT-007"],
+        "ttxWaveIds": [],
+        "simulatorScenarioIds": ["SIM-004", "SIM-009"],
+        "exerciseIds": ["EXERCISE-002"],
+        "socInvestigationIds": ["SOCINV-005"]
+      }
+    },
+    {
+      "id": "STAGE-08",
+      "anchor": "step-08",
+      "title": "MCP authentication weakness",
+      "summary": "The MCP SQL server is configured with authType=None and exposes a dynamic credential flow through an /sse endpoint. The agent-to-tool trust boundary — the defining boundary of AI-native architecture — simply does not exist on this path.",
+      "failureCategory": "ai-authorization",
+      "assetIds": ["ASSET-007", "ASSET-008"],
+      "trustBoundaryIds": ["TB-06"],
+      "impact": {
+        "business": "Any process that can reach the MCP endpoint can invoke database tools and receive live credentials; the AI platform becomes an unauthenticated gateway into the warehouse zone.",
+        "technical": "No server authentication; tool scopes undefined; dynamic credentials long-lived and unscoped; no session binding; no MCP audit trail."
+      },
+      "threatIds": ["THREAT-008"],
+      "rootCauses": [
+        "MCP server deployed with authentication disabled as a convenience default.",
+        "Dynamic credential issuance without scoping, expiry, or audience binding.",
+        "No per-tool authorization model.",
+        "Tool invocations not logged with agent identity."
+      ],
+      "defensiveArchitecture": "Require mutual authentication on every MCP server (authType=None must fail admission checks); authorize each tool with explicit scopes tied to the calling agent's identity; issue dynamic credentials through a broker that binds audience, expiry, and tool scope; log every tool invocation and credential issuance with correlation IDs; validate tool descriptors and schemas at registration.",
+      "controls": {
+        "preventive": ["CTRL-MCP-001", "CTRL-MCP-002", "CTRL-MCP-003", "CTRL-MCP-004", "CTRL-MCP-006", "CTRL-API-004"],
+        "detective": ["CTRL-MCP-005", "CTRL-MON-001"],
+        "responsive": ["CTRL-IAM-004", "CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-006", "THREATAI-007", "THREATAI-009", "THREATAI-010"],
+      "frameworkMappings": [
+        { "framework": "OWASP-LLM-Top10-2025", "item": "LLM06:2025 Excessive Agency", "note": "Unscoped tool authority delegated to agents." },
+        { "framework": "OWASP-Top10-2021", "item": "A07:2021 Identification and Authentication Failures", "note": "authType=None removes server authentication." },
+        { "framework": "NIST-AI-RMF-1.0", "item": "MAP and MEASURE functions", "note": "Map agent-to-tool trust, measure authorization effectiveness." }
+      ],
+      "verification": [
+        { "criterion": "MCP servers without authentication fail deployment admission", "method": "Admission policy test with authType=None fixture" },
+        { "criterion": "Dynamic credentials are short-lived, scoped, and audience-bound", "method": "Credential broker integration test" },
+        { "criterion": "Every tool invocation is traceable to an agent identity", "method": "Audit-log sampling with correlation IDs" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-009",
+        "workbookLabIds": ["LAB-009", "LAB-010"],
+        "tutorialId": "TUTORIAL-006",
+        "portalRoute": "/case-study#step-08",
+        "graphAttackNodeId": "GAN-008",
+        "graphDefenseNodeId": "GDN-008",
+        "telemetryScenarioIds": ["TSCEN-004"],
+        "detectionIds": ["DETECT-008"],
+        "ttxWaveIds": ["TTXW-4"],
+        "simulatorScenarioIds": ["SIM-004", "SIM-009"],
+        "exerciseIds": ["EXERCISE-004"],
+        "socInvestigationIds": ["SOCINV-004"]
+      }
+    },
+    {
+      "id": "STAGE-09",
+      "anchor": "step-09",
+      "title": "Shared warehouse credentials",
+      "summary": "The credential harvested in stage seven is a weak shared password reused across four bank MSSQL data warehouses. One secret now unlocks four critical systems, and none of them can tell which workload is actually connecting.",
+      "failureCategory": "database-identity",
+      "assetIds": ["ASSET-008", "ASSET-007"],
+      "trustBoundaryIds": ["TB-05"],
+      "impact": {
+        "business": "Simultaneous compromise of all four warehouses; impossible to attribute activity to a workload; rotation requires coordinated downtime across banking systems.",
+        "technical": "Shared account credentials; weak password policy; no per-workload identities; database logins unmonitored for cross-host reuse."
+      },
+      "threatIds": ["THREAT-009"],
+      "rootCauses": [
+        "Shared service accounts across databases for operational convenience.",
+        "Weak password generation and no vault-managed rotation.",
+        "No database-level workload identity or segmentation.",
+        "Login monitoring cannot flag the same credential from multiple sources."
+      ],
+      "defensiveArchitecture": "Issue one database identity per workload via the secrets broker; apply least-privilege schemas with separated read/write/admin planes; segment warehouses at the network layer; rotate credentials automatically on schedule and on incident; alert on any credential used from an unexpected host or across warehouses.",
+      "controls": {
+        "preventive": ["CTRL-DATA-001", "CTRL-DATA-002", "CTRL-SEC-001", "CTRL-ZT-001"],
+        "detective": ["CTRL-DATA-005", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-009", "THREATAI-028"],
+      "frameworkMappings": [
+        { "framework": "NIST-SP-800-53R5", "item": "AC-6 Least Privilege", "note": "Per-workload least-privilege database authorization." },
+        { "framework": "OWASP-Top10-2021", "item": "A07:2021 Identification and Authentication Failures", "note": "Shared weak credentials across critical systems." },
+        { "framework": "MITRE-ATTACK", "item": "T1078 — Valid Accounts", "note": "Defensive framing: cross-host credential reuse detection." }
+      ],
+      "verification": [
+        { "criterion": "No credential authenticates successfully to more than one warehouse", "method": "Cross-host login correlation query on synthetic audit data" },
+        { "criterion": "Warehouse credentials rotate automatically within policy window", "method": "Vault rotation report" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-012",
+        "workbookLabIds": ["LAB-012"],
+        "tutorialId": "TUTORIAL-008",
+        "portalRoute": "/case-study#step-09",
+        "graphAttackNodeId": "GAN-009",
+        "graphDefenseNodeId": "GDN-009",
+        "telemetryScenarioIds": ["TSCEN-006"],
+        "detectionIds": ["DETECT-009"],
+        "ttxWaveIds": ["TTXW-4"],
+        "simulatorScenarioIds": ["SIM-005", "SIM-009"],
+        "exerciseIds": ["EXERCISE-002"],
+        "socInvestigationIds": ["SOCINV-006"]
+      }
+    },
+    {
+      "id": "STAGE-10",
+      "anchor": "step-10",
+      "title": "Cross-database trust expansion",
+      "summary": "sys.servers, OPENQUERY, and fz_* parameter tables reveal a web of standing trust between warehouse systems. A query on one server silently executes with authority on another, so the attacker's reach expands across the warehouse zone without a single new login.",
+      "failureCategory": "cross-system-trust",
+      "assetIds": ["ASSET-008", "ASSET-010"],
+      "trustBoundaryIds": ["TB-05"],
+      "impact": {
+        "business": "Blast radius grows far beyond the initially compromised system; data lineage becomes unknowable; segregation between banking datasets erodes.",
+        "technical": "Ad-hoc distributed queries enabled; linked servers configured with elevated credentials; parameter tables alter behavior without change control; no monitoring of cross-database metadata access."
+      },
+      "threatIds": ["THREAT-010"],
+      "rootCauses": [
+        "Linked servers configured for convenience with privileged static credentials.",
+        "OPENQUERY and ad-hoc distributed queries left enabled.",
+        "Parameter tables (fz_*) modified without governance.",
+        "No data-lineage documentation of cross-system flows."
+      ],
+      "defensiveArchitecture": "Inventory every linked server with owner, purpose, and credential scope; disable ad-hoc distributed queries; replace OPENQUERY patterns with governed interfaces; place parameter tables under change control with audit; build lineage documentation; monitor metadata queries (sys.servers, linked-server catalogs) as reconnaissance signals.",
+      "controls": {
+        "preventive": ["CTRL-DATA-003", "CTRL-DATA-004", "CTRL-DATA-002", "CTRL-ZT-001"],
+        "detective": ["CTRL-DATA-005", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-002", "THREATAI-007"],
+      "frameworkMappings": [
+        { "framework": "NIST-SP-800-53R5", "item": "AC-4 Information Flow Enforcement", "note": "Governing flows between database trust domains." },
+        { "framework": "MITRE-ATTACK", "item": "T1213 — Data from Information Repositories", "note": "Defensive framing: detect repository-to-repository harvesting." },
+        { "framework": "OWASP-Top10-2021", "item": "A01:2021 Broken Access Control", "note": "Standing lateral trust exceeds user intent." }
+      ],
+      "verification": [
+        { "criterion": "Ad-hoc distributed queries are disabled on all warehouses", "method": "Configuration baseline scan" },
+        { "criterion": "Every linked server has an approved record with scoped credentials", "method": "Linked-server inventory reconciliation" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-013",
+        "workbookLabIds": ["LAB-013"],
+        "tutorialId": "TUTORIAL-008",
+        "portalRoute": "/case-study#step-10",
+        "graphAttackNodeId": "GAN-010",
+        "graphDefenseNodeId": "GDN-010",
+        "telemetryScenarioIds": ["TSCEN-007"],
+        "detectionIds": ["DETECT-010"],
+        "ttxWaveIds": ["TTXW-4"],
+        "simulatorScenarioIds": ["SIM-005", "SIM-009"],
+        "exerciseIds": ["EXERCISE-002"],
+        "socInvestigationIds": ["SOCINV-007"]
+      }
+    },
+    {
+      "id": "STAGE-11",
+      "anchor": "step-11",
+      "title": "Middleware and API specification exposure",
+      "summary": "An SMTPAP.bsp endpoint and an exposed ~190 KB Swagger 2.0 specification reveal middleware operations, integration partners, and parameter structures — the connective tissue between the enterprise and its partners.",
+      "failureCategory": "middleware-exposure",
+      "assetIds": ["ASSET-009", "ASSET-003"],
+      "trustBoundaryIds": ["TB-01", "TB-08"],
+      "impact": {
+        "business": "Partner-facing integration surface mapped; abuse of business flows becomes low-effort; exposure of how customer data moves between systems.",
+        "technical": "Specification published without authentication; middleware endpoints lack service identity; integration credentials referenced in spec examples."
+      },
+      "threatIds": ["THREAT-011"],
+      "rootCauses": [
+        "Specification treated as public documentation rather than internal asset.",
+        "Middleware endpoints rely on network obscurity instead of authentication.",
+        "Integration credentials embedded in examples and shared environments.",
+        "No lifecycle governance for API contracts."
+      ],
+      "defensiveArchitecture": "Authenticate middleware endpoints with service identities (mTLS or OAuth2 client credentials); gate specification access by partner identity; strip credential material from published contracts; register every contract in the API catalog with version and owner; monitor downloads of specification artifacts.",
+      "controls": {
+        "preventive": ["CTRL-MID-001", "CTRL-MID-002", "CTRL-MID-003", "CTRL-API-002", "CTRL-API-004"],
+        "detective": ["CTRL-API-003", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-002"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-026", "THREATAI-029"],
+      "frameworkMappings": [
+        { "framework": "OWASP-API-Top10-2023", "item": "API9:2023 Improper Inventory Management", "note": "Middleware contracts outside inventory and governance." },
+        { "framework": "OWASP-Top10-2021", "item": "A05:2021 Security Misconfiguration", "note": "Specification exposure without authentication." },
+        { "framework": "NIST-CSF-2.0", "item": "ID.AM — Asset Management", "note": "Middleware and contracts cataloged and classified." }
+      ],
+      "verification": [
+        { "criterion": "Specification endpoints require authenticated, authorized access", "method": "Negative access test from partner and edge zones" },
+        { "criterion": "No credential material present in published contracts", "method": "Contract linting in the API lifecycle pipeline" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-014",
+        "workbookLabIds": ["LAB-014"],
+        "tutorialId": "TUTORIAL-009",
+        "portalRoute": "/case-study#step-11",
+        "graphAttackNodeId": "GAN-011",
+        "graphDefenseNodeId": "GDN-011",
+        "telemetryScenarioIds": ["TSCEN-007"],
+        "detectionIds": ["DETECT-011"],
+        "ttxWaveIds": ["TTXW-5"],
+        "simulatorScenarioIds": ["SIM-002", "SIM-009"],
+        "exerciseIds": ["EXERCISE-003"],
+        "socInvestigationIds": ["SOCINV-007"]
+      }
+    },
+    {
+      "id": "STAGE-12",
+      "anchor": "step-12",
+      "title": "Sensitive customer data exposure",
+      "summary": "The chain reaches real customer data and pcode-related records. Authorization depends on a spoofable ApplicationName: MMAB2B header value, so presenting the right string substitutes for actual identity. The final trust boundary fails not with a bang, but with a header.",
+      "failureCategory": "sensitive-data",
+      "assetIds": ["ASSET-010", "ASSET-008"],
+      "trustBoundaryIds": ["TB-05", "TB-08"],
+      "impact": {
+        "business": "Regulatory breach exposure, customer harm, mandatory notification, forensic costs, and lasting trust damage — the full business impact of every earlier weakness, monetized in incidents.",
+        "technical": "Authorization accepts client-supplied application identity; no context-based access control on customer records; audit logs mutable; data access unmonitored for volume anomalies."
+      },
+      "threatIds": ["THREAT-012"],
+      "rootCauses": [
+        "Application identity derived from spoofable headers instead of credentials.",
+        "No context-based authorization (purpose, tenant, record-level).",
+        "Customer data governance lacks DLP and access analytics.",
+        "Audit trails writable by the application under test."
+      ],
+      "defensiveArchitecture": "Bind partner applications to cryptographic identities (mTLS client certificates or signed assertions); enforce context-based authorization on every customer-data access (identity, tenant, purpose, record sensitivity); deploy DLP on data paths with volume analytics; write audit records to append-only storage; rehearse incident response including customer-data containment, notification, and recovery validation.",
+      "controls": {
+        "preventive": ["CTRL-SP-001", "CTRL-SP-002", "CTRL-SP-003", "CTRL-SP-005", "CTRL-API-004", "CTRL-ZT-001"],
+        "detective": ["CTRL-SP-004", "CTRL-DATA-005", "CTRL-MON-001"],
+        "responsive": ["CTRL-IR-002", "CTRL-IR-003"],
+        "recovery": ["CTRL-IR-004"]
+      },
+      "aiThreatIds": ["THREATAI-002", "THREATAI-013", "THREATAI-021"],
+      "frameworkMappings": [
+        { "framework": "OWASP-API-Top10-2023", "item": "API1:2023 Broken Object Level Authorization", "note": "Object-level authorization missing on customer records." },
+        { "framework": "OWASP-Top10-2021", "item": "A01:2021 Broken Access Control", "note": "Spoofable identity substitutes for authorization." },
+        { "framework": "CIS-Controls-v8", "item": "Control 3 — Data Protection", "note": "Classification, handling, and monitoring of customer data." },
+        { "framework": "MITRE-ATTACK", "item": "T1078 — Valid Accounts", "note": "Defensive framing: abuse of trusted-but-unbound application identity." }
+      ],
+      "verification": [
+        { "criterion": "Customer-data endpoints reject requests without a verified application credential", "method": "Header-spoofing negative test (synthetic partner app)" },
+        { "criterion": "Audit records for customer access are append-only and complete", "method": "Audit integrity verification job" },
+        { "criterion": "Volume anomalies on customer data alert within defined threshold", "method": "Detection test with synthetic bulk access" }
+      ],
+      "mappings": {
+        "chapterId": "CHAPTER-015",
+        "workbookLabIds": ["LAB-015"],
+        "tutorialId": "TUTORIAL-009",
+        "portalRoute": "/case-study#step-12",
+        "graphAttackNodeId": "GAN-012",
+        "graphDefenseNodeId": "GDN-012",
+        "telemetryScenarioIds": ["TSCEN-008"],
+        "detectionIds": ["DETECT-012"],
+        "ttxWaveIds": ["TTXW-5"],
+        "simulatorScenarioIds": ["SIM-007", "SIM-008", "SIM-009"],
+        "exerciseIds": ["EXERCISE-005"],
+        "socInvestigationIds": ["SOCINV-008"]
+      }
+    }
+  ],
+  "omissions": [
+    { "id": "OMIT-001", "kind": "stage-ttx", "targetId": "STAGE-03", "reason": "API documentation exposure is a disclosure-stage weakness with limited time-pressured decision content; a tabletop wave would not exercise realistic command tension.", "compensatingCoverage": "Covered by LAB-004 (API exposure assessment), DETECT-004, SOCINV-007, and SIM-002 in the resilience simulator." },
+    { "id": "OMIT-002", "kind": "stage-ttx", "targetId": "STAGE-07", "reason": "Administrative configuration exposure is handled inside the stage-3/4 operational narrative; a dedicated inject would duplicate the secrets-rotation decision already exercised in wave four.", "compensatingCoverage": "Covered by LAB-008 (secrets management), DETECT-007, SOCINV-005, and SIM-004 in the resilience simulator." }
+  ]
+}

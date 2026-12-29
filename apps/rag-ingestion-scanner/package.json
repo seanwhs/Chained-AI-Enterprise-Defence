@@ -1,0 +1,12 @@
+{
+  "name": "@caied/rag-ingestion-scanner",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "RAG and knowledge-base pre-ingestion scanner — defensive document assessment (synthetic data only)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  }
+}

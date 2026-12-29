@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "summary": {
+    "passed": 23,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "check": "dependency lockfile present and parseable",
+      "status": "passed",
+      "detail": "276 packages pinned (package-lock.json)"
+    },
+    {
+      "check": "registry composition",
+      "status": "passed",
+      "detail": "  graph: object"
+    },
+    {
+      "check": "registry validation (schema, refs, duplicates)",
+      "status": "passed",
+      "detail": "Registry validation: PASS \u2014 0 critical errors, 0 warnings"
+    },
+    {
+      "check": "registry validation report clean",
+      "status": "passed",
+      "detail": "v1.0.0 checksum ea21a7137219b572\u2026"
+    },
+    {
+      "check": "traceability validation (twelve-stage coverage)",
+      "status": "passed",
+      "detail": "Content quality: 55 files, 114,297 words, 0 placeholder findings"
+    },
+    {
+      "check": "traceability report clean",
+      "status": "passed",
+      "detail": "12 stages, 0 critical errors"
+    },
+    {
+      "check": "python test suite",
+      "status": "passed",
+      "detail": "..............................                                           [100%]"
+    },
+    {
+      "check": "javascript test suite",
+      "status": "passed",
+      "detail": "             at least ~330ms faster with isolate: false \u2014 reuses workers across files instead of one per file"
+    },
+    {
+      "check": "portal production build present",
+      "status": "passed",
+      "detail": "index.html + 404.html; base-aware assets: False"
+    },
+    {
+      "check": "main book DOCX integrity",
+      "status": "passed",
+      "detail": "1856 paragraphs"
+    },
+    {
+      "check": "main book PDF integrity",
+      "status": "passed",
+      "detail": "104 pages"
+    },
+    {
+      "check": "workbook DOCX integrity",
+      "status": "passed",
+      "detail": "1206 paragraphs"
+    },
+    {
+      "check": "workbook PDF integrity",
+      "status": "passed",
+      "detail": "77 pages"
+    },
+    {
+      "check": "tutorial consolidated PDF integrity",
+      "status": "passed",
+      "detail": "52 pages"
+    },
+    {
+      "check": "workshop slides PPTX integrity",
+      "status": "passed",
+      "detail": "54 KB"
+    },
+    {
+      "check": "workshop slides PDF integrity",
+      "status": "passed",
+      "detail": "22 pages"
+    },
+    {
+      "check": "TTX playbook DOCX integrity",
+      "status": "passed",
+      "detail": "155 paragraphs"
+    },
+    {
+      "check": "TTX playbook PDF integrity",
+      "status": "passed",
+      "detail": "6 pages"
+    },
+    {
+      "check": "individual tutorial PDFs (13 expected)",
+      "status": "passed",
+      "detail": "found 13"
+    },
+    {
+      "check": "SHA256SUMS verification",
+      "status": "passed",
+      "detail": "35 files checked"
+    },
+    {
+      "check": "SBOM present and valid JSON",
+      "status": "passed",
+      "detail": "701 packages, SPDX SPDX-2.3"
+    },
+    {
+      "check": "release manifest artifacts present",
+      "status": "passed",
+      "detail": "35 artifacts"
+    },
+    {
+      "check": "license and governance files",
+      "status": "passed",
+      "detail": "all present"
+    }
+  ]
+}

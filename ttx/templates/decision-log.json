@@ -1,0 +1,15 @@
+{
+  "$comment": "TTX decision log template \u2014 synthetic exercise only",
+  "exercise": "chained-ai-enterprise-defense TTX",
+  "date": "",
+  "decisions": [
+    {
+      "id": "D-001",
+      "wave": "TTXW-1",
+      "inject": "TTX-001",
+      "decision": "",
+      "owner": "",
+      "timestamp": ""
+    }
+  ]
+}

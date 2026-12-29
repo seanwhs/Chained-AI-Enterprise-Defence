@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "name": "chained-ai-enterprise-defense",
+    "title": "Chained AI & Enterprise Defense: Securing MCP, RAG, Sandboxes, and Core Data Warehouses",
+    "version": "1.0.0",
+    "schemaVersion": "1.0.0",
+    "updated": "2026-12-29",
+    "license": { "code": "MIT", "docs": "CC-BY-SA-4.0" },
+    "compatibility": ["1.0.0"],
+    "authorBio": "Sean Wong is an Enterprise Architect, AI-Native Full-Stack Developer, and ACTA-certified Technical Trainer based in Singapore. He works at the intersection of agentic AI engineering and cybersecurity operations, designing secure, AI-augmented systems for high-stakes environments. Through training in Singapore and regulated industries, he helps engineers and technical leaders move from experimental AI pilots to resilient production systems.",
+    "description": "Canonical content registry for the Chained AI & Enterprise Defense open-source education ecosystem. Single source of truth for the twelve-stage case study, security controls, AI threat model, synthetic telemetry, detections, labs, TTX, simulations, publications, and references. All deliverables consume or reference this registry; identifiers are stable even when wording or ordering changes."
+  }
+}

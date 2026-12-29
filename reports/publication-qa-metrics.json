@@ -1,0 +1,32 @@
+{
+  "generatedOn": "2026-12-29",
+  "artifacts": {
+    "main-book": {
+      "wordCount": 49507,
+      "chapters": 22
+    },
+    "workbook": {
+      "wordCount": 34769,
+      "labs": 20
+    },
+    "tutorials": {
+      "wordCount": 22678,
+      "parts": 13
+    },
+    "training": {
+      "guides": 3,
+      "sessions": 11,
+      "weeks": 6
+    },
+    "slides": {
+      "slides": 24
+    },
+    "ttx": {
+      "playbook": true,
+      "templates": 3
+    },
+    "ai-threat-model": {
+      "threats": 30
+    }
+  }
+}

@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python tooling
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install pytest fastapi "uvicorn[standard]" httpx python-pptx pypdf
+          sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Install JS dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Compose and validate registry
+        run: |
+          python3 tools/registry-validator/build_registry.py
+          python3 tools/registry-validator/validate_registry.py
+
+      - name: Generate synthetic telemetry
+        run: python3 services/telemetry-generator/generate.py --out content/telemetry/soc-lab.ndjson
+
+      - name: Python tests
+        run: python3 -m pytest tests/ -q
+
+      - name: JavaScript tests
+        run: npm test
+
+      - name: Sync portal data and build portal
+        run: |
+          python3 scripts/sync_portal_data.py
+          npm run build
+
+      - name: Traceability validation (release gate)
+        run: python3 tools/traceability-validator/traceability.py
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: reports/

@@ -1,0 +1,18 @@
+# Node
+node_modules/
+apps/web-portal/dist/
+apps/web-portal/test-results/
+apps/web-portal/playwright-report/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Build intermediates
+build/
+
+# Local environment
+.env
+.DS_Store

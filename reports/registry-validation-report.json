@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "registryVersion": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "schemaFile": "content/schemas/registry.schema.json",
+  "contentChecksumSha256": "ea21a7137219b57283ccb1f2e94337cda73c7fe50d59db2c76f07953d31e5058",
+  "counts": {
+    "stages": 12,
+    "controls": 57,
+    "threats": 12,
+    "aiThreats": 30,
+    "detections": 13,
+    "telemetryEvents": 14,
+    "telemetryScenarios": 8,
+    "labs": 20,
+    "exercises": 6,
+    "ttxWaves": 5,
+    "ttxInjects": 12,
+    "socInvestigations": 8,
+    "resilienceScenarios": 9,
+    "references": 22,
+    "glossary": 24,
+    "graphNodes": 38,
+    "totalIdentifiers": 355
+  },
+  "criticalErrors": [],
+  "warnings": []
+}

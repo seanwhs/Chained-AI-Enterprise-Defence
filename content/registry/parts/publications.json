@@ -1,0 +1,79 @@
+{
+  "publications": {
+    "book": {
+      "title": "Chained AI & Enterprise Defense: Securing MCP, RAG, Sandboxes, and Core Data Warehouses",
+      "chapters": [
+        { "id": "CHAPTER-001", "number": 1, "title": "Introduction to Chained Enterprise Security Failures", "file": "books/source/chapters/chapter-01-introduction.md", "stageIds": ["STAGE-01", "STAGE-02", "STAGE-03", "STAGE-04", "STAGE-05", "STAGE-06", "STAGE-07", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-11", "STAGE-12"], "objectiveIds": ["OBJ-001"] },
+        { "id": "CHAPTER-002", "number": 2, "title": "Enterprise Trust Boundaries and Identity Architecture", "file": "books/source/chapters/chapter-02-trust-boundaries.md", "stageIds": ["STAGE-01"], "objectiveIds": ["OBJ-002"] },
+        { "id": "CHAPTER-003", "number": 3, "title": "SAML, Authentication, Federation, and Session Security", "file": "books/source/chapters/chapter-03-saml-session-security.md", "stageIds": ["STAGE-01", "STAGE-06"], "objectiveIds": ["OBJ-002"] },
+        { "id": "CHAPTER-004", "number": 4, "title": "Workflow Orchestration and Execution Governance", "file": "books/source/chapters/chapter-04-workflow-governance.md", "stageIds": ["STAGE-02"], "objectiveIds": ["OBJ-003"] },
+        { "id": "CHAPTER-005", "number": 5, "title": "API Security and Documentation Exposure", "file": "books/source/chapters/chapter-05-api-security.md", "stageIds": ["STAGE-03"], "objectiveIds": ["OBJ-004"] },
+        { "id": "CHAPTER-006", "number": 6, "title": "Sandbox Architecture and Network Isolation", "file": "books/source/chapters/chapter-06-sandbox-isolation.md", "stageIds": ["STAGE-04"], "objectiveIds": ["OBJ-005"] },
+        { "id": "CHAPTER-007", "number": 7, "title": "Search, Cache, and Infrastructure Information Security", "file": "books/source/chapters/chapter-07-search-cache-infrastructure.md", "stageIds": ["STAGE-05", "STAGE-06"], "objectiveIds": ["OBJ-002", "OBJ-005"] },
+        { "id": "CHAPTER-008", "number": 8, "title": "Secrets, Configuration, and Workload Identity", "file": "books/source/chapters/chapter-08-secrets-workload-identity.md", "stageIds": ["STAGE-07"], "objectiveIds": ["OBJ-006"] },
+        { "id": "CHAPTER-009", "number": 9, "title": "MCP Architecture and Security", "file": "books/source/chapters/chapter-09-mcp-security.md", "stageIds": ["STAGE-08"], "objectiveIds": ["OBJ-007"] },
+        { "id": "CHAPTER-010", "number": 10, "title": "Agentic AI Threat Modeling", "file": "books/source/chapters/chapter-10-agentic-threat-modeling.md", "stageIds": ["STAGE-08"], "objectiveIds": ["OBJ-007"] },
+        { "id": "CHAPTER-011", "number": 11, "title": "RAG and Knowledge-Base Security", "file": "books/source/chapters/chapter-11-rag-security.md", "stageIds": ["STAGE-12"], "objectiveIds": ["OBJ-008"] },
+        { "id": "CHAPTER-012", "number": 12, "title": "Database Identity and Warehouse Security", "file": "books/source/chapters/chapter-12-database-security.md", "stageIds": ["STAGE-09"], "objectiveIds": ["OBJ-009"] },
+        { "id": "CHAPTER-013", "number": 13, "title": "Cross-Database Trust and Data Governance", "file": "books/source/chapters/chapter-13-cross-database-trust.md", "stageIds": ["STAGE-10"], "objectiveIds": ["OBJ-009"] },
+        { "id": "CHAPTER-014", "number": 14, "title": "Middleware and Integration Security", "file": "books/source/chapters/chapter-14-middleware-security.md", "stageIds": ["STAGE-11"], "objectiveIds": ["OBJ-004"] },
+        { "id": "CHAPTER-015", "number": 15, "title": "Sensitive Data Protection", "file": "books/source/chapters/chapter-15-sensitive-data.md", "stageIds": ["STAGE-12"], "objectiveIds": ["OBJ-010"] },
+        { "id": "CHAPTER-016", "number": 16, "title": "SOC Monitoring and Detection Engineering", "file": "books/source/chapters/chapter-16-soc-detection.md", "stageIds": ["STAGE-01", "STAGE-04", "STAGE-06", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-12"], "objectiveIds": ["OBJ-011"] },
+        { "id": "CHAPTER-017", "number": 17, "title": "Incident Response and Containment", "file": "books/source/chapters/chapter-17-incident-response.md", "stageIds": ["STAGE-01", "STAGE-06", "STAGE-12"], "objectiveIds": ["OBJ-012"] },
+        { "id": "CHAPTER-018", "number": 18, "title": "Zero Trust Enterprise Architecture", "file": "books/source/chapters/chapter-18-zero-trust.md", "stageIds": ["STAGE-10", "STAGE-12"], "objectiveIds": ["OBJ-012"] },
+        { "id": "CHAPTER-019", "number": 19, "title": "Resilience Engineering and Blast-Radius Reduction", "file": "books/source/chapters/chapter-19-resilience.md", "stageIds": ["STAGE-01", "STAGE-04", "STAGE-10"], "objectiveIds": ["OBJ-001", "OBJ-012"] },
+        { "id": "CHAPTER-020", "number": 20, "title": "The Twelve-Stage Case Study", "file": "books/source/chapters/chapter-20-case-study.md", "stageIds": ["STAGE-01", "STAGE-02", "STAGE-03", "STAGE-04", "STAGE-05", "STAGE-06", "STAGE-07", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-11", "STAGE-12"], "objectiveIds": ["OBJ-001"] },
+        { "id": "CHAPTER-021", "number": 21, "title": "Enterprise Implementation Roadmap", "file": "books/source/chapters/chapter-21-roadmap.md", "stageIds": ["STAGE-01", "STAGE-02", "STAGE-03", "STAGE-04", "STAGE-05", "STAGE-06", "STAGE-07", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-11", "STAGE-12"], "objectiveIds": ["OBJ-012"] },
+        { "id": "CHAPTER-022", "number": 22, "title": "Conclusion and Practical Reference Material", "file": "books/source/chapters/chapter-22-conclusion.md", "stageIds": ["STAGE-01", "STAGE-02", "STAGE-03", "STAGE-04", "STAGE-05", "STAGE-06", "STAGE-07", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-11", "STAGE-12"], "objectiveIds": ["OBJ-001", "OBJ-012"] }
+      ]
+    },
+    "workbook": {
+      "title": "Chained AI & Enterprise Defense — Companion Practical Workbook",
+      "labIds": ["LAB-001", "LAB-002", "LAB-003", "LAB-004", "LAB-005", "LAB-006", "LAB-007", "LAB-008", "LAB-009", "LAB-010", "LAB-011", "LAB-012", "LAB-013", "LAB-014", "LAB-015", "LAB-016", "LAB-017", "LAB-018", "LAB-019", "LAB-020"]
+    },
+    "tutorials": [
+      { "id": "TUTORIAL-000", "number": 0, "title": "Introduction: How to Use This Series", "file": "tutorials/source/part-00-introduction.md", "stageIds": [] },
+      { "id": "TUTORIAL-001", "number": 1, "title": "Understanding Chained Trust Failures", "file": "tutorials/source/part-01-understanding-chained-trust-failures.md", "stageIds": ["STAGE-01", "STAGE-12"] },
+      { "id": "TUTORIAL-002", "number": 2, "title": "Identity and SAML Security", "file": "tutorials/source/part-02-identity-and-saml-security.md", "stageIds": ["STAGE-01", "STAGE-06"] },
+      { "id": "TUTORIAL-003", "number": 3, "title": "Workflow and API Security", "file": "tutorials/source/part-03-workflow-and-api-security.md", "stageIds": ["STAGE-02", "STAGE-03"] },
+      { "id": "TUTORIAL-004", "number": 4, "title": "Sandbox Isolation and Egress", "file": "tutorials/source/part-04-sandbox-isolation-and-egress.md", "stageIds": ["STAGE-04"] },
+      { "id": "TUTORIAL-005", "number": 5, "title": "Secrets, Cache, and Session Security", "file": "tutorials/source/part-05-secrets-cache-and-session-security.md", "stageIds": ["STAGE-05", "STAGE-06", "STAGE-07"] },
+      { "id": "TUTORIAL-006", "number": 6, "title": "MCP Server and Tool Security", "file": "tutorials/source/part-06-mcp-server-and-tool-security.md", "stageIds": ["STAGE-08"] },
+      { "id": "TUTORIAL-007", "number": 7, "title": "Agentic AI and RAG Security", "file": "tutorials/source/part-07-agentic-ai-and-rag-security.md", "stageIds": ["STAGE-08", "STAGE-12"] },
+      { "id": "TUTORIAL-008", "number": 8, "title": "Database and Warehouse Security", "file": "tutorials/source/part-08-database-and-warehouse-security.md", "stageIds": ["STAGE-09", "STAGE-10"] },
+      { "id": "TUTORIAL-009", "number": 9, "title": "Middleware and Sensitive Data", "file": "tutorials/source/part-09-middleware-and-sensitive-data.md", "stageIds": ["STAGE-11", "STAGE-12"] },
+      { "id": "TUTORIAL-010", "number": 10, "title": "SOC Detection and Investigation", "file": "tutorials/source/part-10-soc-detection-and-investigation.md", "stageIds": ["STAGE-01", "STAGE-04", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-12"] },
+      { "id": "TUTORIAL-011", "number": 11, "title": "Incident Response and Zero Trust", "file": "tutorials/source/part-11-incident-response-and-zero-trust.md", "stageIds": ["STAGE-01", "STAGE-06", "STAGE-10", "STAGE-12"] },
+      { "id": "TUTORIAL-012", "number": 12, "title": "Resilience Simulation and Capstone", "file": "tutorials/source/part-12-resilience-simulation-and-capstone.md", "stageIds": ["STAGE-01", "STAGE-02", "STAGE-03", "STAGE-04", "STAGE-05", "STAGE-06", "STAGE-07", "STAGE-08", "STAGE-09", "STAGE-10", "STAGE-11", "STAGE-12"] }
+    ],
+    "training": {
+      "workshop": {
+        "title": "Chained AI & Enterprise Defense — Two-Day Instructor-Led Workshop",
+        "sessions": [
+          "Day 1 S1: Chained failures and trust boundaries (Ch. 1-2, stages overview)",
+          "Day 1 S2: Identity, SAML, and session security (Ch. 3, STAGE-01/06, LAB-001/002)",
+          "Day 1 S3: Workflow and API governance (Ch. 4-5, STAGE-02/03, LAB-003/004)",
+          "Day 1 S4: Sandbox isolation and egress (Ch. 6, STAGE-04, LAB-005/006)",
+          "Day 1 S5: Secrets, cache, and session security (Ch. 7-8, STAGE-05/06/07, LAB-007/008)",
+          "Day 2 S1: MCP and agentic security (Ch. 9-10, STAGE-08, LAB-009/010)",
+          "Day 2 S2: RAG and data security (Ch. 11, LAB-011)",
+          "Day 2 S3: Database and middleware security (Ch. 12-14, STAGE-09/10/11, LAB-012/013/014)",
+          "Day 2 S4: SOC investigation (Ch. 16, LAB-016/017)",
+          "Day 2 S5: Incident response and TTX capstone (Ch. 17, TTX waves, LAB-018)",
+          "Day 2 S6: Resilience simulation and defense design (Ch. 18-19, LAB-019/020)"
+        ]
+      },
+      "cohort": {
+        "title": "Chained AI & Enterprise Defense — Six-Week Self-Paced Cohort",
+        "weeks": [
+          "Week 1: Chained failures, trust boundaries, identity (Ch. 1-3; Tutorials 0-2; LAB-001/002)",
+          "Week 2: Workflow and API governance (Ch. 4-5; Tutorial 3; LAB-003/004)",
+          "Week 3: Isolation — sandbox, cache, secrets (Ch. 6-8; Tutorials 4-5; LAB-005/006/007/008)",
+          "Week 4: AI security — MCP, agents, RAG (Ch. 9-11; Tutorials 6-7; LAB-009/010/011)",
+          "Week 5: Data — warehouses, middleware, sensitive data (Ch. 12-15; Tutorials 8-9; LAB-012/013/014/015)",
+          "Week 6: Operations — SOC, IR, zero trust, capstone (Ch. 16-21; Tutorials 10-12; LAB-016..020 + TTX)"
+        ]
+      }
+    }
+  }
+}

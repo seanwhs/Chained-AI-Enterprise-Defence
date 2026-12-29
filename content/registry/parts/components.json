@@ -1,0 +1,44 @@
+{
+  "components": [
+    { "id": "COMP-001", "name": "Workforce users", "type": "user", "trustZone": "Corporate LAN / VPN", "criticality": "medium", "stageIds": ["STAGE-01", "STAGE-06"] },
+    { "id": "COMP-002", "name": "Corporate SAML identity provider", "type": "identity-provider", "trustZone": "Identity zone", "criticality": "critical", "stageIds": ["STAGE-01"], "dependsOn": ["COMP-001"] },
+    { "id": "COMP-003", "name": "Administrative web interface", "type": "application", "trustZone": "Identity zone", "criticality": "critical", "stageIds": ["STAGE-01", "STAGE-07"], "dependsOn": ["COMP-002"] },
+    { "id": "COMP-004", "name": "Workflow orchestration platform", "type": "workflow", "trustZone": "Application zone", "criticality": "high", "stageIds": ["STAGE-02"], "dependsOn": ["COMP-002"] },
+    { "id": "COMP-005", "name": "API gateway and development services", "type": "gateway", "trustZone": "Edge zone", "criticality": "high", "stageIds": ["STAGE-03", "STAGE-11"], "dependsOn": ["COMP-004"] },
+    { "id": "COMP-006", "name": "Sandbox code-execution service", "type": "sandbox", "trustZone": "Isolation zone", "criticality": "high", "stageIds": ["STAGE-04"], "dependsOn": ["COMP-005"] },
+    { "id": "COMP-007", "name": "Elasticsearch search cluster", "type": "search", "trustZone": "Data zone", "criticality": "high", "stageIds": ["STAGE-05"], "dependsOn": ["COMP-004"] },
+    { "id": "COMP-008", "name": "Redis session and cache cluster", "type": "cache", "trustZone": "Data zone", "criticality": "critical", "stageIds": ["STAGE-05", "STAGE-06"], "dependsOn": ["COMP-002", "COMP-003"] },
+    { "id": "COMP-009", "name": "Administrative configuration store", "type": "application", "trustZone": "Application zone", "criticality": "critical", "stageIds": ["STAGE-07"], "dependsOn": ["COMP-003"] },
+    { "id": "COMP-010", "name": "AI agent platform", "type": "ai-agent", "trustZone": "AI zone", "criticality": "high", "stageIds": ["STAGE-08"], "dependsOn": ["COMP-002", "COMP-011"] },
+    { "id": "COMP-011", "name": "MCP SQL server", "type": "mcp-server", "trustZone": "AI tool zone", "criticality": "critical", "stageIds": ["STAGE-08"], "dependsOn": ["COMP-010", "COMP-012"] },
+    { "id": "COMP-012", "name": "Bank warehouse A (MSSQL)", "type": "database", "trustZone": "Warehouse zone", "criticality": "critical", "stageIds": ["STAGE-08", "STAGE-09", "STAGE-10"], "dependsOn": ["COMP-011"] },
+    { "id": "COMP-013", "name": "Bank warehouse B (MSSQL)", "type": "database", "trustZone": "Warehouse zone", "criticality": "critical", "stageIds": ["STAGE-09", "STAGE-10"], "dependsOn": ["COMP-012"] },
+    { "id": "COMP-014", "name": "Bank warehouse C (MSSQL)", "type": "database", "trustZone": "Warehouse zone", "criticality": "critical", "stageIds": ["STAGE-09", "STAGE-10"], "dependsOn": ["COMP-012"] },
+    { "id": "COMP-015", "name": "Bank warehouse D (MSSQL)", "type": "database", "trustZone": "Warehouse zone", "criticality": "critical", "stageIds": ["STAGE-09", "STAGE-10"], "dependsOn": ["COMP-012"] },
+    { "id": "COMP-016", "name": "Middleware integration platform (SMTPAP.bsp)", "type": "middleware", "trustZone": "Integration zone", "criticality": "high", "stageIds": ["STAGE-11", "STAGE-12"], "dependsOn": ["COMP-005"] },
+    { "id": "COMP-017", "name": "Customer master data store", "type": "data-store", "trustZone": "Warehouse zone", "criticality": "critical", "stageIds": ["STAGE-12"], "dependsOn": ["COMP-016"] },
+    { "id": "COMP-018", "name": "B2B partner application (MMAB2B)", "type": "application", "trustZone": "Partner zone", "criticality": "high", "stageIds": ["STAGE-12"], "dependsOn": ["COMP-016"] }
+  ],
+  "trustBoundaries": [
+    { "id": "TB-01", "name": "Internet to edge", "description": "Boundary between untrusted networks and the organization's edge services; policy is enforced by WAF and API gateway.", "between": ["Internet", "Edge zone"], "stageIds": ["STAGE-03", "STAGE-11"] },
+    { "id": "TB-02", "name": "Edge to identity zone", "description": "Federation boundary where SAML assertions become sessions; validation quality defines identity trust.", "between": ["Edge zone", "Identity zone"], "stageIds": ["STAGE-01"] },
+    { "id": "TB-03", "name": "Identity to application zone", "description": "Authorized sessions cross into applications; authorization boundaries must be enforced per application, not inherited.", "between": ["Identity zone", "Application zone"], "stageIds": ["STAGE-01", "STAGE-02", "STAGE-07"] },
+    { "id": "TB-04", "name": "Application to data zone", "description": "Applications reach caches, search, and configuration stores; service identity and network ACLs govern the crossing.", "between": ["Application zone", "Data zone"], "stageIds": ["STAGE-05", "STAGE-06", "STAGE-07"] },
+    { "id": "TB-05", "name": "Cross-warehouse trust", "description": "Linked servers and cross-database queries create lateral trust between warehouses; must be cataloged and firewalled.", "between": ["Data zone", "Warehouse zone"], "stageIds": ["STAGE-09", "STAGE-10", "STAGE-12"] },
+    { "id": "TB-06", "name": "Agent to tool boundary", "description": "AI agents invoke MCP tools; server authentication, tool scopes, and dynamic credentials define this boundary.", "between": ["AI zone", "AI tool zone"], "stageIds": ["STAGE-08"] },
+    { "id": "TB-07", "name": "Sandbox egress boundary", "description": "Code executed in sandboxes must cross an explicit egress allowlist; default-deny networking is required.", "between": ["Isolation zone", "Application zone"], "stageIds": ["STAGE-04"] },
+    { "id": "TB-08", "name": "Partner to middleware boundary", "description": "B2B partners reach middleware with application identity; spoofable identity headers break this boundary.", "between": ["Partner zone", "Integration zone"], "stageIds": ["STAGE-11", "STAGE-12"] }
+  ],
+  "assets": [
+    { "id": "ASSET-001", "name": "Workforce credentials and sessions", "classification": "confidential", "description": "Passwords, MFA factors, SAML assertions, and active session tokens for employees.", "stageIds": ["STAGE-01", "STAGE-06"] },
+    { "id": "ASSET-002", "name": "Workflow definitions", "classification": "internal", "description": "Orchestration workflows whose identity and change history drive execution.", "stageIds": ["STAGE-02"] },
+    { "id": "ASSET-003", "name": "API surface and topology documentation", "classification": "internal", "description": "OpenAPI/Swagger documents, route maps, and operational runbooks revealing system structure.", "stageIds": ["STAGE-03", "STAGE-05", "STAGE-11"] },
+    { "id": "ASSET-004", "name": "Sandbox execution context", "classification": "internal", "description": "Code, environment variables, and mounted secrets available inside execution sandboxes.", "stageIds": ["STAGE-04"] },
+    { "id": "ASSET-005", "name": "Search indices and infrastructure metadata", "classification": "internal", "description": "Elasticsearch documents including hostnames, IPs, ports, and troubleshooting data.", "stageIds": ["STAGE-05"] },
+    { "id": "ASSET-006", "name": "Cached session tokens", "classification": "restricted", "description": "Session-related JWTs stored in Redis, e.g. the scenario's 746 active JWTs across 163 employees.", "stageIds": ["STAGE-06"] },
+    { "id": "ASSET-007", "name": "MCP configuration and database credentials", "classification": "restricted", "description": "MCP server configuration including authType settings and connection credentials such as MCP_ADW_daily.", "stageIds": ["STAGE-07", "STAGE-08"] },
+    { "id": "ASSET-008", "name": "Warehouse data", "classification": "confidential", "description": "Analytics and operational data across the four bank MSSQL warehouses.", "stageIds": ["STAGE-09", "STAGE-10"] },
+    { "id": "ASSET-009", "name": "Integration specifications", "classification": "internal", "description": "Middleware Swagger 2.0 specification (~190 KB) and service contracts.", "stageIds": ["STAGE-11"] },
+    { "id": "ASSET-010", "name": "Customer PII and pcode records", "classification": "customer-pii", "description": "Real customer data and product-code records reachable in the final stage.", "stageIds": ["STAGE-12"] }
+  ]
+}

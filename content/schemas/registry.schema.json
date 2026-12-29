@@ -1,0 +1,567 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chained-ai-enterprise-defense.dev/schemas/registry.schema.json",
+  "title": "Chained AI & Enterprise Defense — canonical content registry schema",
+  "type": "object",
+  "required": ["meta", "objectives", "components", "trustBoundaries", "assets", "stages", "threats", "aiThreats", "controls", "telemetryEvents", "telemetryScenarios", "detections", "labs", "exercises", "ttxWaves", "ttxInjects", "socInvestigations", "graph", "resilience", "publications", "references", "glossary", "omissions"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": { "$ref": "#/$defs/meta" },
+    "objectives": { "type": "array", "items": { "$ref": "#/$defs/objective" } },
+    "components": { "type": "array", "items": { "$ref": "#/$defs/component" } },
+    "trustBoundaries": { "type": "array", "items": { "$ref": "#/$defs/trustBoundary" } },
+    "assets": { "type": "array", "items": { "$ref": "#/$defs/asset" } },
+    "stages": { "type": "array", "items": { "$ref": "#/$defs/stage" }, "minItems": 12, "maxItems": 12 },
+    "threats": { "type": "array", "items": { "$ref": "#/$defs/threat" } },
+    "aiThreats": { "type": "array", "items": { "$ref": "#/$defs/aiThreat" } },
+    "controls": { "type": "array", "items": { "$ref": "#/$defs/control" } },
+    "telemetryEvents": { "type": "array", "items": { "$ref": "#/$defs/telemetryEvent" } },
+    "telemetryScenarios": { "type": "array", "items": { "$ref": "#/$defs/telemetryScenario" } },
+    "detections": { "type": "array", "items": { "$ref": "#/$defs/detection" } },
+    "labs": { "type": "array", "items": { "$ref": "#/$defs/lab" } },
+    "exercises": { "type": "array", "items": { "$ref": "#/$defs/exercise" } },
+    "ttxWaves": { "type": "array", "items": { "$ref": "#/$defs/ttxWave" } },
+    "ttxInjects": { "type": "array", "items": { "$ref": "#/$defs/ttxInject" } },
+    "socInvestigations": { "type": "array", "items": { "$ref": "#/$defs/socInvestigation" } },
+    "graph": { "$ref": "#/$defs/graph" },
+    "resilience": { "$ref": "#/$defs/resilience" },
+    "publications": { "$ref": "#/$defs/publications" },
+    "references": { "type": "array", "items": { "$ref": "#/$defs/reference" } },
+    "glossary": { "type": "array", "items": { "$ref": "#/$defs/glossaryEntry" } },
+    "omissions": { "type": "array", "items": { "$ref": "#/$defs/omission" } }
+  },
+  "$defs": {
+    "meta": {
+      "type": "object",
+      "required": ["name", "title", "version", "schemaVersion", "updated", "license", "authorBio", "description"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "const": "chained-ai-enterprise-defense" },
+        "title": { "type": "string" },
+        "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "updated": { "type": "string", "format": "date" },
+        "license": {
+          "type": "object",
+          "required": ["code", "docs"],
+          "properties": {
+            "code": { "const": "MIT" },
+            "docs": { "const": "CC-BY-SA-4.0" }
+          },
+          "additionalProperties": false
+        },
+        "authorBio": { "type": "string", "minLength": 100 },
+        "description": { "type": "string" },
+        "compatibility": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Registry schema versions a consumer accepts."
+        }
+      },
+      "additionalProperties": false
+    },
+    "objective": {
+      "type": "object",
+      "required": ["id", "competency", "description", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id", "pattern": "^OBJ-\\d{3}$" },
+        "competency": { "type": "string" },
+        "description": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "chapterIds": { "type": "array", "items": { "$ref": "#/$defs/chapterId" } }
+      }
+    },
+    "component": {
+      "type": "object",
+      "required": ["id", "name", "type", "trustZone", "criticality", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^COMP-\\d{3}$", "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "type": { "enum": ["user", "identity-provider", "application", "workflow", "ai-agent", "mcp-server", "sandbox", "cache", "search", "database", "middleware", "data-store", "gateway"] },
+        "trustZone": { "type": "string" },
+        "criticality": { "enum": ["low", "medium", "high", "critical"] },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "dependsOn": { "type": "array", "items": { "pattern": "^COMP-\\d{3}$", "$ref": "#/$defs/id" } }
+      }
+    },
+    "trustBoundary": {
+      "type": "object",
+      "required": ["id", "name", "description", "between"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^TB-\\d{2}$", "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "between": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "required": ["id", "name", "classification", "description", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^ASSET-\\d{3}$", "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "classification": { "enum": ["public", "internal", "confidential", "restricted", "customer-pii"] },
+        "description": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } }
+      }
+    },
+    "stage": {
+      "type": "object",
+      "required": ["id", "anchor", "title", "summary", "failureCategory", "assetIds", "trustBoundaryIds", "impact", "threatIds", "rootCauses", "defensiveArchitecture", "controls", "aiThreatIds", "frameworkMappings", "verification", "mappings"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/stageId" },
+        "anchor": { "type": "string", "pattern": "^step-\\d{2}$" },
+        "title": { "type": "string" },
+        "summary": { "type": "string" },
+        "failureCategory": { "enum": ["identity-trust", "orchestration-governance", "information-disclosure", "isolation-failure", "secrets-management", "ai-authorization", "database-identity", "cross-system-trust", "middleware-exposure", "sensitive-data"] },
+        "assetIds": { "type": "array", "items": { "pattern": "^ASSET-\\d{3}$", "$ref": "#/$defs/id" } },
+        "trustBoundaryIds": { "type": "array", "items": { "pattern": "^TB-\\d{2}$", "$ref": "#/$defs/id" } },
+        "impact": {
+          "type": "object",
+          "required": ["business", "technical"],
+          "properties": { "business": { "type": "string" }, "technical": { "type": "string" } },
+          "additionalProperties": false
+        },
+        "threatIds": { "type": "array", "items": { "pattern": "^THREAT-\\d{3}$", "$ref": "#/$defs/id" } },
+        "rootCauses": { "type": "array", "items": { "type": "string" } },
+        "defensiveArchitecture": { "type": "string" },
+        "controls": {
+          "type": "object",
+          "required": ["preventive", "detective", "responsive", "recovery"],
+          "additionalProperties": false,
+          "properties": {
+            "preventive": { "type": "array", "items": { "$ref": "#/$defs/controlId" } },
+            "detective": { "type": "array", "items": { "$ref": "#/$defs/controlId" } },
+            "responsive": { "type": "array", "items": { "$ref": "#/$defs/controlId" } },
+            "recovery": { "type": "array", "items": { "$ref": "#/$defs/controlId" } }
+          }
+        },
+        "aiThreatIds": { "type": "array", "items": { "pattern": "^THREATAI-\\d{3}$", "$ref": "#/$defs/id" } },
+        "frameworkMappings": { "$ref": "#/$defs/frameworkMappings" },
+        "verification": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["criterion", "method"],
+            "properties": { "criterion": { "type": "string" }, "method": { "type": "string" } },
+            "additionalProperties": false
+          }
+        },
+        "mappings": { "$ref": "#/$defs/stageMappings" }
+      }
+    },
+    "threat": {
+      "type": "object",
+      "required": ["id", "title", "description", "category", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^THREAT-\\d{3}$", "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "enum": ["identity", "orchestration", "api", "isolation", "cache-session", "secrets", "mcp", "database", "middleware", "sensitive-data", "ai"] },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "controlIds": { "type": "array", "items": { "$ref": "#/$defs/controlId" } }
+      }
+    },
+    "aiThreat": {
+      "type": "object",
+      "required": ["id", "domain", "title", "description", "defensiveNotes", "controlIds", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^THREATAI-\\d{3}$", "$ref": "#/$defs/id" },
+        "domain": { "enum": ["agent", "mcp", "rag", "model-prompt", "data-privacy", "infrastructure"] },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "defensiveNotes": { "type": "string" },
+        "controlIds": { "type": "array", "items": { "$ref": "#/$defs/controlId" } },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "frameworkMappings": { "$ref": "#/$defs/frameworkMappings" }
+      }
+    },
+    "control": {
+      "type": "object",
+      "required": ["id", "category", "name", "types", "summary", "implementation", "stageIds", "verification"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/controlId" },
+        "category": { "enum": ["IAM", "ORCH", "API", "SBX", "CACHE", "SEC", "MCP", "RAG", "DATA", "MID", "SP", "IR", "ZT", "MON"] },
+        "name": { "type": "string" },
+        "types": { "type": "array", "minItems": 1, "items": { "enum": ["preventive", "detective", "responsive", "recovery"] } },
+        "summary": { "type": "string" },
+        "implementation": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "threatIds": { "type": "array", "items": { "pattern": "^THREAT-\\d{3}$", "$ref": "#/$defs/id" } },
+        "aiThreatIds": { "type": "array", "items": { "pattern": "^THREATAI-\\d{3}$", "$ref": "#/$defs/id" } },
+        "frameworkMappings": { "$ref": "#/$defs/frameworkMappings" },
+        "verification": { "type": "string" }
+      }
+    },
+    "telemetryEvent": {
+      "type": "object",
+      "required": ["id", "name", "source", "fields", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^TELEM-\\d{3}$", "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "source": { "type": "string" },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "type", "description"],
+            "properties": { "name": { "type": "string" }, "type": { "type": "string" }, "description": { "type": "string" } },
+            "additionalProperties": false
+          }
+        },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } }
+      }
+    },
+    "telemetryScenario": {
+      "type": "object",
+      "required": ["id", "name", "description", "eventIds", "stageIds", "detectionIds", "normalBaseline"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^TSCEN-\\d{3}$", "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "eventIds": { "type": "array", "items": { "pattern": "^TELEM-\\d{3}$", "$ref": "#/$defs/id" } },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "detectionIds": { "type": "array", "items": { "pattern": "^DETECT-\\d{3}$", "$ref": "#/$defs/id" } },
+        "normalBaseline": { "type": "string" },
+        "anomalyDescription": { "type": "string" }
+      }
+    },
+    "detection": {
+      "type": "object",
+      "required": ["id", "title", "hypothesis", "logSources", "logic", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^DETECT-\\d{3}$", "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "hypothesis": { "type": "string" },
+        "logSources": { "type": "array", "items": { "type": "string" } },
+        "logic": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "controlIds": { "type": "array", "items": { "$ref": "#/$defs/controlId" } }
+      }
+    },
+    "lab": {
+      "type": "object",
+      "required": ["id", "number", "title", "description", "stageIds", "file"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^LAB-\\d{3}$", "$ref": "#/$defs/id" },
+        "number": { "type": "integer", "minimum": 1, "maximum": 20 },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "file": { "type": "string" },
+        "chapterIds": { "type": "array", "items": { "$ref": "#/$defs/chapterId" } },
+        "difficulty": { "enum": ["beginner", "intermediate", "advanced"] }
+      }
+    },
+    "exercise": {
+      "type": "object",
+      "required": ["id", "title", "description", "stageIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^EXERCISE-\\d{3}$", "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "labIds": { "type": "array", "items": { "pattern": "^LAB-\\d{3}$", "$ref": "#/$defs/id" } }
+      }
+    },
+    "ttxWave": {
+      "type": "object",
+      "required": ["id", "number", "title", "description", "stageIds", "injectIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^TTXW-\\d$", "$ref": "#/$defs/id" },
+        "number": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "injectIds": { "type": "array", "items": { "pattern": "^TTX-\\d{3}$", "$ref": "#/$defs/id" } },
+        "complications": { "type": "array", "items": { "type": "string" } },
+        "facilitatorGuidance": { "type": "string" },
+        "evaluationCriteria": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "ttxInject": {
+      "type": "object",
+      "required": ["id", "waveId", "title", "body", "decisionRequired", "expectedDiscussion", "evaluation"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^TTX-\\d{3}$", "$ref": "#/$defs/id" },
+        "waveId": { "pattern": "^TTXW-\\d$", "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "decisionRequired": { "type": "string" },
+        "expectedDiscussion": { "type": "array", "items": { "type": "string" } },
+        "evaluation": { "type": "string" }
+      }
+    },
+    "socInvestigation": {
+      "type": "object",
+      "required": ["id", "number", "name", "description", "stageIds", "telemetryScenarioIds", "detectionIds", "objectives", "guidedQuestions"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^SOCINV-\\d{3}$", "$ref": "#/$defs/id" },
+        "number": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+        "telemetryScenarioIds": { "type": "array", "items": { "pattern": "^TSCEN-\\d{3}$", "$ref": "#/$defs/id" } },
+        "detectionIds": { "type": "array", "items": { "pattern": "^DETECT-\\d{3}$", "$ref": "#/$defs/id" } },
+        "objectives": { "type": "array", "items": { "type": "string" } },
+        "guidedQuestions": { "type": "array", "items": { "type": "string" } },
+        "solutionRef": { "type": "string" }
+      }
+    },
+    "graph": {
+      "type": "object",
+      "required": ["attackNodes", "attackEdges", "defenseNodes", "defenseEdges", "interrupts"],
+      "additionalProperties": false,
+      "properties": {
+        "attackNodes": { "type": "array", "items": { "$ref": "#/$defs/graphNode" } },
+        "attackEdges": { "type": "array", "items": { "$ref": "#/$defs/graphEdge" } },
+        "defenseNodes": { "type": "array", "items": { "$ref": "#/$defs/graphNode" } },
+        "defenseEdges": { "type": "array", "items": { "$ref": "#/$defs/graphEdge" } },
+        "interrupts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["controlId", "attackEdge"],
+            "properties": { "controlId": { "$ref": "#/$defs/controlId" }, "attackEdge": { "type": "string" }, "note": { "type": "string" } },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "graphNode": {
+      "type": "object",
+      "required": ["id", "label", "kind", "description", "stageId"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^(GAN|GDN)-\\d{3}$", "$ref": "#/$defs/id" },
+        "label": { "type": "string" },
+        "kind": { "enum": ["entry", "step", "asset", "control", "boundary", "detection", "recovery"] },
+        "description": { "type": "string" },
+        "stageId": { "$ref": "#/$defs/stageId" },
+        "controlIds": { "type": "array", "items": { "$ref": "#/$defs/controlId" } }
+      }
+    },
+    "graphEdge": {
+      "type": "object",
+      "required": ["source", "target", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "source": { "type": "string" },
+        "target": { "type": "string" },
+        "label": { "type": "string" }
+      }
+    },
+    "resilience": {
+      "type": "object",
+      "required": ["scenarios", "presets", "assumptions"],
+      "additionalProperties": false,
+      "properties": {
+        "scenarios": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "failureDescription", "componentIds", "relevantControlIds", "expectedExposure"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "pattern": "^SIM-\\d{3}$", "$ref": "#/$defs/id" },
+              "name": { "type": "string" },
+              "failureDescription": { "type": "string" },
+              "componentIds": { "type": "array", "items": { "pattern": "^COMP-\\d{3}$", "$ref": "#/$defs/id" } },
+              "relevantControlIds": { "type": "array", "items": { "$ref": "#/$defs/controlId" } },
+              "expectedExposure": { "type": "string" },
+              "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } }
+            }
+          }
+        },
+        "presets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "description", "controlIds"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "pattern": "^PRESET-\\d{3}$", "$ref": "#/$defs/id" },
+              "name": { "type": "string" },
+              "description": { "type": "string" },
+              "controlIds": { "type": "array", "items": { "$ref": "#/$defs/controlId" } }
+            }
+          }
+        },
+        "assumptions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "publications": {
+      "type": "object",
+      "required": ["book", "workbook", "tutorials", "training"],
+      "additionalProperties": false,
+      "properties": {
+        "book": {
+          "type": "object",
+          "required": ["title", "chapters"],
+          "additionalProperties": false,
+          "properties": {
+            "title": { "type": "string" },
+            "chapters": {
+              "type": "array",
+              "minItems": 22,
+              "maxItems": 22,
+              "items": {
+                "type": "object",
+                "required": ["id", "number", "title", "file", "stageIds"],
+                "additionalProperties": false,
+                "properties": {
+                  "id": { "pattern": "^CHAPTER-\\d{3}$", "$ref": "#/$defs/id" },
+                  "number": { "type": "integer", "minimum": 1, "maximum": 22 },
+                  "title": { "type": "string" },
+                  "file": { "type": "string" },
+                  "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } },
+                  "objectiveIds": { "type": "array", "items": { "pattern": "^OBJ-\\d{3}$", "$ref": "#/$defs/id" } }
+                }
+              }
+            }
+          }
+        },
+        "workbook": {
+          "type": "object",
+          "required": ["title", "labIds"],
+          "additionalProperties": false,
+          "properties": {
+            "title": { "type": "string" },
+            "labIds": { "type": "array", "items": { "pattern": "^LAB-\\d{3}$", "$ref": "#/$defs/id" } }
+          }
+        },
+        "tutorials": {
+          "type": "array",
+          "minItems": 13,
+          "maxItems": 13,
+          "items": {
+            "type": "object",
+            "required": ["id", "number", "title", "file", "stageIds"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "pattern": "^TUTORIAL-\\d{3}$", "$ref": "#/$defs/id" },
+              "number": { "type": "integer", "minimum": 0, "maximum": 12 },
+              "title": { "type": "string" },
+              "file": { "type": "string" },
+              "stageIds": { "type": "array", "items": { "$ref": "#/$defs/stageId" } }
+            }
+          }
+        },
+        "training": {
+          "type": "object",
+          "required": ["workshop", "cohort"],
+          "additionalProperties": false,
+          "properties": {
+            "workshop": {
+              "type": "object",
+              "required": ["title", "sessions"],
+              "properties": {
+                "title": { "type": "string" },
+                "sessions": { "type": "array", "items": { "type": "string" } }
+              },
+              "additionalProperties": false
+            },
+            "cohort": {
+              "type": "object",
+              "required": ["title", "weeks"],
+              "properties": {
+                "title": { "type": "string" },
+                "weeks": { "type": "array", "items": { "type": "string" } }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "required": ["id", "title", "url", "publisher"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^REF-\\d{3}$", "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "publisher": { "type": "string" },
+        "version": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "glossaryEntry": {
+      "type": "object",
+      "required": ["term", "definition"],
+      "additionalProperties": false,
+      "properties": {
+        "term": { "type": "string" },
+        "definition": { "type": "string" },
+        "related": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "omission": {
+      "type": "object",
+      "required": ["id", "kind", "targetId", "reason", "compensatingCoverage"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "pattern": "^OMIT-\\d{3}$", "$ref": "#/$defs/id" },
+        "kind": { "enum": ["stage-lab", "stage-ttx", "stage-soc", "stage-sim"] },
+        "targetId": { "type": "string" },
+        "reason": { "type": "string" },
+        "compensatingCoverage": { "type": "string" }
+      }
+    },
+    "id": { "type": "string", "minLength": 5, "maxLength": 40 },
+    "stageId": { "type": "string", "pattern": "^STAGE-(0[1-9]|1[0-2])$" },
+    "controlId": { "type": "string", "pattern": "^CTRL-[A-Z]{2,5}-\\d{3}$" },
+    "chapterId": { "type": "string", "pattern": "^CHAPTER-\\d{3}$" },
+    "frameworkMappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["framework", "item", "note"],
+        "properties": {
+          "framework": { "enum": ["NIST-CSF-2.0", "NIST-SP-800-53R5", "NIST-SP-800-207", "NIST-AI-RMF-1.0", "NIST-SP-800-63B", "NIST-SP-800-190", "OWASP-Top10-2021", "OWASP-API-Top10-2023", "OWASP-LLM-Top10-2025", "MITRE-ATTACK", "MITRE-ATLAS", "CIS-Controls-v8"] },
+          "item": { "type": "string" },
+          "note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "stageMappings": {
+      "type": "object",
+      "required": ["chapterId", "workbookLabIds", "tutorialId", "portalRoute", "graphAttackNodeId", "graphDefenseNodeId", "telemetryScenarioIds", "detectionIds", "ttxWaveIds", "simulatorScenarioIds"],
+      "additionalProperties": false,
+      "properties": {
+        "chapterId": { "$ref": "#/$defs/chapterId" },
+        "workbookLabIds": { "type": "array", "items": { "pattern": "^LAB-\\d{3}$", "$ref": "#/$defs/id" } },
+        "tutorialId": { "pattern": "^TUTORIAL-\\d{3}$", "$ref": "#/$defs/id" },
+        "portalRoute": { "type": "string", "pattern": "^/" },
+        "graphAttackNodeId": { "pattern": "^GAN-\\d{3}$", "$ref": "#/$defs/id" },
+        "graphDefenseNodeId": { "pattern": "^GDN-\\d{3}$", "$ref": "#/$defs/id" },
+        "telemetryScenarioIds": { "type": "array", "items": { "pattern": "^TSCEN-\\d{3}$", "$ref": "#/$defs/id" } },
+        "detectionIds": { "type": "array", "items": { "pattern": "^DETECT-\\d{3}$", "$ref": "#/$defs/id" } },
+        "ttxWaveIds": { "type": "array", "items": { "pattern": "^TTXW-\\d$", "$ref": "#/$defs/id" } },
+        "simulatorScenarioIds": { "type": "array", "items": { "pattern": "^SIM-\\d{3}$", "$ref": "#/$defs/id" } },
+        "exerciseIds": { "type": "array", "items": { "pattern": "^EXERCISE-\\d{3}$", "$ref": "#/$defs/id" } },
+        "socInvestigationIds": { "type": "array", "items": { "pattern": "^SOCINV-\\d{3}$", "$ref": "#/$defs/id" } }
+      }
+    }
+  }
+}

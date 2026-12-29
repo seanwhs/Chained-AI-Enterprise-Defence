@@ -1,0 +1,12 @@
+{
+  "name": "@caied/sandbox-egress-validator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sandbox egress and header-trust validator — defensive policy assessment (synthetic data only)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://spdx.org/spdx-schema/spdx-2-3/spdx-schema.json",
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "chained-ai-enterprise-defense-attributions",
+  "documentDescribes": ["SPDXRef-Project"],
+  "creationInfo": { "created": "2026-12-29T00:00:00Z", "creators": ["Organization: chained-ai-enterprise-defense contributors"] },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Project",
+      "name": "chained-ai-enterprise-defense",
+      "downloadLocation": "https://example.invalid/chained-ai-enterprise-defense",
+      "licenseConcluded": "MIT AND CC-BY-SA-4.0",
+      "licenseDeclared": "MIT AND CC-BY-SA-4.0",
+      "copyrightText": "Copyright (c) 2026 Chained AI & Enterprise Defense contributors",
+      "relationship": [{ "spdxElementId": "SPDXRef-DOCUMENT", "relatedSpdxElement": "SPDXRef-Project", "relationshipType": "DESCRIBES" }]
+    },
+    { "SPDXID": "SPDXRef-react", "name": "react", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/react", "copyrightText": "Meta Platforms, Inc. and affiliates" },
+    { "SPDXID": "SPDXRef-react-router", "name": "react-router-dom", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/react-router-dom", "copyrightText": "Shopify Inc." },
+    { "SPDXID": "SPDXRef-three", "name": "three", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/three", "copyrightText": "three.js authors" },
+    { "SPDXID": "SPDXRef-r3f", "name": "@react-three/fiber", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/@react-three/fiber", "copyrightText": "Poimandres" },
+    { "SPDXID": "SPDXRef-drei", "name": "@react-three/drei", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/@react-three/drei", "copyrightText": "Poimandres" },
+    { "SPDXID": "SPDXRef-react-markdown", "name": "react-markdown", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/react-markdown", "copyrightText": "remark contributors" },
+    { "SPDXID": "SPDXRef-vite", "name": "vite", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/vite", "copyrightText": "VoidZero Inc. and Vite contributors" },
+    { "SPDXID": "SPDXRef-vitest", "name": "vitest", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/vitest", "copyrightText": "VoidZero Inc. and Vitest contributors" },
+    { "SPDXID": "SPDXRef-tailwind", "name": "tailwindcss", "licenseConcluded": "MIT", "downloadLocation": "https://www.npmjs.com/package/tailwindcss", "copyrightText": "Tailwind Labs, Inc." },
+    { "SPDXID": "SPDXRef-typescript", "name": "typescript", "licenseConcluded": "Apache-2.0", "downloadLocation": "https://www.npmjs.com/package/typescript", "copyrightText": "Microsoft Corporation" },
+    { "SPDXID": "SPDXRef-fastapi", "name": "fastapi", "licenseConcluded": "MIT", "downloadLocation": "https://pypi.org/project/fastapi/", "copyrightText": "Sebastián Ramírez" },
+    { "SPDXID": "SPDXRef-pptx", "name": "python-pptx", "licenseConcluded": "MIT", "downloadLocation": "https://pypi.org/project/python-pptx/", "copyrightText": "python-pptx contributors" },
+    { "SPDXID": "SPDXRef-jsonschema", "name": "jsonschema", "licenseConcluded": "MIT", "downloadLocation": "https://pypi.org/project/jsonschema/", "copyrightText": "Julian Berman" }
+  ],
+  "hasExtractedLicensingInfos": [],
+  "annotations": [
+    {
+      "comment": "pandoc (GPL-2.0-or-later), tectonic (MIT), and LibreOffice (MPL-2.0) are invoked as external build tools and are not distributed within this project's artifacts.",
+      "annotator": "Organization: chained-ai-enterprise-defense contributors",
+      "annotationDate": "2026-12-29T00:00:00Z",
+      "annotationType": "REVIEW"
+    }
+  ]
+}

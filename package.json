@@ -1,0 +1,33 @@
+{
+  "name": "chained-ai-enterprise-defense",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Chained AI & Enterprise Defense — open-source security education ecosystem (code: MIT, docs: CC BY-SA 4.0)",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "npm run build --workspace apps/web-portal",
+    "dev": "npm run dev --workspace apps/web-portal",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p apps/web-portal --noEmit"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,4932 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "chained-ai-enterprise-defense-sbom",
+  "documentDescribes": [
+    "SPDXRef-Project"
+  ],
+  "creationInfo": {
+    "created": "2026-12-29T03:26:35.682389+00:00",
+    "creators": [
+      "Tool: scripts/package_release.py"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Project",
+      "name": "chained-ai-enterprise-defense",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "MIT AND CC-BY-SA-4.0",
+      "copyrightText": "NOASSERTION",
+      "relationship": [
+        {
+          "spdxElementId": "SPDXRef-DOCUMENT",
+          "relatedSpdxElement": "SPDXRef-Project",
+          "relationshipType": "DESCRIBES"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Python-0",
+      "name": "adjustText",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "https://pypi.org/project/adjustText/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-1",
+      "name": "affine",
+      "versionInfo": "2.4.0",
+      "downloadLocation": "https://pypi.org/project/affine/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-2",
+      "name": "aiofiles",
+      "versionInfo": "24.1.0",
+      "downloadLocation": "https://pypi.org/project/aiofiles/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-3",
+      "name": "aiohappyeyeballs",
+      "versionInfo": "2.6.1",
+      "downloadLocation": "https://pypi.org/project/aiohappyeyeballs/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-4",
+      "name": "aiohttp",
+      "versionInfo": "3.13.3",
+      "downloadLocation": "https://pypi.org/project/aiohttp/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-5",
+      "name": "aiosignal",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "https://pypi.org/project/aiosignal/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-6",
+      "name": "alibabacloud-credentials",
+      "versionInfo": "1.0.8",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-credentials/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-7",
+      "name": "alibabacloud-credentials-api",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-credentials-api/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-8",
+      "name": "alibabacloud-fc20230330",
+      "versionInfo": "4.6.7",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-fc20230330/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-9",
+      "name": "alibabacloud_gateway_spi",
+      "versionInfo": "0.0.3",
+      "downloadLocation": "https://pypi.org/project/alibabacloud_gateway_spi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-10",
+      "name": "alibabacloud-oss-v2",
+      "versionInfo": "1.2.2",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-oss-v2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-11",
+      "name": "alibabacloud-polardb20170801",
+      "versionInfo": "6.5.0",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-polardb20170801/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-12",
+      "name": "alibabacloud-tea",
+      "versionInfo": "0.4.3",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-tea/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-13",
+      "name": "alibabacloud-tea-openapi",
+      "versionInfo": "0.4.4",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-tea-openapi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-14",
+      "name": "alibabacloud-tea-util",
+      "versionInfo": "0.3.14",
+      "downloadLocation": "https://pypi.org/project/alibabacloud-tea-util/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-15",
+      "name": "annotated-doc",
+      "versionInfo": "0.0.4",
+      "downloadLocation": "https://pypi.org/project/annotated-doc/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-16",
+      "name": "annotated-types",
+      "versionInfo": "0.7.0",
+      "downloadLocation": "https://pypi.org/project/annotated-types/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-17",
+      "name": "anyio",
+      "versionInfo": "4.13.0",
+      "downloadLocation": "https://pypi.org/project/anyio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-18",
+      "name": "anytree",
+      "versionInfo": "2.13.0",
+      "downloadLocation": "https://pypi.org/project/anytree/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-19",
+      "name": "APScheduler",
+      "versionInfo": "3.11.2",
+      "downloadLocation": "https://pypi.org/project/APScheduler/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-20",
+      "name": "argon2-cffi",
+      "versionInfo": "25.1.0",
+      "downloadLocation": "https://pypi.org/project/argon2-cffi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-21",
+      "name": "argon2-cffi-bindings",
+      "versionInfo": "25.1.0",
+      "downloadLocation": "https://pypi.org/project/argon2-cffi-bindings/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-22",
+      "name": "arrow",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "https://pypi.org/project/arrow/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-23",
+      "name": "asn1crypto",
+      "versionInfo": "1.5.1",
+      "downloadLocation": "https://pypi.org/project/asn1crypto/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-24",
+      "name": "aspose-words",
+      "versionInfo": "26.1.0",
+      "downloadLocation": "https://pypi.org/project/aspose-words/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-25",
+      "name": "asttokens",
+      "versionInfo": "3.0.1",
+      "downloadLocation": "https://pypi.org/project/asttokens/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-26",
+      "name": "async-lru",
+      "versionInfo": "2.3.0",
+      "downloadLocation": "https://pypi.org/project/async-lru/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-27",
+      "name": "attrs",
+      "versionInfo": "26.1.0",
+      "downloadLocation": "https://pypi.org/project/attrs/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-28",
+      "name": "audioread",
+      "versionInfo": "3.1.0",
+      "downloadLocation": "https://pypi.org/project/audioread/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-29",
+      "name": "Authlib",
+      "versionInfo": "1.6.9",
+      "downloadLocation": "https://pypi.org/project/Authlib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-30",
+      "name": "babel",
+      "versionInfo": "2.18.0",
+      "downloadLocation": "https://pypi.org/project/babel/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-31",
+      "name": "beartype",
+      "versionInfo": "0.22.9",
+      "downloadLocation": "https://pypi.org/project/beartype/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-32",
+      "name": "beautifulsoup4",
+      "versionInfo": "4.14.3",
+      "downloadLocation": "https://pypi.org/project/beautifulsoup4/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-33",
+      "name": "biopython",
+      "versionInfo": "1.86",
+      "downloadLocation": "https://pypi.org/project/biopython/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-34",
+      "name": "bleach",
+      "versionInfo": "4.1.0",
+      "downloadLocation": "https://pypi.org/project/bleach/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-35",
+      "name": "blis",
+      "versionInfo": "1.3.3",
+      "downloadLocation": "https://pypi.org/project/blis/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-36",
+      "name": "blosc2",
+      "versionInfo": "4.1.2",
+      "downloadLocation": "https://pypi.org/project/blosc2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-37",
+      "name": "bokeh",
+      "versionInfo": "3.8.2",
+      "downloadLocation": "https://pypi.org/project/bokeh/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-38",
+      "name": "boto3",
+      "versionInfo": "1.42.85",
+      "downloadLocation": "https://pypi.org/project/boto3/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-39",
+      "name": "botocore",
+      "versionInfo": "1.42.86",
+      "downloadLocation": "https://pypi.org/project/botocore/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-40",
+      "name": "branca",
+      "versionInfo": "0.8.2",
+      "downloadLocation": "https://pypi.org/project/branca/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-41",
+      "name": "brotli",
+      "versionInfo": "1.2.0",
+      "downloadLocation": "https://pypi.org/project/brotli/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-42",
+      "name": "bytecode",
+      "versionInfo": "0.17.0",
+      "downloadLocation": "https://pypi.org/project/bytecode/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-43",
+      "name": "cachetools",
+      "versionInfo": "7.0.5",
+      "downloadLocation": "https://pypi.org/project/cachetools/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-44",
+      "name": "cadquery",
+      "versionInfo": "2.6.1",
+      "downloadLocation": "https://pypi.org/project/cadquery/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-45",
+      "name": "cadquery-ocp",
+      "versionInfo": "7.8.1.1.post1",
+      "downloadLocation": "https://pypi.org/project/cadquery-ocp/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-46",
+      "name": "cairocffi",
+      "versionInfo": "1.7.1",
+      "downloadLocation": "https://pypi.org/project/cairocffi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-47",
+      "name": "CairoSVG",
+      "versionInfo": "2.8.2",
+      "downloadLocation": "https://pypi.org/project/CairoSVG/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-48",
+      "name": "camelot-py",
+      "versionInfo": "0.11.0",
+      "downloadLocation": "https://pypi.org/project/camelot-py/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-49",
+      "name": "casadi",
+      "versionInfo": "3.7.2",
+      "downloadLocation": "https://pypi.org/project/casadi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-50",
+      "name": "catalogue",
+      "versionInfo": "2.0.10",
+      "downloadLocation": "https://pypi.org/project/catalogue/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-51",
+      "name": "catboost",
+      "versionInfo": "1.2.8",
+      "downloadLocation": "https://pypi.org/project/catboost/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-52",
+      "name": "cattrs",
+      "versionInfo": "26.1.0",
+      "downloadLocation": "https://pypi.org/project/cattrs/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-53",
+      "name": "certifi",
+      "versionInfo": "2026.2.25",
+      "downloadLocation": "https://pypi.org/project/certifi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-54",
+      "name": "cffi",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "https://pypi.org/project/cffi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-55",
+      "name": "chardet",
+      "versionInfo": "5.2.0",
+      "downloadLocation": "https://pypi.org/project/chardet/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-56",
+      "name": "charset-normalizer",
+      "versionInfo": "3.4.7",
+      "downloadLocation": "https://pypi.org/project/charset-normalizer/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-57",
+      "name": "choreographer",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "https://pypi.org/project/choreographer/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-58",
+      "name": "click",
+      "versionInfo": "8.1.8",
+      "downloadLocation": "https://pypi.org/project/click/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-59",
+      "name": "click-plugins",
+      "versionInfo": "1.1.1.2",
+      "downloadLocation": "https://pypi.org/project/click-plugins/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-60",
+      "name": "cligj",
+      "versionInfo": "0.7.2",
+      "downloadLocation": "https://pypi.org/project/cligj/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-61",
+      "name": "cloudpathlib",
+      "versionInfo": "0.23.0",
+      "downloadLocation": "https://pypi.org/project/cloudpathlib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-62",
+      "name": "cloudpickle",
+      "versionInfo": "3.1.2",
+      "downloadLocation": "https://pypi.org/project/cloudpickle/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-63",
+      "name": "cmudict",
+      "versionInfo": "1.1.3",
+      "downloadLocation": "https://pypi.org/project/cmudict/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-64",
+      "name": "cobble",
+      "versionInfo": "0.1.4",
+      "downloadLocation": "https://pypi.org/project/cobble/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-65",
+      "name": "comm",
+      "versionInfo": "0.2.3",
+      "downloadLocation": "https://pypi.org/project/comm/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-66",
+      "name": "confection",
+      "versionInfo": "0.1.5",
+      "downloadLocation": "https://pypi.org/project/confection/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-67",
+      "name": "contourpy",
+      "versionInfo": "1.3.3",
+      "downloadLocation": "https://pypi.org/project/contourpy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-68",
+      "name": "countryinfo",
+      "versionInfo": "0.1.2",
+      "downloadLocation": "https://pypi.org/project/countryinfo/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-69",
+      "name": "coverage",
+      "versionInfo": "7.13.1",
+      "downloadLocation": "https://pypi.org/project/coverage/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-70",
+      "name": "crcmod-plus",
+      "versionInfo": "2.3.1",
+      "downloadLocation": "https://pypi.org/project/crcmod-plus/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-71",
+      "name": "cronsim",
+      "versionInfo": "2.7",
+      "downloadLocation": "https://pypi.org/project/cronsim/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-72",
+      "name": "cryptography",
+      "versionInfo": "44.0.3",
+      "downloadLocation": "https://pypi.org/project/cryptography/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-73",
+      "name": "cssselect2",
+      "versionInfo": "0.9.0",
+      "downloadLocation": "https://pypi.org/project/cssselect2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-74",
+      "name": "cycler",
+      "versionInfo": "0.12.1",
+      "downloadLocation": "https://pypi.org/project/cycler/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-75",
+      "name": "cyclopts",
+      "versionInfo": "4.10.2",
+      "downloadLocation": "https://pypi.org/project/cyclopts/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-76",
+      "name": "cymem",
+      "versionInfo": "2.0.13",
+      "downloadLocation": "https://pypi.org/project/cymem/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-77",
+      "name": "darabonba-core",
+      "versionInfo": "1.0.5",
+      "downloadLocation": "https://pypi.org/project/darabonba-core/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-78",
+      "name": "databricks-sql-connector",
+      "versionInfo": "4.2.4",
+      "downloadLocation": "https://pypi.org/project/databricks-sql-connector/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-79",
+      "name": "datadog",
+      "versionInfo": "0.52.1",
+      "downloadLocation": "https://pypi.org/project/datadog/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-80",
+      "name": "ddtrace",
+      "versionInfo": "4.2.2",
+      "downloadLocation": "https://pypi.org/project/ddtrace/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-81",
+      "name": "debugpy",
+      "versionInfo": "1.8.20",
+      "downloadLocation": "https://pypi.org/project/debugpy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-82",
+      "name": "decorator",
+      "versionInfo": "5.2.1",
+      "downloadLocation": "https://pypi.org/project/decorator/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-83",
+      "name": "defusedxml",
+      "versionInfo": "0.7.1",
+      "downloadLocation": "https://pypi.org/project/defusedxml/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-84",
+      "name": "Deprecated",
+      "versionInfo": "1.3.1",
+      "downloadLocation": "https://pypi.org/project/Deprecated/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-85",
+      "name": "diskcache",
+      "versionInfo": "5.6.3",
+      "downloadLocation": "https://pypi.org/project/diskcache/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-86",
+      "name": "distro",
+      "versionInfo": "1.9.0",
+      "downloadLocation": "https://pypi.org/project/distro/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-87",
+      "name": "dnspython",
+      "versionInfo": "2.8.0",
+      "downloadLocation": "https://pypi.org/project/dnspython/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-88",
+      "name": "docstring_parser",
+      "versionInfo": "0.17.0",
+      "downloadLocation": "https://pypi.org/project/docstring_parser/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-89",
+      "name": "docutils",
+      "versionInfo": "0.22.4",
+      "downloadLocation": "https://pypi.org/project/docutils/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-90",
+      "name": "docx2txt",
+      "versionInfo": "0.9",
+      "downloadLocation": "https://pypi.org/project/docx2txt/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-91",
+      "name": "einops",
+      "versionInfo": "0.8.1",
+      "downloadLocation": "https://pypi.org/project/einops/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-92",
+      "name": "email-validator",
+      "versionInfo": "2.3.0",
+      "downloadLocation": "https://pypi.org/project/email-validator/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-93",
+      "name": "envier",
+      "versionInfo": "0.6.1",
+      "downloadLocation": "https://pypi.org/project/envier/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-94",
+      "name": "et_xmlfile",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "https://pypi.org/project/et_xmlfile/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-95",
+      "name": "exceptiongroup",
+      "versionInfo": "1.3.1",
+      "downloadLocation": "https://pypi.org/project/exceptiongroup/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-96",
+      "name": "exchange_calendars",
+      "versionInfo": "4.12",
+      "downloadLocation": "https://pypi.org/project/exchange_calendars/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-97",
+      "name": "executing",
+      "versionInfo": "2.2.1",
+      "downloadLocation": "https://pypi.org/project/executing/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-98",
+      "name": "ezdxf",
+      "versionInfo": "1.4.3",
+      "downloadLocation": "https://pypi.org/project/ezdxf/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-99",
+      "name": "Faker",
+      "versionInfo": "40.1.2",
+      "downloadLocation": "https://pypi.org/project/Faker/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-100",
+      "name": "fakeredis",
+      "versionInfo": "2.34.1",
+      "downloadLocation": "https://pypi.org/project/fakeredis/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-101",
+      "name": "fastapi",
+      "versionInfo": "0.128.0",
+      "downloadLocation": "https://pypi.org/project/fastapi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-102",
+      "name": "fastjsonschema",
+      "versionInfo": "2.21.2",
+      "downloadLocation": "https://pypi.org/project/fastjsonschema/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-103",
+      "name": "fastmcp",
+      "versionInfo": "2.14.3",
+      "downloadLocation": "https://pypi.org/project/fastmcp/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-104",
+      "name": "ffmpeg-python",
+      "versionInfo": "0.2.0",
+      "downloadLocation": "https://pypi.org/project/ffmpeg-python/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-105",
+      "name": "ffmpy",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://pypi.org/project/ffmpy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-106",
+      "name": "filelock",
+      "versionInfo": "3.25.2",
+      "downloadLocation": "https://pypi.org/project/filelock/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-107",
+      "name": "fiona",
+      "versionInfo": "1.10.1",
+      "downloadLocation": "https://pypi.org/project/fiona/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-108",
+      "name": "folium",
+      "versionInfo": "0.20.0",
+      "downloadLocation": "https://pypi.org/project/folium/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-109",
+      "name": "fonttools",
+      "versionInfo": "4.62.1",
+      "downloadLocation": "https://pypi.org/project/fonttools/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-110",
+      "name": "fpdf2",
+      "versionInfo": "2.8.5",
+      "downloadLocation": "https://pypi.org/project/fpdf2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-111",
+      "name": "fqdn",
+      "versionInfo": "1.5.1",
+      "downloadLocation": "https://pypi.org/project/fqdn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-112",
+      "name": "freetype-py",
+      "versionInfo": "2.5.1",
+      "downloadLocation": "https://pypi.org/project/freetype-py/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-113",
+      "name": "frozenlist",
+      "versionInfo": "1.8.0",
+      "downloadLocation": "https://pypi.org/project/frozenlist/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-114",
+      "name": "fsspec",
+      "versionInfo": "2026.3.0",
+      "downloadLocation": "https://pypi.org/project/fsspec/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-115",
+      "name": "future",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://pypi.org/project/future/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-116",
+      "name": "fuzzywuzzy",
+      "versionInfo": "0.18.0",
+      "downloadLocation": "https://pypi.org/project/fuzzywuzzy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-117",
+      "name": "gensim",
+      "versionInfo": "4.4.0",
+      "downloadLocation": "https://pypi.org/project/gensim/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-118",
+      "name": "geographiclib",
+      "versionInfo": "2.1",
+      "downloadLocation": "https://pypi.org/project/geographiclib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-119",
+      "name": "geopandas",
+      "versionInfo": "1.1.2",
+      "downloadLocation": "https://pypi.org/project/geopandas/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-120",
+      "name": "geopy",
+      "versionInfo": "2.4.1",
+      "downloadLocation": "https://pypi.org/project/geopy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-121",
+      "name": "gradio",
+      "versionInfo": "6.3.0",
+      "downloadLocation": "https://pypi.org/project/gradio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-122",
+      "name": "gradio_client",
+      "versionInfo": "2.0.3",
+      "downloadLocation": "https://pypi.org/project/gradio_client/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-123",
+      "name": "graphviz",
+      "versionInfo": "0.21",
+      "downloadLocation": "https://pypi.org/project/graphviz/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-124",
+      "name": "greenlet",
+      "versionInfo": "3.4.0",
+      "downloadLocation": "https://pypi.org/project/greenlet/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-125",
+      "name": "groovy",
+      "versionInfo": "0.1.2",
+      "downloadLocation": "https://pypi.org/project/groovy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-126",
+      "name": "gTTS",
+      "versionInfo": "2.5.4",
+      "downloadLocation": "https://pypi.org/project/gTTS/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-127",
+      "name": "h11",
+      "versionInfo": "0.16.0",
+      "downloadLocation": "https://pypi.org/project/h11/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-128",
+      "name": "h2",
+      "versionInfo": "4.3.0",
+      "downloadLocation": "https://pypi.org/project/h2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-129",
+      "name": "h5py",
+      "versionInfo": "3.15.1",
+      "downloadLocation": "https://pypi.org/project/h5py/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-130",
+      "name": "hf-xet",
+      "versionInfo": "1.4.3",
+      "downloadLocation": "https://pypi.org/project/hf-xet/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-131",
+      "name": "hpack",
+      "versionInfo": "4.1.0",
+      "downloadLocation": "https://pypi.org/project/hpack/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-132",
+      "name": "html5lib",
+      "versionInfo": "1.1",
+      "downloadLocation": "https://pypi.org/project/html5lib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-133",
+      "name": "httpcore",
+      "versionInfo": "1.0.9",
+      "downloadLocation": "https://pypi.org/project/httpcore/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-134",
+      "name": "httptools",
+      "versionInfo": "0.9.0",
+      "downloadLocation": "https://pypi.org/project/httptools/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-135",
+      "name": "httpx",
+      "versionInfo": "0.28.1",
+      "downloadLocation": "https://pypi.org/project/httpx/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-136",
+      "name": "httpx-sse",
+      "versionInfo": "0.4.3",
+      "downloadLocation": "https://pypi.org/project/httpx-sse/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-137",
+      "name": "huggingface_hub",
+      "versionInfo": "1.9.2",
+      "downloadLocation": "https://pypi.org/project/huggingface_hub/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-138",
+      "name": "Hypercorn",
+      "versionInfo": "0.18.0",
+      "downloadLocation": "https://pypi.org/project/Hypercorn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-139",
+      "name": "hyperframe",
+      "versionInfo": "6.1.0",
+      "downloadLocation": "https://pypi.org/project/hyperframe/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-140",
+      "name": "idna",
+      "versionInfo": "3.11",
+      "downloadLocation": "https://pypi.org/project/idna/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-141",
+      "name": "ImageIO",
+      "versionInfo": "2.37.3",
+      "downloadLocation": "https://pypi.org/project/ImageIO/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-142",
+      "name": "imageio-ffmpeg",
+      "versionInfo": "0.6.0",
+      "downloadLocation": "https://pypi.org/project/imageio-ffmpeg/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-143",
+      "name": "imbalanced-learn",
+      "versionInfo": "0.12.4",
+      "downloadLocation": "https://pypi.org/project/imbalanced-learn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-144",
+      "name": "imgkit",
+      "versionInfo": "1.2.3",
+      "downloadLocation": "https://pypi.org/project/imgkit/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-145",
+      "name": "importlib_metadata",
+      "versionInfo": "8.7.1",
+      "downloadLocation": "https://pypi.org/project/importlib_metadata/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-146",
+      "name": "importlib_resources",
+      "versionInfo": "6.5.2",
+      "downloadLocation": "https://pypi.org/project/importlib_resources/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-147",
+      "name": "iniconfig",
+      "versionInfo": "2.3.0",
+      "downloadLocation": "https://pypi.org/project/iniconfig/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-148",
+      "name": "ipykernel",
+      "versionInfo": "7.2.0",
+      "downloadLocation": "https://pypi.org/project/ipykernel/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-149",
+      "name": "ipython",
+      "versionInfo": "9.12.0",
+      "downloadLocation": "https://pypi.org/project/ipython/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-150",
+      "name": "ipython_pygments_lexers",
+      "versionInfo": "1.1.1",
+      "downloadLocation": "https://pypi.org/project/ipython_pygments_lexers/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-151",
+      "name": "isoduration",
+      "versionInfo": "20.11.0",
+      "downloadLocation": "https://pypi.org/project/isoduration/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-152",
+      "name": "jaraco.classes",
+      "versionInfo": "3.4.0",
+      "downloadLocation": "https://pypi.org/project/jaraco.classes/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-153",
+      "name": "jaraco.context",
+      "versionInfo": "6.1.2",
+      "downloadLocation": "https://pypi.org/project/jaraco.context/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-154",
+      "name": "jaraco.functools",
+      "versionInfo": "4.4.0",
+      "downloadLocation": "https://pypi.org/project/jaraco.functools/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-155",
+      "name": "jedi",
+      "versionInfo": "0.19.2",
+      "downloadLocation": "https://pypi.org/project/jedi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-156",
+      "name": "jeepney",
+      "versionInfo": "0.9.0",
+      "downloadLocation": "https://pypi.org/project/jeepney/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-157",
+      "name": "Jinja2",
+      "versionInfo": "3.1.6",
+      "downloadLocation": "https://pypi.org/project/Jinja2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-158",
+      "name": "jmespath",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "https://pypi.org/project/jmespath/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-159",
+      "name": "joblib",
+      "versionInfo": "1.5.3",
+      "downloadLocation": "https://pypi.org/project/joblib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-160",
+      "name": "json_repair",
+      "versionInfo": "0.59.10",
+      "downloadLocation": "https://pypi.org/project/json_repair/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-161",
+      "name": "json5",
+      "versionInfo": "0.14.0",
+      "downloadLocation": "https://pypi.org/project/json5/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-162",
+      "name": "jsonpointer",
+      "versionInfo": "3.1.1",
+      "downloadLocation": "https://pypi.org/project/jsonpointer/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-163",
+      "name": "jsonschema",
+      "versionInfo": "4.26.0",
+      "downloadLocation": "https://pypi.org/project/jsonschema/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-164",
+      "name": "jsonschema-path",
+      "versionInfo": "0.4.5",
+      "downloadLocation": "https://pypi.org/project/jsonschema-path/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-165",
+      "name": "jsonschema-specifications",
+      "versionInfo": "2025.9.1",
+      "downloadLocation": "https://pypi.org/project/jsonschema-specifications/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-166",
+      "name": "jupyter_client",
+      "versionInfo": "8.8.0",
+      "downloadLocation": "https://pypi.org/project/jupyter_client/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-167",
+      "name": "jupyter_core",
+      "versionInfo": "5.9.1",
+      "downloadLocation": "https://pypi.org/project/jupyter_core/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-168",
+      "name": "jupyter-events",
+      "versionInfo": "0.12.0",
+      "downloadLocation": "https://pypi.org/project/jupyter-events/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-169",
+      "name": "jupyter-lsp",
+      "versionInfo": "2.3.1",
+      "downloadLocation": "https://pypi.org/project/jupyter-lsp/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-170",
+      "name": "jupyter_server",
+      "versionInfo": "2.17.0",
+      "downloadLocation": "https://pypi.org/project/jupyter_server/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-171",
+      "name": "jupyter_server_terminals",
+      "versionInfo": "0.5.4",
+      "downloadLocation": "https://pypi.org/project/jupyter_server_terminals/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-172",
+      "name": "jupyterlab",
+      "versionInfo": "4.5.2",
+      "downloadLocation": "https://pypi.org/project/jupyterlab/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-173",
+      "name": "jupyterlab_pygments",
+      "versionInfo": "0.3.0",
+      "downloadLocation": "https://pypi.org/project/jupyterlab_pygments/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-174",
+      "name": "jupyterlab_server",
+      "versionInfo": "2.28.0",
+      "downloadLocation": "https://pypi.org/project/jupyterlab_server/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-175",
+      "name": "kaleido",
+      "versionInfo": "1.5.2",
+      "downloadLocation": "https://pypi.org/project/kaleido/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-176",
+      "name": "kerykeion",
+      "versionInfo": "5.6.3",
+      "downloadLocation": "https://pypi.org/project/kerykeion/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-177",
+      "name": "keyring",
+      "versionInfo": "25.7.0",
+      "downloadLocation": "https://pypi.org/project/keyring/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-178",
+      "name": "kiwisolver",
+      "versionInfo": "1.5.0",
+      "downloadLocation": "https://pypi.org/project/kiwisolver/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-179",
+      "name": "korean-lunar-calendar",
+      "versionInfo": "0.3.1",
+      "downloadLocation": "https://pypi.org/project/korean-lunar-calendar/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-180",
+      "name": "lark",
+      "versionInfo": "1.3.1",
+      "downloadLocation": "https://pypi.org/project/lark/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-181",
+      "name": "lazy-loader",
+      "versionInfo": "0.5",
+      "downloadLocation": "https://pypi.org/project/lazy-loader/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-182",
+      "name": "librosa",
+      "versionInfo": "0.10.2.post1",
+      "downloadLocation": "https://pypi.org/project/librosa/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-183",
+      "name": "lightgbm",
+      "versionInfo": "4.5.0",
+      "downloadLocation": "https://pypi.org/project/lightgbm/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-184",
+      "name": "llvmlite",
+      "versionInfo": "0.44.0",
+      "downloadLocation": "https://pypi.org/project/llvmlite/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-185",
+      "name": "logistro",
+      "versionInfo": "2.0.1",
+      "downloadLocation": "https://pypi.org/project/logistro/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-186",
+      "name": "loguru",
+      "versionInfo": "0.7.3",
+      "downloadLocation": "https://pypi.org/project/loguru/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-187",
+      "name": "lupa",
+      "versionInfo": "2.7",
+      "downloadLocation": "https://pypi.org/project/lupa/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-188",
+      "name": "lxml",
+      "versionInfo": "6.0.2",
+      "downloadLocation": "https://pypi.org/project/lxml/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-189",
+      "name": "lz4",
+      "versionInfo": "4.4.5",
+      "downloadLocation": "https://pypi.org/project/lz4/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-190",
+      "name": "mammoth",
+      "versionInfo": "1.11.0",
+      "downloadLocation": "https://pypi.org/project/mammoth/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-191",
+      "name": "markdown-it-py",
+      "versionInfo": "4.0.0",
+      "downloadLocation": "https://pypi.org/project/markdown-it-py/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-192",
+      "name": "markdownify",
+      "versionInfo": "1.2.2",
+      "downloadLocation": "https://pypi.org/project/markdownify/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-193",
+      "name": "MarkupSafe",
+      "versionInfo": "3.0.3",
+      "downloadLocation": "https://pypi.org/project/MarkupSafe/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-194",
+      "name": "matplotlib",
+      "versionInfo": "3.9.2",
+      "downloadLocation": "https://pypi.org/project/matplotlib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-195",
+      "name": "matplotlib-inline",
+      "versionInfo": "0.2.1",
+      "downloadLocation": "https://pypi.org/project/matplotlib-inline/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-196",
+      "name": "matplotlib-venn",
+      "versionInfo": "1.1.2",
+      "downloadLocation": "https://pypi.org/project/matplotlib-venn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-197",
+      "name": "mcp",
+      "versionInfo": "1.27.0",
+      "downloadLocation": "https://pypi.org/project/mcp/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-198",
+      "name": "mdurl",
+      "versionInfo": "0.1.2",
+      "downloadLocation": "https://pypi.org/project/mdurl/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-199",
+      "name": "mistune",
+      "versionInfo": "3.2.0",
+      "downloadLocation": "https://pypi.org/project/mistune/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-200",
+      "name": "mizani",
+      "versionInfo": "0.14.4",
+      "downloadLocation": "https://pypi.org/project/mizani/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-201",
+      "name": "mne",
+      "versionInfo": "1.11.0",
+      "downloadLocation": "https://pypi.org/project/mne/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-202",
+      "name": "more-itertools",
+      "versionInfo": "11.0.1",
+      "downloadLocation": "https://pypi.org/project/more-itertools/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-203",
+      "name": "moviepy",
+      "versionInfo": "2.2.1",
+      "downloadLocation": "https://pypi.org/project/moviepy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-204",
+      "name": "mpmath",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://pypi.org/project/mpmath/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-205",
+      "name": "msgpack",
+      "versionInfo": "1.1.2",
+      "downloadLocation": "https://pypi.org/project/msgpack/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-206",
+      "name": "multidict",
+      "versionInfo": "6.7.1",
+      "downloadLocation": "https://pypi.org/project/multidict/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-207",
+      "name": "multimethod",
+      "versionInfo": "1.12",
+      "downloadLocation": "https://pypi.org/project/multimethod/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-208",
+      "name": "murmurhash",
+      "versionInfo": "1.0.15",
+      "downloadLocation": "https://pypi.org/project/murmurhash/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-209",
+      "name": "mutagen",
+      "versionInfo": "1.47.0",
+      "downloadLocation": "https://pypi.org/project/mutagen/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-210",
+      "name": "narwhals",
+      "versionInfo": "2.19.0",
+      "downloadLocation": "https://pypi.org/project/narwhals/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-211",
+      "name": "nashpy",
+      "versionInfo": "0.0.43",
+      "downloadLocation": "https://pypi.org/project/nashpy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-212",
+      "name": "nbclient",
+      "versionInfo": "0.10.4",
+      "downloadLocation": "https://pypi.org/project/nbclient/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-213",
+      "name": "nbconvert",
+      "versionInfo": "7.17.1",
+      "downloadLocation": "https://pypi.org/project/nbconvert/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-214",
+      "name": "nbformat",
+      "versionInfo": "5.10.4",
+      "downloadLocation": "https://pypi.org/project/nbformat/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-215",
+      "name": "ndindex",
+      "versionInfo": "1.10.1",
+      "downloadLocation": "https://pypi.org/project/ndindex/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-216",
+      "name": "nest-asyncio",
+      "versionInfo": "1.6.0",
+      "downloadLocation": "https://pypi.org/project/nest-asyncio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-217",
+      "name": "networkx",
+      "versionInfo": "3.6.1",
+      "downloadLocation": "https://pypi.org/project/networkx/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-218",
+      "name": "nlopt",
+      "versionInfo": "2.10.0",
+      "downloadLocation": "https://pypi.org/project/nlopt/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-219",
+      "name": "nltk",
+      "versionInfo": "3.9.2",
+      "downloadLocation": "https://pypi.org/project/nltk/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-220",
+      "name": "notebook",
+      "versionInfo": "7.5.2",
+      "downloadLocation": "https://pypi.org/project/notebook/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-221",
+      "name": "notebook_shim",
+      "versionInfo": "0.2.4",
+      "downloadLocation": "https://pypi.org/project/notebook_shim/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-222",
+      "name": "numba",
+      "versionInfo": "0.61.0",
+      "downloadLocation": "https://pypi.org/project/numba/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-223",
+      "name": "numexpr",
+      "versionInfo": "2.14.1",
+      "downloadLocation": "https://pypi.org/project/numexpr/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-224",
+      "name": "numpy",
+      "versionInfo": "2.1.3",
+      "downloadLocation": "https://pypi.org/project/numpy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-225",
+      "name": "numpy-financial",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://pypi.org/project/numpy-financial/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-226",
+      "name": "nvidia-nccl-cu12",
+      "versionInfo": "2.29.7",
+      "downloadLocation": "https://pypi.org/project/nvidia-nccl-cu12/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-227",
+      "name": "oauthlib",
+      "versionInfo": "3.3.1",
+      "downloadLocation": "https://pypi.org/project/oauthlib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-228",
+      "name": "odfpy",
+      "versionInfo": "1.4.1",
+      "downloadLocation": "https://pypi.org/project/odfpy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-229",
+      "name": "openapi-pydantic",
+      "versionInfo": "0.5.1",
+      "downloadLocation": "https://pypi.org/project/openapi-pydantic/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-230",
+      "name": "opencv-python-headless",
+      "versionInfo": "4.13.0.90",
+      "downloadLocation": "https://pypi.org/project/opencv-python-headless/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-231",
+      "name": "openpyxl",
+      "versionInfo": "3.1.5",
+      "downloadLocation": "https://pypi.org/project/openpyxl/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-232",
+      "name": "opentelemetry-api",
+      "versionInfo": "1.40.0",
+      "downloadLocation": "https://pypi.org/project/opentelemetry-api/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-233",
+      "name": "orjson",
+      "versionInfo": "3.11.8",
+      "downloadLocation": "https://pypi.org/project/orjson/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-234",
+      "name": "packaging",
+      "versionInfo": "26.0",
+      "downloadLocation": "https://pypi.org/project/packaging/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-235",
+      "name": "pandas",
+      "versionInfo": "2.2.3",
+      "downloadLocation": "https://pypi.org/project/pandas/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-236",
+      "name": "pandoc",
+      "versionInfo": "2.4",
+      "downloadLocation": "https://pypi.org/project/pandoc/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-237",
+      "name": "pandocfilters",
+      "versionInfo": "1.5.1",
+      "downloadLocation": "https://pypi.org/project/pandocfilters/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-238",
+      "name": "parso",
+      "versionInfo": "0.8.6",
+      "downloadLocation": "https://pypi.org/project/parso/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-239",
+      "name": "path",
+      "versionInfo": "17.1.1",
+      "downloadLocation": "https://pypi.org/project/path/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-240",
+      "name": "pathable",
+      "versionInfo": "0.5.0",
+      "downloadLocation": "https://pypi.org/project/pathable/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-241",
+      "name": "pathvalidate",
+      "versionInfo": "3.3.1",
+      "downloadLocation": "https://pypi.org/project/pathvalidate/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-242",
+      "name": "patsy",
+      "versionInfo": "1.0.2",
+      "downloadLocation": "https://pypi.org/project/patsy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-243",
+      "name": "pdf2image",
+      "versionInfo": "1.17.0",
+      "downloadLocation": "https://pypi.org/project/pdf2image/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-244",
+      "name": "pdfkit",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://pypi.org/project/pdfkit/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-245",
+      "name": "pdfminer.six",
+      "versionInfo": "20251230",
+      "downloadLocation": "https://pypi.org/project/pdfminer.six/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-246",
+      "name": "pdfplumber",
+      "versionInfo": "0.11.9",
+      "downloadLocation": "https://pypi.org/project/pdfplumber/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-247",
+      "name": "pdfrw",
+      "versionInfo": "0.4",
+      "downloadLocation": "https://pypi.org/project/pdfrw/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-248",
+      "name": "pedalboard",
+      "versionInfo": "0.9.21",
+      "downloadLocation": "https://pypi.org/project/pedalboard/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-249",
+      "name": "pexpect",
+      "versionInfo": "4.9.0",
+      "downloadLocation": "https://pypi.org/project/pexpect/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-250",
+      "name": "pikepdf",
+      "versionInfo": "10.19.0",
+      "downloadLocation": "https://pypi.org/project/pikepdf/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-251",
+      "name": "pillow",
+      "versionInfo": "11.3.0",
+      "downloadLocation": "https://pypi.org/project/pillow/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-252",
+      "name": "pip",
+      "versionInfo": "26.3.1",
+      "downloadLocation": "https://pypi.org/project/pip/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-253",
+      "name": "platformdirs",
+      "versionInfo": "4.9.6",
+      "downloadLocation": "https://pypi.org/project/platformdirs/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-254",
+      "name": "playwright",
+      "versionInfo": "1.57.0",
+      "downloadLocation": "https://pypi.org/project/playwright/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-255",
+      "name": "plotly",
+      "versionInfo": "6.5.2",
+      "downloadLocation": "https://pypi.org/project/plotly/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-256",
+      "name": "plotnine",
+      "versionInfo": "0.15.2",
+      "downloadLocation": "https://pypi.org/project/plotnine/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-257",
+      "name": "pluggy",
+      "versionInfo": "1.6.0",
+      "downloadLocation": "https://pypi.org/project/pluggy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-258",
+      "name": "plumbum",
+      "versionInfo": "1.10.0",
+      "downloadLocation": "https://pypi.org/project/plumbum/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-259",
+      "name": "ply",
+      "versionInfo": "3.11",
+      "downloadLocation": "https://pypi.org/project/ply/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-260",
+      "name": "pooch",
+      "versionInfo": "1.9.0",
+      "downloadLocation": "https://pypi.org/project/pooch/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-261",
+      "name": "preshed",
+      "versionInfo": "3.0.13",
+      "downloadLocation": "https://pypi.org/project/preshed/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-262",
+      "name": "priority",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "https://pypi.org/project/priority/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-263",
+      "name": "proglog",
+      "versionInfo": "0.1.12",
+      "downloadLocation": "https://pypi.org/project/proglog/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-264",
+      "name": "prometheus_client",
+      "versionInfo": "0.24.1",
+      "downloadLocation": "https://pypi.org/project/prometheus_client/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-265",
+      "name": "prompt_toolkit",
+      "versionInfo": "3.0.52",
+      "downloadLocation": "https://pypi.org/project/prompt_toolkit/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-266",
+      "name": "pronouncing",
+      "versionInfo": "0.2.0",
+      "downloadLocation": "https://pypi.org/project/pronouncing/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-267",
+      "name": "propcache",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "https://pypi.org/project/propcache/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-268",
+      "name": "psutil",
+      "versionInfo": "7.2.2",
+      "downloadLocation": "https://pypi.org/project/psutil/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-269",
+      "name": "ptyprocess",
+      "versionInfo": "0.7.0",
+      "downloadLocation": "https://pypi.org/project/ptyprocess/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-270",
+      "name": "pure_eval",
+      "versionInfo": "0.2.3",
+      "downloadLocation": "https://pypi.org/project/pure_eval/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-271",
+      "name": "py-cpuinfo",
+      "versionInfo": "9.0.0",
+      "downloadLocation": "https://pypi.org/project/py-cpuinfo/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-272",
+      "name": "py-key-value-aio",
+      "versionInfo": "0.3.0",
+      "downloadLocation": "https://pypi.org/project/py-key-value-aio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-273",
+      "name": "py-key-value-shared",
+      "versionInfo": "0.3.0",
+      "downloadLocation": "https://pypi.org/project/py-key-value-shared/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-274",
+      "name": "pybreaker",
+      "versionInfo": "1.4.1",
+      "downloadLocation": "https://pypi.org/project/pybreaker/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-275",
+      "name": "pycairo",
+      "versionInfo": "1.29.0",
+      "downloadLocation": "https://pypi.org/project/pycairo/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-276",
+      "name": "pycountry",
+      "versionInfo": "24.6.1",
+      "downloadLocation": "https://pypi.org/project/pycountry/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-277",
+      "name": "pycparser",
+      "versionInfo": "3.0",
+      "downloadLocation": "https://pypi.org/project/pycparser/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-278",
+      "name": "pycryptodome",
+      "versionInfo": "3.23.0",
+      "downloadLocation": "https://pypi.org/project/pycryptodome/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-279",
+      "name": "pydantic",
+      "versionInfo": "2.12.5",
+      "downloadLocation": "https://pypi.org/project/pydantic/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-280",
+      "name": "pydantic_core",
+      "versionInfo": "2.41.5",
+      "downloadLocation": "https://pypi.org/project/pydantic_core/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-281",
+      "name": "pydantic-settings",
+      "versionInfo": "2.13.1",
+      "downloadLocation": "https://pypi.org/project/pydantic-settings/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-282",
+      "name": "pydocket",
+      "versionInfo": "0.18.2",
+      "downloadLocation": "https://pypi.org/project/pydocket/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-283",
+      "name": "pydot",
+      "versionInfo": "4.0.1",
+      "downloadLocation": "https://pypi.org/project/pydot/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-284",
+      "name": "pydub",
+      "versionInfo": "0.25.1",
+      "downloadLocation": "https://pypi.org/project/pydub/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-285",
+      "name": "pydyf",
+      "versionInfo": "0.12.1",
+      "downloadLocation": "https://pypi.org/project/pydyf/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-286",
+      "name": "pyee",
+      "versionInfo": "13.0.1",
+      "downloadLocation": "https://pypi.org/project/pyee/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-287",
+      "name": "Pygments",
+      "versionInfo": "2.20.0",
+      "downloadLocation": "https://pypi.org/project/Pygments/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-288",
+      "name": "PyJWT",
+      "versionInfo": "2.12.1",
+      "downloadLocation": "https://pypi.org/project/PyJWT/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-289",
+      "name": "pyloudnorm",
+      "versionInfo": "0.2.0",
+      "downloadLocation": "https://pypi.org/project/pyloudnorm/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-290",
+      "name": "pyluach",
+      "versionInfo": "2.3.0",
+      "downloadLocation": "https://pypi.org/project/pyluach/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-291",
+      "name": "PyMuPDF",
+      "versionInfo": "1.26.7",
+      "downloadLocation": "https://pypi.org/project/PyMuPDF/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-292",
+      "name": "pyogrio",
+      "versionInfo": "0.12.1",
+      "downloadLocation": "https://pypi.org/project/pyogrio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-293",
+      "name": "pyOpenSSL",
+      "versionInfo": "25.1.0",
+      "downloadLocation": "https://pypi.org/project/pyOpenSSL/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-294",
+      "name": "pypandoc",
+      "versionInfo": "1.16.2",
+      "downloadLocation": "https://pypi.org/project/pypandoc/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-295",
+      "name": "pyparsing",
+      "versionInfo": "3.3.2",
+      "downloadLocation": "https://pypi.org/project/pyparsing/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-296",
+      "name": "pypdf",
+      "versionInfo": "6.6.0",
+      "downloadLocation": "https://pypi.org/project/pypdf/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-297",
+      "name": "PyPDF2",
+      "versionInfo": "3.0.1",
+      "downloadLocation": "https://pypi.org/project/PyPDF2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-298",
+      "name": "pypdfium2",
+      "versionInfo": "5.7.0",
+      "downloadLocation": "https://pypi.org/project/pypdfium2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-299",
+      "name": "pyperclip",
+      "versionInfo": "1.11.0",
+      "downloadLocation": "https://pypi.org/project/pyperclip/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-300",
+      "name": "pyphen",
+      "versionInfo": "0.17.2",
+      "downloadLocation": "https://pypi.org/project/pyphen/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-301",
+      "name": "pyproj",
+      "versionInfo": "3.7.2",
+      "downloadLocation": "https://pypi.org/project/pyproj/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-302",
+      "name": "pyswisseph",
+      "versionInfo": "2.10.3.2",
+      "downloadLocation": "https://pypi.org/project/pyswisseph/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-303",
+      "name": "pytesseract",
+      "versionInfo": "0.3.13",
+      "downloadLocation": "https://pypi.org/project/pytesseract/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-304",
+      "name": "pytest",
+      "versionInfo": "9.0.2",
+      "downloadLocation": "https://pypi.org/project/pytest/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-305",
+      "name": "pytest-asyncio",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://pypi.org/project/pytest-asyncio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-306",
+      "name": "pytest-cov",
+      "versionInfo": "7.0.0",
+      "downloadLocation": "https://pypi.org/project/pytest-cov/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-307",
+      "name": "pytest-json-report",
+      "versionInfo": "1.5.0",
+      "downloadLocation": "https://pypi.org/project/pytest-json-report/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-308",
+      "name": "pytest-metadata",
+      "versionInfo": "3.1.1",
+      "downloadLocation": "https://pypi.org/project/pytest-metadata/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-309",
+      "name": "pyth3",
+      "versionInfo": "0.7",
+      "downloadLocation": "https://pypi.org/project/pyth3/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-310",
+      "name": "python-dateutil",
+      "versionInfo": "2.9.0.post0",
+      "downloadLocation": "https://pypi.org/project/python-dateutil/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-311",
+      "name": "python-docx",
+      "versionInfo": "1.2.0",
+      "downloadLocation": "https://pypi.org/project/python-docx/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-312",
+      "name": "python-dotenv",
+      "versionInfo": "1.2.2",
+      "downloadLocation": "https://pypi.org/project/python-dotenv/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-313",
+      "name": "python-json-logger",
+      "versionInfo": "4.1.0",
+      "downloadLocation": "https://pypi.org/project/python-json-logger/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-314",
+      "name": "python-multipart",
+      "versionInfo": "0.0.24",
+      "downloadLocation": "https://pypi.org/project/python-multipart/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-315",
+      "name": "python-pptx",
+      "versionInfo": "1.0.2",
+      "downloadLocation": "https://pypi.org/project/python-pptx/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-316",
+      "name": "pyttsx3",
+      "versionInfo": "2.99",
+      "downloadLocation": "https://pypi.org/project/pyttsx3/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-317",
+      "name": "pytz",
+      "versionInfo": "2026.1.post1",
+      "downloadLocation": "https://pypi.org/project/pytz/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-318",
+      "name": "pyxlsb",
+      "versionInfo": "1.0.10",
+      "downloadLocation": "https://pypi.org/project/pyxlsb/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-319",
+      "name": "PyYAML",
+      "versionInfo": "6.0.3",
+      "downloadLocation": "https://pypi.org/project/PyYAML/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-320",
+      "name": "pyzbar",
+      "versionInfo": "0.1.9",
+      "downloadLocation": "https://pypi.org/project/pyzbar/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-321",
+      "name": "pyzmq",
+      "versionInfo": "27.1.0",
+      "downloadLocation": "https://pypi.org/project/pyzmq/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-322",
+      "name": "qrcode",
+      "versionInfo": "8.2",
+      "downloadLocation": "https://pypi.org/project/qrcode/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-323",
+      "name": "RapidFuzz",
+      "versionInfo": "3.14.3",
+      "downloadLocation": "https://pypi.org/project/RapidFuzz/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-324",
+      "name": "rarfile",
+      "versionInfo": "4.2",
+      "downloadLocation": "https://pypi.org/project/rarfile/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-325",
+      "name": "rasterio",
+      "versionInfo": "1.5.0",
+      "downloadLocation": "https://pypi.org/project/rasterio/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-326",
+      "name": "rdflib",
+      "versionInfo": "7.5.0",
+      "downloadLocation": "https://pypi.org/project/rdflib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-327",
+      "name": "redis",
+      "versionInfo": "7.4.0",
+      "downloadLocation": "https://pypi.org/project/redis/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-328",
+      "name": "referencing",
+      "versionInfo": "0.37.0",
+      "downloadLocation": "https://pypi.org/project/referencing/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-329",
+      "name": "regex",
+      "versionInfo": "2026.4.4",
+      "downloadLocation": "https://pypi.org/project/regex/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-330",
+      "name": "reportlab",
+      "versionInfo": "4.4.9",
+      "downloadLocation": "https://pypi.org/project/reportlab/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-331",
+      "name": "requests",
+      "versionInfo": "2.32.5",
+      "downloadLocation": "https://pypi.org/project/requests/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-332",
+      "name": "requests-cache",
+      "versionInfo": "1.3.1",
+      "downloadLocation": "https://pypi.org/project/requests-cache/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-333",
+      "name": "rfc3339-validator",
+      "versionInfo": "0.1.4",
+      "downloadLocation": "https://pypi.org/project/rfc3339-validator/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-334",
+      "name": "rfc3986-validator",
+      "versionInfo": "0.1.1",
+      "downloadLocation": "https://pypi.org/project/rfc3986-validator/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-335",
+      "name": "rfc3987-syntax",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "https://pypi.org/project/rfc3987-syntax/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-336",
+      "name": "rich",
+      "versionInfo": "14.3.3",
+      "downloadLocation": "https://pypi.org/project/rich/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-337",
+      "name": "rich-rst",
+      "versionInfo": "1.3.2",
+      "downloadLocation": "https://pypi.org/project/rich-rst/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-338",
+      "name": "ripgrepy",
+      "versionInfo": "2.2.0",
+      "downloadLocation": "https://pypi.org/project/ripgrepy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-339",
+      "name": "rlPyCairo",
+      "versionInfo": "0.4.0",
+      "downloadLocation": "https://pypi.org/project/rlPyCairo/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-340",
+      "name": "rpds-py",
+      "versionInfo": "0.30.0",
+      "downloadLocation": "https://pypi.org/project/rpds-py/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-341",
+      "name": "s3transfer",
+      "versionInfo": "0.16.0",
+      "downloadLocation": "https://pypi.org/project/s3transfer/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-342",
+      "name": "safehttpx",
+      "versionInfo": "0.1.7",
+      "downloadLocation": "https://pypi.org/project/safehttpx/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-343",
+      "name": "scikit-image",
+      "versionInfo": "0.24.0",
+      "downloadLocation": "https://pypi.org/project/scikit-image/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-344",
+      "name": "scikit-learn",
+      "versionInfo": "1.5.2",
+      "downloadLocation": "https://pypi.org/project/scikit-learn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-345",
+      "name": "scipy",
+      "versionInfo": "1.14.1",
+      "downloadLocation": "https://pypi.org/project/scipy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-346",
+      "name": "scour",
+      "versionInfo": "0.38.2",
+      "downloadLocation": "https://pypi.org/project/scour/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-347",
+      "name": "seaborn",
+      "versionInfo": "0.13.2",
+      "downloadLocation": "https://pypi.org/project/seaborn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-348",
+      "name": "SecretStorage",
+      "versionInfo": "3.5.0",
+      "downloadLocation": "https://pypi.org/project/SecretStorage/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-349",
+      "name": "semantic-version",
+      "versionInfo": "2.10.0",
+      "downloadLocation": "https://pypi.org/project/semantic-version/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-350",
+      "name": "Send2Trash",
+      "versionInfo": "2.1.0",
+      "downloadLocation": "https://pypi.org/project/Send2Trash/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-351",
+      "name": "setuptools",
+      "versionInfo": "82.0.1",
+      "downloadLocation": "https://pypi.org/project/setuptools/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-352",
+      "name": "shapely",
+      "versionInfo": "2.1.2",
+      "downloadLocation": "https://pypi.org/project/shapely/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-353",
+      "name": "shellingham",
+      "versionInfo": "1.5.4",
+      "downloadLocation": "https://pypi.org/project/shellingham/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-354",
+      "name": "simple-ascii-tables",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "https://pypi.org/project/simple-ascii-tables/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-355",
+      "name": "simplejson",
+      "versionInfo": "4.3.0",
+      "downloadLocation": "https://pypi.org/project/simplejson/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-356",
+      "name": "six",
+      "versionInfo": "1.17.0",
+      "downloadLocation": "https://pypi.org/project/six/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-357",
+      "name": "smart_open",
+      "versionInfo": "7.5.1",
+      "downloadLocation": "https://pypi.org/project/smart_open/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-358",
+      "name": "snowflake-connector-python",
+      "versionInfo": "4.2.0",
+      "downloadLocation": "https://pypi.org/project/snowflake-connector-python/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-359",
+      "name": "sortedcontainers",
+      "versionInfo": "2.4.0",
+      "downloadLocation": "https://pypi.org/project/sortedcontainers/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-360",
+      "name": "soundfile",
+      "versionInfo": "0.13.1",
+      "downloadLocation": "https://pypi.org/project/soundfile/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-361",
+      "name": "soupsieve",
+      "versionInfo": "2.8.3",
+      "downloadLocation": "https://pypi.org/project/soupsieve/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-362",
+      "name": "soxr",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://pypi.org/project/soxr/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-363",
+      "name": "spacy",
+      "versionInfo": "3.8.11",
+      "downloadLocation": "https://pypi.org/project/spacy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-364",
+      "name": "spacy-legacy",
+      "versionInfo": "3.0.12",
+      "downloadLocation": "https://pypi.org/project/spacy-legacy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-365",
+      "name": "spacy-loggers",
+      "versionInfo": "1.0.5",
+      "downloadLocation": "https://pypi.org/project/spacy-loggers/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-366",
+      "name": "squarify",
+      "versionInfo": "0.4.5",
+      "downloadLocation": "https://pypi.org/project/squarify/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-367",
+      "name": "srsly",
+      "versionInfo": "2.5.3",
+      "downloadLocation": "https://pypi.org/project/srsly/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-368",
+      "name": "srt",
+      "versionInfo": "3.5.3",
+      "downloadLocation": "https://pypi.org/project/srt/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-369",
+      "name": "sse-starlette",
+      "versionInfo": "3.3.4",
+      "downloadLocation": "https://pypi.org/project/sse-starlette/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-370",
+      "name": "stack-data",
+      "versionInfo": "0.6.3",
+      "downloadLocation": "https://pypi.org/project/stack-data/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-371",
+      "name": "starlette",
+      "versionInfo": "0.50.0",
+      "downloadLocation": "https://pypi.org/project/starlette/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-372",
+      "name": "statsmodels",
+      "versionInfo": "0.14.5",
+      "downloadLocation": "https://pypi.org/project/statsmodels/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-373",
+      "name": "svglib",
+      "versionInfo": "1.6.0",
+      "downloadLocation": "https://pypi.org/project/svglib/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-374",
+      "name": "svgwrite",
+      "versionInfo": "1.4.3",
+      "downloadLocation": "https://pypi.org/project/svgwrite/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-375",
+      "name": "sympy",
+      "versionInfo": "1.14.0",
+      "downloadLocation": "https://pypi.org/project/sympy/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-376",
+      "name": "tables",
+      "versionInfo": "3.10.2",
+      "downloadLocation": "https://pypi.org/project/tables/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-377",
+      "name": "tabula-py",
+      "versionInfo": "2.10.0",
+      "downloadLocation": "https://pypi.org/project/tabula-py/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-378",
+      "name": "tabulate",
+      "versionInfo": "0.9.0",
+      "downloadLocation": "https://pypi.org/project/tabulate/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-379",
+      "name": "terminado",
+      "versionInfo": "0.18.1",
+      "downloadLocation": "https://pypi.org/project/terminado/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-380",
+      "name": "textblob",
+      "versionInfo": "0.19.0",
+      "downloadLocation": "https://pypi.org/project/textblob/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-381",
+      "name": "thinc",
+      "versionInfo": "8.3.11",
+      "downloadLocation": "https://pypi.org/project/thinc/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-382",
+      "name": "threadpoolctl",
+      "versionInfo": "3.6.0",
+      "downloadLocation": "https://pypi.org/project/threadpoolctl/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-383",
+      "name": "thrift",
+      "versionInfo": "0.20.0",
+      "downloadLocation": "https://pypi.org/project/thrift/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-384",
+      "name": "tifffile",
+      "versionInfo": "2026.3.3",
+      "downloadLocation": "https://pypi.org/project/tifffile/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-385",
+      "name": "tinycss2",
+      "versionInfo": "1.5.1",
+      "downloadLocation": "https://pypi.org/project/tinycss2/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-386",
+      "name": "tinyhtml5",
+      "versionInfo": "2.1.0",
+      "downloadLocation": "https://pypi.org/project/tinyhtml5/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-387",
+      "name": "tomlkit",
+      "versionInfo": "0.13.3",
+      "downloadLocation": "https://pypi.org/project/tomlkit/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-388",
+      "name": "toolz",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "https://pypi.org/project/toolz/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-389",
+      "name": "tornado",
+      "versionInfo": "6.5.5",
+      "downloadLocation": "https://pypi.org/project/tornado/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-390",
+      "name": "tqdm",
+      "versionInfo": "4.67.1",
+      "downloadLocation": "https://pypi.org/project/tqdm/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-391",
+      "name": "traitlets",
+      "versionInfo": "5.14.3",
+      "downloadLocation": "https://pypi.org/project/traitlets/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-392",
+      "name": "trame",
+      "versionInfo": "3.12.0",
+      "downloadLocation": "https://pypi.org/project/trame/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-393",
+      "name": "trame-client",
+      "versionInfo": "3.11.4",
+      "downloadLocation": "https://pypi.org/project/trame-client/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-394",
+      "name": "trame-common",
+      "versionInfo": "1.1.3",
+      "downloadLocation": "https://pypi.org/project/trame-common/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-395",
+      "name": "trame-server",
+      "versionInfo": "3.10.0",
+      "downloadLocation": "https://pypi.org/project/trame-server/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-396",
+      "name": "trame-vtk",
+      "versionInfo": "2.11.6",
+      "downloadLocation": "https://pypi.org/project/trame-vtk/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-397",
+      "name": "trimesh",
+      "versionInfo": "4.11.1",
+      "downloadLocation": "https://pypi.org/project/trimesh/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-398",
+      "name": "typer",
+      "versionInfo": "0.23.1",
+      "downloadLocation": "https://pypi.org/project/typer/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-399",
+      "name": "typer-slim",
+      "versionInfo": "0.23.1",
+      "downloadLocation": "https://pypi.org/project/typer-slim/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-400",
+      "name": "typing_extensions",
+      "versionInfo": "4.15.0",
+      "downloadLocation": "https://pypi.org/project/typing_extensions/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-401",
+      "name": "typing-inspection",
+      "versionInfo": "0.4.2",
+      "downloadLocation": "https://pypi.org/project/typing-inspection/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-402",
+      "name": "typish",
+      "versionInfo": "1.9.3",
+      "downloadLocation": "https://pypi.org/project/typish/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-403",
+      "name": "tzdata",
+      "versionInfo": "2026.1",
+      "downloadLocation": "https://pypi.org/project/tzdata/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-404",
+      "name": "tzlocal",
+      "versionInfo": "5.3.1",
+      "downloadLocation": "https://pypi.org/project/tzlocal/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-405",
+      "name": "uncalled-for",
+      "versionInfo": "0.3.1",
+      "downloadLocation": "https://pypi.org/project/uncalled-for/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-406",
+      "name": "uri-template",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://pypi.org/project/uri-template/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-407",
+      "name": "url-normalize",
+      "versionInfo": "2.2.1",
+      "downloadLocation": "https://pypi.org/project/url-normalize/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-408",
+      "name": "urllib3",
+      "versionInfo": "2.6.3",
+      "downloadLocation": "https://pypi.org/project/urllib3/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-409",
+      "name": "uvicorn",
+      "versionInfo": "0.44.0",
+      "downloadLocation": "https://pypi.org/project/uvicorn/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-410",
+      "name": "uvloop",
+      "versionInfo": "0.24.0",
+      "downloadLocation": "https://pypi.org/project/uvloop/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-411",
+      "name": "vtk",
+      "versionInfo": "9.3.1",
+      "downloadLocation": "https://pypi.org/project/vtk/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-412",
+      "name": "wasabi",
+      "versionInfo": "1.1.3",
+      "downloadLocation": "https://pypi.org/project/wasabi/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-413",
+      "name": "watchfiles",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://pypi.org/project/watchfiles/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-414",
+      "name": "wcwidth",
+      "versionInfo": "0.6.0",
+      "downloadLocation": "https://pypi.org/project/wcwidth/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-415",
+      "name": "weasel",
+      "versionInfo": "0.4.3",
+      "downloadLocation": "https://pypi.org/project/weasel/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-416",
+      "name": "weasyprint",
+      "versionInfo": "68.0",
+      "downloadLocation": "https://pypi.org/project/weasyprint/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-417",
+      "name": "webcolors",
+      "versionInfo": "25.10.0",
+      "downloadLocation": "https://pypi.org/project/webcolors/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-418",
+      "name": "webencodings",
+      "versionInfo": "0.5.1",
+      "downloadLocation": "https://pypi.org/project/webencodings/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-419",
+      "name": "websocket-client",
+      "versionInfo": "1.9.0",
+      "downloadLocation": "https://pypi.org/project/websocket-client/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-420",
+      "name": "websockets",
+      "versionInfo": "16.0",
+      "downloadLocation": "https://pypi.org/project/websockets/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-421",
+      "name": "wordcloud",
+      "versionInfo": "1.9.6",
+      "downloadLocation": "https://pypi.org/project/wordcloud/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-422",
+      "name": "wrapt",
+      "versionInfo": "2.1.2",
+      "downloadLocation": "https://pypi.org/project/wrapt/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-423",
+      "name": "wslink",
+      "versionInfo": "2.5.6",
+      "downloadLocation": "https://pypi.org/project/wslink/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-424",
+      "name": "wsproto",
+      "versionInfo": "1.3.2",
+      "downloadLocation": "https://pypi.org/project/wsproto/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-425",
+      "name": "xgboost",
+      "versionInfo": "2.1.3",
+      "downloadLocation": "https://pypi.org/project/xgboost/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-426",
+      "name": "xlrd",
+      "versionInfo": "2.0.2",
+      "downloadLocation": "https://pypi.org/project/xlrd/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-427",
+      "name": "xlsxwriter",
+      "versionInfo": "3.2.9",
+      "downloadLocation": "https://pypi.org/project/xlsxwriter/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-428",
+      "name": "xlwt",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://pypi.org/project/xlwt/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-429",
+      "name": "xyzservices",
+      "versionInfo": "2026.3.0",
+      "downloadLocation": "https://pypi.org/project/xyzservices/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-430",
+      "name": "yarl",
+      "versionInfo": "1.23.0",
+      "downloadLocation": "https://pypi.org/project/yarl/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-431",
+      "name": "zipp",
+      "versionInfo": "3.23.0",
+      "downloadLocation": "https://pypi.org/project/zipp/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-432",
+      "name": "zopfli",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "https://pypi.org/project/zopfli/",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-babel-runtime",
+      "name": "@babel/runtime",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@babel/runtime",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-caied-mcp-config-linter",
+      "name": "@caied/mcp-config-linter",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@caied/mcp-config-linter",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-caied-rag-ingestion-scanner",
+      "name": "@caied/rag-ingestion-scanner",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@caied/rag-ingestion-scanner",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-caied-sandbox-egress-validator",
+      "name": "@caied/sandbox-egress-validator",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@caied/sandbox-egress-validator",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-caied-web-portal",
+      "name": "@caied/web-portal",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@caied/web-portal",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-dimforge-rapier3d-compat",
+      "name": "@dimforge/rapier3d-compat",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@dimforge/rapier3d-compat",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-emnapi-core",
+      "name": "@emnapi/core",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@emnapi/core",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-emnapi-runtime",
+      "name": "@emnapi/runtime",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@emnapi/runtime",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-emnapi-wasi-threads",
+      "name": "@emnapi/wasi-threads",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@emnapi/wasi-threads",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-jridgewell-gen-mapping",
+      "name": "@jridgewell/gen-mapping",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@jridgewell/gen-mapping",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-jridgewell-remapping",
+      "name": "@jridgewell/remapping",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@jridgewell/remapping",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-jridgewell-resolve-uri",
+      "name": "@jridgewell/resolve-uri",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@jridgewell/resolve-uri",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-jridgewell-sourcemap-codec",
+      "name": "@jridgewell/sourcemap-codec",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@jridgewell/sourcemap-codec",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-jridgewell-trace-mapping",
+      "name": "@jridgewell/trace-mapping",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@jridgewell/trace-mapping",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-mediapipe-tasks-vision",
+      "name": "@mediapipe/tasks-vision",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@mediapipe/tasks-vision",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-monogrid-gainmap-js",
+      "name": "@monogrid/gainmap-js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@monogrid/gainmap-js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-napi-rs-wasm-runtime",
+      "name": "@napi-rs/wasm-runtime",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@napi-rs/wasm-runtime",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-oxc-project-types",
+      "name": "@oxc-project/types",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@oxc-project/types",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-playwright-test",
+      "name": "@playwright/test",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@playwright/test",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-react-three-drei",
+      "name": "@react-three/drei",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@react-three/drei",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-react-three-fiber",
+      "name": "@react-three/fiber",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@react-three/fiber",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-android-arm-eabi",
+      "name": "@rolldown/binding-android-arm-eabi",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-android-arm-eabi",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-android-arm64",
+      "name": "@rolldown/binding-android-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-android-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-darwin-arm64",
+      "name": "@rolldown/binding-darwin-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-darwin-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-darwin-x64",
+      "name": "@rolldown/binding-darwin-x64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-darwin-x64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-freebsd-x64",
+      "name": "@rolldown/binding-freebsd-x64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-freebsd-x64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-arm-gnueabihf",
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-arm-gnueabihf",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-arm64-gnu",
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-arm64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-arm64-musl",
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-arm64-musl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-ppc64-gnu",
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-ppc64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-s390x-gnu",
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-s390x-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-x64-gnu",
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-x64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-linux-x64-musl",
+      "name": "@rolldown/binding-linux-x64-musl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-linux-x64-musl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-openharmony-arm64",
+      "name": "@rolldown/binding-openharmony-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-openharmony-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-wasm32-wasi",
+      "name": "@rolldown/binding-wasm32-wasi",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-wasm32-wasi",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-win32-arm64-msvc",
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-win32-arm64-msvc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-binding-win32-x64-msvc",
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/binding-win32-x64-msvc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-rolldown-pluginutils",
+      "name": "@rolldown/pluginutils",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@rolldown/pluginutils",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-node",
+      "name": "@tailwindcss/node",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/node",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide",
+      "name": "@tailwindcss/oxide",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-android-arm64",
+      "name": "@tailwindcss/oxide-android-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-android-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-darwin-arm64",
+      "name": "@tailwindcss/oxide-darwin-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-darwin-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-darwin-x64",
+      "name": "@tailwindcss/oxide-darwin-x64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-darwin-x64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-freebsd-x64",
+      "name": "@tailwindcss/oxide-freebsd-x64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-freebsd-x64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-linux-arm-gnueabihf",
+      "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm-gnueabihf",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-linux-arm64-gnu",
+      "name": "@tailwindcss/oxide-linux-arm64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-linux-arm64-musl",
+      "name": "@tailwindcss/oxide-linux-arm64-musl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm64-musl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-linux-x64-gnu",
+      "name": "@tailwindcss/oxide-linux-x64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-x64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-linux-x64-musl",
+      "name": "@tailwindcss/oxide-linux-x64-musl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-linux-x64-musl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-wasm32-wasi",
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-wasm32-wasi",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-win32-arm64-msvc",
+      "name": "@tailwindcss/oxide-win32-arm64-msvc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-win32-arm64-msvc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-oxide-win32-x64-msvc",
+      "name": "@tailwindcss/oxide-win32-x64-msvc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/oxide-win32-x64-msvc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tailwindcss-vite",
+      "name": "@tailwindcss/vite",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tailwindcss/vite",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tweenjs-tween.js",
+      "name": "@tweenjs/tween.js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tweenjs/tween.js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-tybys-wasm-util",
+      "name": "@tybys/wasm-util",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@tybys/wasm-util",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-chai",
+      "name": "@types/chai",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/chai",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-debug",
+      "name": "@types/debug",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/debug",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-deep-eql",
+      "name": "@types/deep-eql",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/deep-eql",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-draco3d",
+      "name": "@types/draco3d",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/draco3d",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-estree",
+      "name": "@types/estree",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/estree",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-estree-jsx",
+      "name": "@types/estree-jsx",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/estree-jsx",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-hast",
+      "name": "@types/hast",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/hast",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-mdast",
+      "name": "@types/mdast",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/mdast",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-ms",
+      "name": "@types/ms",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/ms",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-node",
+      "name": "@types/node",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/node",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-offscreencanvas",
+      "name": "@types/offscreencanvas",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/offscreencanvas",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-react",
+      "name": "@types/react",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/react",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-react-dom",
+      "name": "@types/react-dom",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/react-dom",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-react-reconciler",
+      "name": "@types/react-reconciler",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/react-reconciler",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-stats.js",
+      "name": "@types/stats.js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/stats.js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-three",
+      "name": "@types/three",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/three",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-unist",
+      "name": "@types/unist",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/unist",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-types-webxr",
+      "name": "@types/webxr",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@types/webxr",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-ungap-structured-clone",
+      "name": "@ungap/structured-clone",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@ungap/structured-clone",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-use-gesture-core",
+      "name": "@use-gesture/core",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@use-gesture/core",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-use-gesture-react",
+      "name": "@use-gesture/react",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@use-gesture/react",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-vitejs-plugin-react",
+      "name": "@vitejs/plugin-react",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@vitejs/plugin-react",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-vitest-mocker",
+      "name": "@vitest/mocker",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@vitest/mocker",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-at-vitest-spy",
+      "name": "@vitest/spy",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/@vitest/spy",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-assertion-error",
+      "name": "assertion-error",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/assertion-error",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-bail",
+      "name": "bail",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/bail",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-base64-js",
+      "name": "base64-js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/base64-js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-bidi-js",
+      "name": "bidi-js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/bidi-js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-buffer",
+      "name": "buffer",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/buffer",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-camera-controls",
+      "name": "camera-controls",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/camera-controls",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-ccount",
+      "name": "ccount",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/ccount",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-chai",
+      "name": "chai",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/chai",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-character-entities",
+      "name": "character-entities",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/character-entities",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-character-entities-html4",
+      "name": "character-entities-html4",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/character-entities-html4",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-character-entities-legacy",
+      "name": "character-entities-legacy",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/character-entities-legacy",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-character-reference-invalid",
+      "name": "character-reference-invalid",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/character-reference-invalid",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-comma-separated-tokens",
+      "name": "comma-separated-tokens",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/comma-separated-tokens",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-cookie",
+      "name": "cookie",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/cookie",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-cross-env",
+      "name": "cross-env",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/cross-env",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-cross-spawn",
+      "name": "cross-spawn",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/cross-spawn",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-csstype",
+      "name": "csstype",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/csstype",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-debug",
+      "name": "debug",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/debug",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-decode-named-character-reference",
+      "name": "decode-named-character-reference",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/decode-named-character-reference",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-dequal",
+      "name": "dequal",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/dequal",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-detect-gpu",
+      "name": "detect-gpu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/detect-gpu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-detect-libc",
+      "name": "detect-libc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/detect-libc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-devlop",
+      "name": "devlop",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/devlop",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-draco3d",
+      "name": "draco3d",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/draco3d",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-enhanced-resolve",
+      "name": "enhanced-resolve",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/enhanced-resolve",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-es-module-lexer",
+      "name": "es-module-lexer",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/es-module-lexer",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-escape-string-regexp",
+      "name": "escape-string-regexp",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/escape-string-regexp",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-estree-util-is-identifier-name",
+      "name": "estree-util-is-identifier-name",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/estree-util-is-identifier-name",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-estree-walker",
+      "name": "estree-walker",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/estree-walker",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-expect-type",
+      "name": "expect-type",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/expect-type",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-extend",
+      "name": "extend",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/extend",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-fdir",
+      "name": "fdir",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/fdir",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-fflate",
+      "name": "fflate",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/fflate",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-fsevents",
+      "name": "fsevents",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/fsevents",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-glsl-noise",
+      "name": "glsl-noise",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/glsl-noise",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-graceful-fs",
+      "name": "graceful-fs",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/graceful-fs",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-hast-util-to-jsx-runtime",
+      "name": "hast-util-to-jsx-runtime",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/hast-util-to-jsx-runtime",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-hast-util-whitespace",
+      "name": "hast-util-whitespace",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/hast-util-whitespace",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-hls.js",
+      "name": "hls.js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/hls.js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-html-url-attributes",
+      "name": "html-url-attributes",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/html-url-attributes",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-ieee754",
+      "name": "ieee754",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/ieee754",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-immediate",
+      "name": "immediate",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/immediate",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-inline-style-parser",
+      "name": "inline-style-parser",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/inline-style-parser",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-is-alphabetical",
+      "name": "is-alphabetical",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/is-alphabetical",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-is-alphanumerical",
+      "name": "is-alphanumerical",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/is-alphanumerical",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-is-decimal",
+      "name": "is-decimal",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/is-decimal",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-is-hexadecimal",
+      "name": "is-hexadecimal",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/is-hexadecimal",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-is-plain-obj",
+      "name": "is-plain-obj",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/is-plain-obj",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-is-promise",
+      "name": "is-promise",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/is-promise",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-isexe",
+      "name": "isexe",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/isexe",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-its-fine",
+      "name": "its-fine",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/its-fine",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-jiti",
+      "name": "jiti",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/jiti",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lie",
+      "name": "lie",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lie",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss",
+      "name": "lightningcss",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-android-arm64",
+      "name": "lightningcss-android-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-android-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-darwin-arm64",
+      "name": "lightningcss-darwin-arm64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-darwin-arm64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-darwin-x64",
+      "name": "lightningcss-darwin-x64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-darwin-x64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-freebsd-x64",
+      "name": "lightningcss-freebsd-x64",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-freebsd-x64",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-linux-arm-gnueabihf",
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-linux-arm-gnueabihf",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-linux-arm64-gnu",
+      "name": "lightningcss-linux-arm64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-linux-arm64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-linux-arm64-musl",
+      "name": "lightningcss-linux-arm64-musl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-linux-arm64-musl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-linux-x64-gnu",
+      "name": "lightningcss-linux-x64-gnu",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-linux-x64-gnu",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-linux-x64-musl",
+      "name": "lightningcss-linux-x64-musl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-linux-x64-musl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-win32-arm64-msvc",
+      "name": "lightningcss-win32-arm64-msvc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-win32-arm64-msvc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-lightningcss-win32-x64-msvc",
+      "name": "lightningcss-win32-x64-msvc",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/lightningcss-win32-x64-msvc",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-longest-streak",
+      "name": "longest-streak",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/longest-streak",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-maath",
+      "name": "maath",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/maath",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-magic-string",
+      "name": "magic-string",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/magic-string",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-markdown-table",
+      "name": "markdown-table",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/markdown-table",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-find-and-replace",
+      "name": "mdast-util-find-and-replace",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-find-and-replace",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-from-markdown",
+      "name": "mdast-util-from-markdown",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-from-markdown",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-gfm",
+      "name": "mdast-util-gfm",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-gfm",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-gfm-autolink-literal",
+      "name": "mdast-util-gfm-autolink-literal",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-gfm-autolink-literal",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-gfm-footnote",
+      "name": "mdast-util-gfm-footnote",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-gfm-footnote",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-gfm-strikethrough",
+      "name": "mdast-util-gfm-strikethrough",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-gfm-strikethrough",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-gfm-table",
+      "name": "mdast-util-gfm-table",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-gfm-table",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-gfm-task-list-item",
+      "name": "mdast-util-gfm-task-list-item",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-gfm-task-list-item",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-mdx-expression",
+      "name": "mdast-util-mdx-expression",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-mdx-expression",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-mdx-jsx",
+      "name": "mdast-util-mdx-jsx",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-mdx-jsx",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-mdxjs-esm",
+      "name": "mdast-util-mdxjs-esm",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-mdxjs-esm",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-phrasing",
+      "name": "mdast-util-phrasing",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-phrasing",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-to-hast",
+      "name": "mdast-util-to-hast",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-to-hast",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-to-markdown",
+      "name": "mdast-util-to-markdown",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-to-markdown",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-mdast-util-to-string",
+      "name": "mdast-util-to-string",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/mdast-util-to-string",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-meshline",
+      "name": "meshline",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/meshline",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-meshoptimizer",
+      "name": "meshoptimizer",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/meshoptimizer",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark",
+      "name": "micromark",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-core-commonmark",
+      "name": "micromark-core-commonmark",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-core-commonmark",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm",
+      "name": "micromark-extension-gfm",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm-autolink-literal",
+      "name": "micromark-extension-gfm-autolink-literal",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm-autolink-literal",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm-footnote",
+      "name": "micromark-extension-gfm-footnote",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm-footnote",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm-strikethrough",
+      "name": "micromark-extension-gfm-strikethrough",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm-strikethrough",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm-table",
+      "name": "micromark-extension-gfm-table",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm-table",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm-tagfilter",
+      "name": "micromark-extension-gfm-tagfilter",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm-tagfilter",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-extension-gfm-task-list-item",
+      "name": "micromark-extension-gfm-task-list-item",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-extension-gfm-task-list-item",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-factory-destination",
+      "name": "micromark-factory-destination",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-factory-destination",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-factory-label",
+      "name": "micromark-factory-label",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-factory-label",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-factory-space",
+      "name": "micromark-factory-space",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-factory-space",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-factory-title",
+      "name": "micromark-factory-title",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-factory-title",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-factory-whitespace",
+      "name": "micromark-factory-whitespace",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-factory-whitespace",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-character",
+      "name": "micromark-util-character",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-character",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-chunked",
+      "name": "micromark-util-chunked",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-chunked",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-classify-character",
+      "name": "micromark-util-classify-character",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-classify-character",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-combine-extensions",
+      "name": "micromark-util-combine-extensions",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-combine-extensions",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-decode-numeric-character-reference",
+      "name": "micromark-util-decode-numeric-character-reference",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-decode-numeric-character-reference",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-decode-string",
+      "name": "micromark-util-decode-string",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-decode-string",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-edit-map",
+      "name": "micromark-util-edit-map",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-edit-map",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-encode",
+      "name": "micromark-util-encode",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-encode",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-html-tag-name",
+      "name": "micromark-util-html-tag-name",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-html-tag-name",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-normalize-identifier",
+      "name": "micromark-util-normalize-identifier",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-normalize-identifier",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-resolve-all",
+      "name": "micromark-util-resolve-all",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-resolve-all",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-sanitize-uri",
+      "name": "micromark-util-sanitize-uri",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-sanitize-uri",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-subtokenize",
+      "name": "micromark-util-subtokenize",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-subtokenize",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-symbol",
+      "name": "micromark-util-symbol",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-symbol",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-micromark-util-types",
+      "name": "micromark-util-types",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/micromark-util-types",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-ms",
+      "name": "ms",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/ms",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-nanoid",
+      "name": "nanoid",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/nanoid",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-napi-windows-process-start-time",
+      "name": "napi-windows-process-start-time",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/napi-windows-process-start-time",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-obug",
+      "name": "obug",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/obug",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-parse-entities",
+      "name": "parse-entities",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/parse-entities",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-path-key",
+      "name": "path-key",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/path-key",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-picocolors",
+      "name": "picocolors",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/picocolors",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-picomatch",
+      "name": "picomatch",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/picomatch",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-playwright",
+      "name": "playwright",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/playwright",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-playwright-core",
+      "name": "playwright-core",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/playwright-core",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-postcss",
+      "name": "postcss",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/postcss",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-potpack",
+      "name": "potpack",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/potpack",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-promise-worker-transferable",
+      "name": "promise-worker-transferable",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/promise-worker-transferable",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-property-information",
+      "name": "property-information",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/property-information",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-react",
+      "name": "react",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/react",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-react-dom",
+      "name": "react-dom",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/react-dom",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-react-markdown",
+      "name": "react-markdown",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/react-markdown",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-react-router",
+      "name": "react-router",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/react-router",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-react-router-dom",
+      "name": "react-router-dom",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/react-router-dom",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-react-use-measure",
+      "name": "react-use-measure",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/react-use-measure",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-remark-gfm",
+      "name": "remark-gfm",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/remark-gfm",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-remark-parse",
+      "name": "remark-parse",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/remark-parse",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-remark-rehype",
+      "name": "remark-rehype",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/remark-rehype",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-remark-stringify",
+      "name": "remark-stringify",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/remark-stringify",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-require-from-string",
+      "name": "require-from-string",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/require-from-string",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-rolldown",
+      "name": "rolldown",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/rolldown",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-scheduler",
+      "name": "scheduler",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/scheduler",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-set-cookie-parser",
+      "name": "set-cookie-parser",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/set-cookie-parser",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-shebang-command",
+      "name": "shebang-command",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/shebang-command",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-shebang-regex",
+      "name": "shebang-regex",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/shebang-regex",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-source-map-js",
+      "name": "source-map-js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/source-map-js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-space-separated-tokens",
+      "name": "space-separated-tokens",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/space-separated-tokens",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-stats-gl",
+      "name": "stats-gl",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/stats-gl",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-stats.js",
+      "name": "stats.js",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/stats.js",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-std-env",
+      "name": "std-env",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/std-env",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-stringify-entities",
+      "name": "stringify-entities",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/stringify-entities",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-style-to-object",
+      "name": "style-to-object",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/style-to-object",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-suspend-react",
+      "name": "suspend-react",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/suspend-react",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tailwindcss",
+      "name": "tailwindcss",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tailwindcss",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tapable",
+      "name": "tapable",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tapable",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-three",
+      "name": "three",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/three",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-three-mesh-bvh",
+      "name": "three-mesh-bvh",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/three-mesh-bvh",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-three-stdlib",
+      "name": "three-stdlib",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/three-stdlib",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tinybench",
+      "name": "tinybench",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tinybench",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tinyexec",
+      "name": "tinyexec",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tinyexec",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tinyglobby",
+      "name": "tinyglobby",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tinyglobby",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-trim-lines",
+      "name": "trim-lines",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/trim-lines",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-troika-three-text",
+      "name": "troika-three-text",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/troika-three-text",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-troika-three-utils",
+      "name": "troika-three-utils",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/troika-three-utils",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-troika-worker-utils",
+      "name": "troika-worker-utils",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/troika-worker-utils",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-trough",
+      "name": "trough",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/trough",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tslib",
+      "name": "tslib",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tslib",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-tunnel-rat",
+      "name": "tunnel-rat",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/tunnel-rat",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-typescript",
+      "name": "typescript",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/typescript",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-undici-types",
+      "name": "undici-types",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/undici-types",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-unified",
+      "name": "unified",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/unified",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-unist-util-is",
+      "name": "unist-util-is",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/unist-util-is",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-unist-util-position",
+      "name": "unist-util-position",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/unist-util-position",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-unist-util-stringify-position",
+      "name": "unist-util-stringify-position",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/unist-util-stringify-position",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-unist-util-visit",
+      "name": "unist-util-visit",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/unist-util-visit",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-unist-util-visit-parents",
+      "name": "unist-util-visit-parents",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/unist-util-visit-parents",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-use-sync-external-store",
+      "name": "use-sync-external-store",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/use-sync-external-store",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-utility-types",
+      "name": "utility-types",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/utility-types",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-vfile",
+      "name": "vfile",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/vfile",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-vfile-message",
+      "name": "vfile-message",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/vfile-message",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-vite",
+      "name": "vite",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/vite",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-vitest",
+      "name": "vitest",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/vitest",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-webgl-constants",
+      "name": "webgl-constants",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/webgl-constants",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-webgl-sdf-generator",
+      "name": "webgl-sdf-generator",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/webgl-sdf-generator",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-which",
+      "name": "which",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/which",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-why-is-node-running",
+      "name": "why-is-node-running",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/why-is-node-running",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-zustand",
+      "name": "zustand",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/zustand",
+      "licenseConcluded": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-NPM-zwitch",
+      "name": "zwitch",
+      "versionInfo": "NOASSERTION",
+      "downloadLocation": "https://www.npmjs.com/package/zwitch",
+      "licenseConcluded": "NOASSERTION"
+    }
+  ]
+}
