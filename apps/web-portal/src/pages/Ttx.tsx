@@ -106,16 +106,16 @@ export default function Ttx() {
             <h3 className="font-semibold text-[var(--accent)]">Decision log</h3>
             <div className="mt-2 space-y-2 text-sm">
               <select value={draft.inject} onChange={e => setDraft(d => ({ ...d, inject: e.target.value }))} aria-label="Inject"
-                className="w-full rounded-lg border border-[var(--line)] bg-[#101a2e] px-2 py-1.5 text-xs">
+                className="w-full rounded-lg border border-[var(--line)] bg-[var(--panel)] px-2 py-1.5 text-xs">
                 <option value="">Select inject…</option>
                 {registry.ttxInjects.map(i => <option key={i.id} value={i.id}>{i.id} — {i.title}</option>)}
               </select>
               <textarea value={draft.decision} onChange={e => setDraft(d => ({ ...d, decision: e.target.value }))}
                 rows={3} placeholder="What did the team decide, and why?" aria-label="Decision"
-                className="w-full rounded-lg border border-[var(--line)] bg-[#101a2e] p-2 text-xs" />
+                className="w-full rounded-lg border border-[var(--line)] bg-[var(--panel)] p-2 text-xs" />
               <input value={draft.owner} onChange={e => setDraft(d => ({ ...d, owner: e.target.value }))}
                 placeholder="Named owner" aria-label="Owner"
-                className="w-full rounded-lg border border-[var(--line)] bg-[#101a2e] px-2 py-1.5 text-xs" />
+                className="w-full rounded-lg border border-[var(--line)] bg-[var(--panel)] px-2 py-1.5 text-xs" />
               <Btn onClick={addDecision} disabled={!draft.decision.trim() || !draft.inject}>Record decision</Btn>
             </div>
             <ul className="mt-3 max-h-52 space-y-1 overflow-y-auto text-xs text-[var(--muted)]">

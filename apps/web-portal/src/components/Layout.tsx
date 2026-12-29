@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { useLocal, type LearningMode } from "../lib/store";
 import { registry } from "../lib/registry";
@@ -37,12 +38,28 @@ const MODES: Array<{ id: LearningMode; label: string; hint: string }> = [
   { id: "deep-dive", label: "Deep-Dive / Formal", hint: "Full formal treatment: assumptions, mappings, verification." },
 ];
 
+function ThemeButton() {
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme ?? "dark");
+  const next = theme === "dark" ? "light" : "dark";
+  const toggle = () => {
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch { /* not saved */ }
+    setTheme(next);
+  };
+  return (
+    <button type="button" onClick={toggle} aria-label={`Switch to ${next === "light" ? "day" : "night"} mode`}
+      className="rounded-md border border-[var(--line)] px-2.5 py-1 text-xs hover:bg-[var(--hover)]">
+      {next === "light" ? "☀️ Day" : "🌙 Night"}
+    </button>
+  );
+}
+
 export default function Layout() {
   const [mode, setMode] = useLocal<LearningMode>("mode", "analytical");
   const { pathname } = useLocation();
   return (
     <div className="min-h-screen">
-      <header className="no-print sticky top-0 z-40 border-b border-[var(--line)] bg-[#0b1220]/95 backdrop-blur">
+      <header className="no-print sticky top-0 z-40 border-b border-[var(--line)] bg-[var(--bg)] backdrop-blur">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-2.5">
           <NavLink to="/" className="mr-2 text-sm font-bold tracking-wide text-[var(--accent)]">
             ⛓ Chained AI Defense Academy
@@ -62,10 +79,11 @@ export default function Layout() {
               </details>
             ))}
           </nav>
+          <ThemeButton />
           <label className="flex items-center gap-2 text-xs text-[var(--muted)]">
             Mode
             <select aria-label="Learning mode" value={mode} onChange={e => setMode(e.target.value as LearningMode)}
-              className="rounded-md border border-[var(--line)] bg-[#101a2e] px-2 py-1 text-xs text-[var(--ink)]">
+              className="rounded-md border border-[var(--line)] bg-[var(--panel)] px-2 py-1 text-xs text-[var(--ink)]">
               {MODES.map(m => <option key={m.id} value={m.id}>{m.label}</option>)}
             </select>
           </label>

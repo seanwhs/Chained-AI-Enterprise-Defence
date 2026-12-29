@@ -36,8 +36,8 @@ function Platform({ x, label, broken, onClick }: { x: number; label: string; bro
       )}
       <Html position={[0, -0.9, 0]} center distanceFactor={9} zIndexRange={[10, 0]}>
         <div style={{
-          color: "#e6edf7", fontSize: 13, fontWeight: 600, whiteSpace: "nowrap",
-          textShadow: "0 1px 4px rgba(0,0,0,.9)", pointerEvents: "none", userSelect: "none",
+          color: "var(--ink)", fontSize: 13, fontWeight: 600, whiteSpace: "nowrap",
+          pointerEvents: "none", userSelect: "none",
         }}>{label}</div>
       </Html>
       <mesh position={[0, 0.28, 0]} rotation={[-Math.PI / 2, 0, 0]}>

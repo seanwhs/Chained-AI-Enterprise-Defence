@@ -47,7 +47,7 @@ export default function Library() {
       <Card>
         <div className="flex flex-wrap items-center gap-2">
           <select value={category} onChange={e => setCategory(e.target.value)} aria-label="Category for new uploads"
-            className="rounded-lg border border-[var(--line)] bg-[#101a2e] px-2 py-1.5 text-sm">
+            className="rounded-lg border border-[var(--line)] bg-[var(--panel)] px-2 py-1.5 text-sm">
             {["General", "Case study", "Identity", "AI/MCP", "Data", "SOC", "TTX", "My notes"].map(c => <option key={c}>{c}</option>)}
           </select>
           <label className="cursor-pointer rounded-lg bg-teal-600 px-3.5 py-1.5 text-sm font-semibold text-slate-950 hover:bg-teal-500">
@@ -56,7 +56,7 @@ export default function Library() {
               onChange={e => void onUpload(e.target.files)} />
           </label>
           <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search by name…" aria-label="Search library"
-            className="w-56 rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-1.5 text-sm" />
+            className="w-56 rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-1.5 text-sm" />
           <Btn variant="ghost" onClick={exportMeta}>Export metadata</Btn>
         </div>
       </Card>

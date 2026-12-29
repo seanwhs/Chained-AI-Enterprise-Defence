@@ -15,7 +15,7 @@ export default function References() {
       </SectionTitle>
 
       <input value={q} onChange={e => setQ(e.target.value)} placeholder="Filter references and terms…" aria-label="Filter"
-        className="w-72 rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-1.5 text-sm" />
+        className="w-72 rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-1.5 text-sm" />
 
       <section>
         <h3 className="mb-2 text-lg font-semibold text-[var(--accent2)]">References register ({refs.length})</h3>

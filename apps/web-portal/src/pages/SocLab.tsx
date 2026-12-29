@@ -86,7 +86,7 @@ export default function SocLab() {
           <Card>
             <h3 className="font-semibold text-[var(--accent)]">Investigations</h3>
             <select value={invId} onChange={e => setInvId(e.target.value)} aria-label="Choose investigation"
-              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-2 text-sm">
+              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-2 text-sm">
               {registry.socInvestigations.map(i => <option key={i.id} value={i.id}>{i.id} — {i.name}</option>)}
             </select>
             <p className="mt-2 text-sm text-[var(--muted)]">{investigation.description}</p>
@@ -108,11 +108,11 @@ export default function SocLab() {
             <h3 className="font-semibold text-[var(--accent)]">Detection hypothesis builder</h3>
             <input value={hDraft.title} onChange={e => setHDraft(d => ({ ...d, title: e.target.value }))}
               placeholder="Hypothesis title" aria-label="Hypothesis title"
-              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-1.5 text-sm" />
+              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-1.5 text-sm" />
             <textarea value={hDraft.logic} onChange={e => setHDraft(d => ({ ...d, logic: e.target.value }))} rows={4}
               placeholder="SQL-like logic over the synthetic events (e.g. SELECT … WHERE signature_valid = false)…"
               aria-label="Detection logic"
-              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[#0d1729] p-2 font-mono text-xs" />
+              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[var(--field)] p-2 font-mono text-xs" />
             <div className="mt-2 flex gap-2">
               <Btn disabled={!hDraft.title.trim() || !hDraft.logic.trim()}
                 onClick={() => { setHypotheses(prev => [...prev, { id: `H-${prev.length + 1}`, ...hDraft }]); setHDraft({ title: "", logic: "" }); }}>
@@ -144,9 +144,9 @@ export default function SocLab() {
             <div className="flex flex-wrap items-center gap-2">
               <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search all fields (users, hosts, keys, commands…)…"
                 aria-label="Search events"
-                className="w-72 rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-1.5 text-sm" />
+                className="w-72 rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-1.5 text-sm" />
               <select value={etype} onChange={e => setEtype(e.target.value)} aria-label="Filter by event type"
-                className="rounded-lg border border-[var(--line)] bg-[#101a2e] px-2 py-1.5 text-sm">
+                className="rounded-lg border border-[var(--line)] bg-[var(--panel)] px-2 py-1.5 text-sm">
                 <option value="all">All event types</option>
                 {[...new Set(events.map(ev => ev.event_type))].sort().map(t => <option key={t} value={t}>{t}</option>)}
               </select>
@@ -155,7 +155,7 @@ export default function SocLab() {
 
             <div className="mt-3 max-h-80 overflow-y-auto rounded-lg border border-[var(--line)]">
               <table className="w-full text-left text-xs">
-                <thead className="sticky top-0 bg-[#101a2e] text-[var(--muted)]">
+                <thead className="sticky top-0 bg-[var(--panel)] text-[var(--muted)]">
                   <tr>
                     <th className="px-2 py-1.5">Time</th>
                     <th className="px-2 py-1.5">Type</th>
@@ -171,7 +171,7 @@ export default function SocLab() {
                     const extra = field(ev, "key_pattern") || field(ev, "destination") || field(ev, "server") || field(ev, "record_class") || field(ev, "credential_name") || field(ev, "items") || "";
                     return (
                       <tr key={ev.event_id} onClick={() => setSelected(ev)}
-                        className={`cursor-pointer border-t border-[var(--line)] hover:bg-[#16233d] ${selected?.event_id === ev.event_id ? "bg-teal-900/30" : ""}`}>
+                        className={`cursor-pointer border-t border-[var(--line)] hover:bg-[var(--hover)] ${selected?.event_id === ev.event_id ? "bg-teal-900/30" : ""}`}>
                         <td className="whitespace-nowrap px-2 py-1 text-[var(--muted)]">{ev.ts.slice(11, 19)}</td>
                         <td className="px-2 py-1 font-mono text-[var(--accent2)]">{ev.event_type}</td>
                         <td className="px-2 py-1">{who}</td>
@@ -199,7 +199,7 @@ export default function SocLab() {
                 <Chip tone="muted">{selected.event_id}</Chip>
                 <Chip tone="accent">corr: {selected.correlation_id}</Chip>
               </div>
-              <pre className="mt-2 max-h-52 overflow-auto rounded-lg border border-[var(--line)] bg-[#0d1729] p-3 text-[11px]">{JSON.stringify(selected, null, 2)}</pre>
+              <pre className="mt-2 max-h-52 overflow-auto rounded-lg border border-[var(--line)] bg-[var(--field)] p-3 text-[11px]">{JSON.stringify(selected, null, 2)}</pre>
               {correlated.length > 1 && (
                 <>
                   <p className="mt-3 text-xs font-semibold uppercase text-[var(--muted)]">Correlated events sharing this correlation_id ({correlated.length})</p>
@@ -222,7 +222,7 @@ export default function SocLab() {
             <textarea value={notes[invId] ?? ""} onChange={e => setNotes(prev => ({ ...prev, [invId]: e.target.value }))}
               rows={5} placeholder="What did you observe? What correlates? What is known / assumed / unknown?"
               aria-label="Investigation notes"
-              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[#0d1729] p-3 text-sm" />
+              className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[var(--field)] p-3 text-sm" />
           </Card>
 
           {showSolution && (

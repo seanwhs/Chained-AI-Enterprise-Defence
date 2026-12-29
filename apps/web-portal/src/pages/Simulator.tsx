@@ -56,7 +56,7 @@ export default function Simulator() {
         <Card>
           <h3 className="font-semibold text-[var(--accent)]">Scenario</h3>
           <select value={scenarioId} onChange={e => setScenarioId(e.target.value)} aria-label="Failure scenario"
-            className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-2 text-sm">
+            className="mt-2 w-full rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-2 text-sm">
             {registry.resilience.scenarios.map(s => <option key={s.id} value={s.id}>{s.id} — {s.name}</option>)}
           </select>
           <p className="mt-2 text-sm text-[var(--muted)]">{scenario.failureDescription}</p>

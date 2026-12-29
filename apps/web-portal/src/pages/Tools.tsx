@@ -100,7 +100,7 @@ export default function Tools() {
           {verdict && <Btn variant="ghost" onClick={exportReport}>Export report (.md)</Btn>}
         </div>
         <textarea value={text} onChange={e => setText(e.target.value)} rows={9} placeholder={TOOL_META[tool].placeholder}
-          className="mt-3 w-full rounded-lg border border-[var(--line)] bg-[#0d1729] p-3 font-mono text-xs text-[var(--ink)]"
+          className="mt-3 w-full rounded-lg border border-[var(--line)] bg-[var(--field)] p-3 font-mono text-xs text-[var(--ink)]"
           aria-label="Input to assess" />
       </Card>
 

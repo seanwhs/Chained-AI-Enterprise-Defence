@@ -63,7 +63,7 @@ export default function CaseStudy() {
           return (
             <article key={stage.id} id={stage.anchor} className="scroll-mt-20">
               <button onClick={() => setOpen(isOpen ? null : stage.id)}
-                className="absolute -left-[13px] mt-1.5 h-6 w-6 rounded-full border-2 border-[var(--line)] bg-[#16233d] text-xs font-bold text-[var(--accent)]"
+                className="absolute -left-[13px] mt-1.5 h-6 w-6 rounded-full border-2 border-[var(--line)] bg-[var(--hover)] text-xs font-bold text-[var(--accent)]"
                 aria-expanded={isOpen} aria-controls={`${stage.id}-panel`}>
                 {i + 1}
               </button>

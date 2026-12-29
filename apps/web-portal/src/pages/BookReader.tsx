@@ -47,7 +47,7 @@ export default function BookReader() {
         <input
           value={query} onChange={e => setQuery(e.target.value)}
           placeholder="Search chapter titles & topics…"
-          className="w-72 rounded-lg border border-[var(--line)] bg-[#101a2e] px-3 py-1.5 text-sm"
+          className="w-72 rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-1.5 text-sm"
           aria-label="Search the book"
         />
         <Toggle checked={read} onChange={() => mark("chaptersRead", `CHAPTER-${String(current).padStart(3, "0")}`)} label="Mark chapter read" />

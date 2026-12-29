@@ -7,7 +7,7 @@ export function Card({ children, className = "" }: { children: ReactNode; classN
 
 export function Chip({ children, tone = "default" }: { children: ReactNode; tone?: "default" | "accent" | "danger" | "warn" | "muted" }) {
   const tones: Record<string, string> = {
-    default: "bg-[#16233d] text-[var(--ink)] border-[var(--line)]",
+    default: "bg-[var(--hover)] text-[var(--ink)] border-[var(--line)]",
     accent: "bg-teal-900/40 text-teal-200 border-teal-700/60",
     danger: "bg-red-900/40 text-red-200 border-red-700/60",
     warn: "bg-amber-900/40 text-amber-200 border-amber-700/60",
@@ -76,7 +76,7 @@ export function Progress({ value, label }: { value: number; label?: string }) {
   return (
     <div>
       {label && <div className="mb-1 flex justify-between text-xs text-[var(--muted)]"><span>{label}</span><span>{Math.round(value)}%</span></div>}
-      <div className="h-2 w-full overflow-hidden rounded-full bg-[#16233d]">
+      <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--hover)]">
         <div className="h-full rounded-full bg-gradient-to-r from-teal-500 to-indigo-400" style={{ width: `${Math.min(100, Math.max(0, value))}%` }} />
       </div>
     </div>

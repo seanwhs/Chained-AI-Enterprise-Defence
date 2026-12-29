@@ -10,6 +10,20 @@
   --accent2: #818cf8;
   --danger: #f87171;
   --warn: #fbbf24;
+  --field: #0d1729;
+  --hover: #16233d;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f8fc; --panel: #ffffff; --line: #d5deeb; --ink: #142033; --muted: #4c5d7a;
+  --accent: #0f766e; --accent2: #4338ca; --danger: #b91c1c; --warn: #92400e;
+  --field: #eef3f9; --hover: #e4ecf6;
+  --color-teal-200: #115e59; --color-teal-300: #0f766e; --color-teal-400: #0f766e;
+  --color-teal-900: #99f6e4; --color-teal-950: #ccfbf1;
+  --color-amber-200: #78350f; --color-amber-300: #92400e; --color-amber-900: #fde68a; --color-amber-950: #fef3c7;
+  --color-red-200: #7f1d1d; --color-red-900: #fecaca; --color-red-950: #fee2e2;
+  --color-indigo-300: #4338ca; --color-indigo-950: #e0e7ff; --color-sky-950: #e0f2fe;
 }
 
 html { color-scheme: dark; }
@@ -26,12 +40,12 @@ body {
 .md-content ul, .md-content ol { margin: 0.6rem 0 0.6rem 1.4rem; line-height: 1.7; }
 .md-content ul { list-style: disc; }
 .md-content ol { list-style: decimal; }
-.md-content code { background: #0d1729; border: 1px solid var(--line); border-radius: 4px; padding: 0.05rem 0.3rem; font-size: 0.92em; }
-.md-content pre { background: #0d1729; border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem; overflow-x: auto; margin: 0.9rem 0; }
+.md-content code { background: var(--field); border: 1px solid var(--line); border-radius: 4px; padding: 0.05rem 0.3rem; font-size: 0.92em; }
+.md-content pre { background: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem; overflow-x: auto; margin: 0.9rem 0; }
 .md-content pre code { border: 0; padding: 0; background: transparent; font-size: 0.85em; line-height: 1.5; }
 .md-content table { border-collapse: collapse; margin: 0.9rem 0; font-size: 0.92em; }
 .md-content th, .md-content td { border: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: left; }
-.md-content th { background: #0d1729; }
+.md-content th { background: var(--field); }
 .md-content blockquote { border-left: 3px solid var(--accent2); padding-left: 0.9rem; color: var(--muted); margin: 0.8rem 0; }
 .md-content input[type="checkbox"] { accent-color: var(--accent); margin-right: 0.4rem; }
 .md-content a { color: var(--accent); text-decoration: underline; }

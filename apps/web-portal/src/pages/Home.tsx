@@ -1,6 +1,7 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { registry } from "../lib/registry";
-import { Card, Chip, SectionTitle } from "../components/ui";
+import { Card, SectionTitle } from "../components/ui";
 
 const SECTIONS = [
   { to: "/roadmap", title: "Learning roadmap", desc: "Two-day workshop or six-week cohort paths with checkpoints." },
@@ -17,30 +18,53 @@ const SECTIONS = [
   { to: "/mastery", title: "Mastery tracker", desc: "Progress persists locally across all activities." },
 ];
 
+function Hero() {
+  const [cut, setCut] = useState<number | null>(null);
+  const stages = registry.stages;
+  return (
+    <section className="py-6 md:py-12">
+      <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
+        One weak link is a bug. A chain of them is a breach.
+      </h1>
+      <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[var(--muted)]">
+        Chained AI &amp; Enterprise Defense: learn to secure MCP, RAG, sandboxes and core data warehouses,
+        with {registry.labs.length} labs and a fully synthetic SOC dataset.
+      </p>
+      <div className="mt-7 flex flex-wrap gap-3">
+        <Link to="/roadmap" className="rounded-lg bg-teal-500 px-5 py-3 font-semibold text-slate-950 hover:bg-teal-400">Start learning</Link>
+        <Link to="/game" className="rounded-lg border border-[var(--line)] px-5 py-3 font-semibold hover:bg-[var(--hover)]">Play Break the Chain</Link>
+      </div>
+
+      <p className="mt-12 font-semibold">Try it: pick a link to break the chain</p>
+      <ol className="mt-3 grid grid-cols-6 gap-y-3 md:grid-cols-12">
+        {stages.map((s, i) => {
+          const tone = cut === null || i < cut ? "border-[var(--danger)] text-[var(--danger)]"
+            : i === cut ? "border-dashed border-[var(--accent)] text-[var(--accent)]"
+            : "border-[var(--accent)] text-[var(--accent)]";
+          return (
+            <li key={s.id} className="flex justify-center">
+              <button type="button" aria-pressed={cut === i} aria-label={`Break the chain at stage ${i + 1}: ${s.title}`}
+                onClick={() => setCut(cut === i ? null : i)}
+                className={`h-10 w-full max-w-16 rounded-full border-4 text-sm font-bold transition-colors ${tone}`}>
+                {cut === i ? "✂" : i + 1}
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+      <p aria-live="polite" className="mt-3 min-h-12 text-sm text-[var(--muted)]">
+        {cut === null
+          ? "Red links are exposed: each failure leads to the next."
+          : `Broken at stage ${cut + 1}, ${stages[cut].title}. In this simplified view, the ${stages.length - cut - 1} stages after it are cut off.`}
+      </p>
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <div className="space-y-8">
-      <section className="rounded-2xl border border-[var(--line)] bg-gradient-to-br from-[#101a2e] via-[#0e1930] to-[#0b1220] p-8">
-        <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-teal-400">Open-source security education platform</p>
-        <h1 className="max-w-4xl text-3xl font-extrabold leading-tight md:text-4xl">
-          Chained AI &amp; Enterprise Defense
-        </h1>
-        <p className="mt-1 text-lg text-[var(--muted)]">Securing MCP, RAG, Sandboxes, and Core Data Warehouses</p>
-        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[var(--muted)]">
-          Individually survivable weaknesses — a weak SAML check here, an open cache there, an MCP server with
-          <code className="mx-1 rounded bg-[#0d1729] px-1">authType: None</code>
-          — combine into an enterprise-wide compromise. This academy teaches you to see the whole chain and to build the
-          defenses that break it: {registry.controls.length} controls, {registry.detections.length} detections,
-          {" "}{registry.labs.length} labs, and a fully synthetic SOC dataset.
-        </p>
-        <div className="mt-5 flex flex-wrap gap-2">
-          <Chip tone="accent">registry v{registry.meta.version}</Chip>
-          <Chip>{registry.stages.length} stages</Chip>
-          <Chip>{registry.aiThreats.length} AI threats</Chip>
-          <Chip>{registry.telemetryEvents.length} telemetry event types</Chip>
-          <Chip>{registry.ttxInjects.length} TTX injects</Chip>
-        </div>
-      </section>
+      <Hero />
 
       <section>
         <SectionTitle sub="Everything derives from one canonical registry — the book, labs, tools, and sims all share the same IDs.">What you can do here</SectionTitle>
